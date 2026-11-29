@@ -176,3 +176,8 @@ L'edizione automatica NON tocca questa cartella.
 
 La cartella `ufo/` è un giornale gemello con la sua edizione automatica e le sue regole (`ufo/EDITORIAL.md`).
 L'edizione principale non deve MAI toccarla.
+
+## Cartella tecnopiu/
+
+La cartella `tecnopiu/` è un giornale gemello per Tecno Più, con regole proprie (`tecnopiu/EDITORIAL.md`).
+L'edizione principale non deve MAI toccarla.
