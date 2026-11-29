@@ -1,2 +1,3 @@
 # Registro delle esecuzioni del giornale UFO
 
+2026-11-29 07:00 · notizie pubblicate 0 (1vs1 0) · ricerche 17 · pagine aperte 12 · nessuna edizione: nessuna notizia valida e verificabile nelle ultime 72 ore. Scartati: riepilogo Fox del 28/11 sull'ottava tranche PURSUE (rilascio del 20/11, già trattato il 27/11, fonte unica); lettera bipartisan del 20/11 alla DIA su sei file UFO (solo aggregatori e political.org senza nomi né lettera; NY Post non raggiungibile); video 'medusa' in Alaska e dichiarazioni di Kirkpatrick sul triangolo FBI (14/11 e 1/11, troppo vecchi). L'edizione del 27/11 resta online.
