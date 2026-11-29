@@ -11,8 +11,7 @@
 <meta property="og:image" content="https://news.raimondo.it/ufo/thumb.png">
 <meta property="og:url" content="https://news.raimondo.it/ufo/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/web/inter-400.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/web/inter-500.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/web/inter-600.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/web/inter-700.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:800;font-display:swap;src:url("/fonts/web/inter-800.woff2") format("woff2")}</style>
 <style>
 /* VOICE everyday, editoriale, coerente con raimondo.it
    IDEA la prima pagina di un quotidiano con la palette notte e viola di raimondo.it
@@ -354,7 +353,7 @@ mark{background:color-mix(in srgb,var(--lil) 35%,transparent);color:inherit;bord
     <div class="box arch"><h3>Edizioni precedenti</h3><ul id="arch" class="archl"><li>Caricamento…</li></ul></div>
   </div>
   <section class="done" id="done"><h2>Hai finito. A domani.</h2><p>Edizione chiusa, nessuno scroll infinito. La prossima arriva domattina.</p></section>
-  <footer><p style="margin:0 0 6px">Questo non è un giornale: è una rassegna automatica realizzata con l'intelligenza artificiale, senza redazione né direttore responsabile. I riassunti possono contenere errori: verifica sempre sulle fonti.</p>Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>.</footer>
+  <footer><p style="margin:0 0 6px">Questo non è un giornale: è una rassegna automatica realizzata con l'intelligenza artificiale, senza redazione né direttore responsabile. I riassunti possono contenere errori: verifica sempre sulle fonti.</p>Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>. <a href="/privacy.html">Privacy</a>.</footer>
 </div>
 <script>
 {
@@ -525,5 +524,6 @@ const tick=()=>{const now=rome();if(now>=S&&now<T){r.classList.add("prep");B.tex
 tick();setInterval(tick,30000)})();</script>
 
 
+<!-- Cloudflare Web Analytics (senza cookie) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3f2a7068a11b4a608d34fbf80d140433"}'></script>
 </body>
 </html>

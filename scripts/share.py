@@ -77,7 +77,7 @@ def card(path, title, cat, color, vs):
     return True
 
 
-CSS = """:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#14121c;color:#e7e4ee;font:18px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+CSS = """@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/web/inter-400.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/web/inter-500.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/web/inter-600.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/web/inter-700.woff2") format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:800;font-display:swap;src:url("/fonts/web/inter-800.woff2") format("woff2")}:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#14121c;color:#e7e4ee;font:18px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 a{color:#b592ff}main{max-width:760px;margin:0 auto;padding:22px 18px 60px}
 .top{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;color:#fff;margin-bottom:26px}.top b{color:#9b6bff}
 .kick{display:inline-block;background:var(--c);color:#fff;font:700 13px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:7px}
@@ -163,13 +163,15 @@ def page(s, ed, base, sec_name, img, url, target, noindex):
 <article>
 {chr(10).join(body)}
 </article>
-<footer>Rassegna automatica realizzata con l'intelligenza artificiale a partire dalle fonti citate, senza redazione né direttore responsabile: per i dettagli fa fede la fonte originale. Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>.</footer>
-</main></body></html>
+<footer>Rassegna automatica realizzata con l'intelligenza artificiale a partire dalle fonti citate, senza redazione né direttore responsabile: per i dettagli fa fede la fonte originale. Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>. <a href="/privacy.html">Privacy</a>.</footer>
+</main>
+<!-- Cloudflare Web Analytics (senza cookie) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "3f2a7068a11b4a608d34fbf80d140433"}}'></script>
+</body></html>
 """
 
 
 def sitemap():
-    urls = [(SITE + "/", None)]
+    urls = [(SITE + "/", None), (SITE + "/privacy.html", None)]
     for f in sorted(glob.glob(os.path.join(ROOT, "n", "*", "*.html"))):
         rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
         urls.append((f"{SITE}/{rel}", rel.split("/")[1]))
