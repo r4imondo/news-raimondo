@@ -6,6 +6,8 @@ Valgono TUTTE le regole di `../EDITORIAL.md` (verifica, fonti lette per intero, 
 inventato, riga di apertura `ev`, approfondimento, `seo_title`/`seo_desc`, copyright, sicurezza, formato
 di `edition.json`), salvo quanto scritto qui.
 
+- Gli `id` delle notizie: solo minuscole, cifre e trattini, massimo 40 caratteri (altrimenti la pagina li scarta).
+
 ## Pubblico e taglio
 
 Il lettore è un imprenditore, un responsabile di produzione, un RSPP o un manutentore di una PMI

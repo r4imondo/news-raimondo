@@ -1,0 +1,181 @@
+{
+ "date": "2026-11-29",
+ "label": "Domenica 29 novembre 2026",
+ "lead": "preposto-nota-inl-regioni-2629",
+ "secs": [
+  [
+   "norme",
+   "Norme e scadenze"
+  ],
+  [
+   "infortuni",
+   "Infortuni e controlli"
+  ],
+  [
+   "tecno",
+   "Tecnologie e protezioni"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "preposto-nota-inl-regioni-2629",
+   "sec": "norme",
+   "kick": "Preposto",
+   "date": "25 novembre",
+   "title": "Preposto, la nota INL-Regioni: si individua, non si delega. Le responsabilità restano personali",
+   "sum": "Con la nota congiunta n. 2629 del 25 novembre, Ispettorato nazionale del lavoro e Conferenza delle Regioni chiariscono che il preposto non è un delegato del datore di lavoro: i suoi compiti e le sue responsabilità discendono direttamente dalla legge, senza bisogno di una delega di funzioni ai sensi dell'art. 16 del D.Lgs. 81/2008.",
+   "ev": {
+    "date": "mercoledì 25 novembre",
+    "place": "Roma"
+   },
+   "facts": [
+    "La nota porta il protocollo 2629 del 25 novembre 2026 ed è firmata da INL e Conferenza delle Regioni e Province autonome, dopo il confronto con il Gruppo tecnico interregionale salute e sicurezza (InSic).",
+    "La delega di funzioni dell'art. 16 trasferisce poteri, doveri e relative responsabilità civili e penali a un altro soggetto, che sostituisce il datore di lavoro negli obblighi delegati.",
+    "Il preposto invece coadiuva il datore nella vigilanza e risponde in modo diretto e personale per i compiti che la legge gli attribuisce, non in quanto delegato.",
+    "L'obbligo del datore di lavoro previsto dall'art. 18, comma 1, lettera b-bis è individuare il preposto, non conferirgli una delega."
+   ],
+   "why": "Molte PMI hanno nominato i preposti con atti scritti modellati sulla delega di funzioni, convinte di trasferire così una parte delle responsabilità. La nota chiarisce che non funziona così: l'individuazione è obbligatoria, ma il datore resta titolare dei propri obblighi, e il preposto risponde dei suoi.",
+   "deep": [
+    "La nota interviene su un equivoco frequente nelle aziende: trattare la nomina del preposto come una forma di delega. INL e Regioni distinguono le due figure in modo netto. La delega dell'art. 16 è uno strumento organizzativo con cui chi ha una posizione di garanzia trasferisce ad altri poteri, doveri e responsabilità, purché ricorrano i requisiti di legge (forma scritta, autonomia di spesa, competenza del delegato).",
+    "Il preposto, invece, non sostituisce nessuno. La sua posizione è originaria: la legge gli attribuisce direttamente compiti di sovrintendenza e vigilanza sull'attività lavorativa, che la Legge 215/2021 ha rafforzato, prevedendo tra l'altro l'intervento diretto per far cessare comportamenti non conformi e, se necessario, l'interruzione dell'attività.",
+    "Per l'impresa la conseguenza pratica è doppia. Da un lato l'individuazione del preposto resta un obbligo del datore di lavoro, sanzionato se omesso. Dall'altro, l'atto di individuazione non alleggerisce la posizione del datore: serve a rendere chiaro chi vigila, con quali poteri e con quale formazione.",
+    "Resta utile mettere per iscritto compiti e poteri effettivamente attribuiti e verificare che la formazione specifica del preposto sia aggiornata. Chi aveva usato modelli di nomina impostati come deleghe può rivederli alla luce della nota, possibilmente con il proprio consulente o RSPP."
+   ],
+   "src": [
+    [
+     "InSic",
+     "https://www.insic.it/sicurezza-sul-lavoro/professioni-della-sicurezza-articoli/nota-inl-2629-2026-preposto-delega-funzioni/",
+     "IT"
+    ]
+   ],
+   "seo_title": "Preposto e delega di funzioni: la nota INL-Regioni 2629",
+   "seo_desc": "Nota INL-Regioni n. 2629/2026: il preposto non è un delegato ex art. 16 D.Lgs. 81/2008. Cosa cambia per il datore di lavoro e come rivedere le nomine.",
+   "pub": "2026-11-26"
+  },
+  {
+   "id": "dlgs-208-2026-algoritmi-dvr",
+   "sec": "norme",
+   "kick": "Testo unico",
+   "date": "14 novembre",
+   "title": "Dal 2 dicembre gli algoritmi entrano nella valutazione dei rischi: cosa cambia con il D.Lgs. 208/2026",
+   "sum": "Il decreto legislativo 2 novembre 2026, n. 208, pubblicato in Gazzetta Ufficiale il 14 novembre, recepisce la direttiva europea sul lavoro tramite piattaforme digitali e modifica gli articoli 2, 15 e 35 del D.Lgs. 81/2008: i rischi legati ai sistemi automatizzati di organizzazione del lavoro diventano oggetto esplicito della prevenzione. Entra in vigore mercoledì 2 dicembre.",
+   "ev": {
+    "date": "mercoledì 2 dicembre",
+    "place": "Italia"
+   },
+   "facts": [
+    "Il decreto attua la direttiva (UE) 2024/2831 ed è pubblicato nella Gazzetta Ufficiale n. 266 del 14 novembre 2026 (Ministero del Lavoro).",
+    "Entra in vigore il 2 dicembre 2026 (Assolombarda, MySolution).",
+    "Modifica espressamente gli articoli 2, 15 e 35 del Testo unico sicurezza.",
+    "L'art. 11 obbliga piattaforme e intermediari a rispettare il D.Lgs. 81/2008 verso i lavoratori coinvolti (Certifico)."
+   ],
+   "why": "Il cuore del decreto riguarda le piattaforme digitali, ma il principio tocca anche le fabbriche: dove turni, ritmi o assegnazione dei compiti sono decisi o suggeriti da software, il documento di valutazione dei rischi dovrà considerare anche questi effetti, dallo stress alla pressione sui tempi.",
+   "deep": [
+    "Il D.Lgs. 208/2026 è nato per regolare il lavoro mediato da piattaforme digitali: presunzione di subordinazione, limiti al trattamento dei dati, trasparenza degli algoritmi, supervisione umana e decisioni rilevanti riservate a persone.",
+    "Sul fronte della sicurezza il decreto inserisce stabilmente nel sistema di prevenzione i rischi derivanti dall'organizzazione algoritmica del lavoro, materia che il Testo unico non contemplava in modo esplicito. Le modifiche agli articoli 2, 15 e 35 riguardano definizioni, misure generali di tutela e riunione periodica.",
+    "Per le PMI manifatturiere l'impatto diretto è limitato se non usano piattaforme di intermediazione. Ma la direzione è chiara: software di pianificazione della produzione, sistemi di assegnazione automatica dei compiti e strumenti di monitoraggio delle prestazioni sono sempre più considerati fattori di rischio da valutare.",
+    "Il consiglio operativo è verificare con l'RSPP se in azienda esistono sistemi automatizzati che incidono su ritmi, turni o carichi di lavoro e, in caso affermativo, prevederne la valutazione al prossimo aggiornamento del DVR."
+   ],
+   "src": [
+    [
+     "Ministero del Lavoro",
+     "https://lavoro.gov.it/notizie/pagine/lavoro-su-piattaforme-recepita-la-direttiva-ue",
+     "GOV"
+    ],
+    [
+     "Assolombarda",
+     "https://www.assolombarda.it/servizi/salute-e-sicurezza-sul-lavoro/informazioni/lavoro-mediante-piattaforme-digitali-focus-su-salute-e-sicurezza",
+     "IT"
+    ],
+    [
+     "Certifico",
+     "https://certifico.com/id/27501",
+     "IT"
+    ]
+   ],
+   "seo_title": "D.Lgs. 208/2026: algoritmi nel DVR dal 2 dicembre",
+   "seo_desc": "Il D.Lgs. 208/2026 modifica il Testo unico sicurezza: dal 2 dicembre 2026 i rischi dei sistemi automatizzati entrano nella valutazione dei rischi aziendale.",
+   "pub": "2026-11-14"
+  },
+  {
+   "id": "osoppo-pittini-morto-operaio",
+   "sec": "infortuni",
+   "kick": "Friuli",
+   "date": "27 novembre",
+   "title": "Osoppo, muore a 26 anni l'operaio schiacciato alla Pittini durante una movimentazione con carroponte",
+   "sum": "Samuele Corva, 26 anni, di Raveo, è morto dopo cinque giorni di ricovero all'ospedale di Udine. Domenica 22 novembre era rimasto schiacciato nello stabilimento siderurgico Pittini di Osoppo mentre un manufatto in acciaio veniva movimentato con un carroponte. Fim, Fiom e Uilm hanno proclamato uno sciopero immediato negli stabilimenti a caldo.",
+   "ev": {
+    "date": "domenica 22 novembre",
+    "time": "intorno alle 9",
+    "place": "Osoppo (Udine), stabilimento Pittini"
+   },
+   "facts": [
+    "L'incidente è avvenuto durante la sostituzione di un manufatto in acciaio movimentato con un carroponte; le cause sono in corso di accertamento (Messaggero Veneto).",
+    "Il dipartimento di prevenzione dell'AsuFc sta verificando modalità dell'operazione, condizioni del carroponte e rispetto delle procedure; l'autorità giudiziaria è stata informata e la produzione nell'area è sospesa.",
+    "Lo sciopero proclamato da Fim Cisl Fvg, Fiom Cgil Udine e Uilm Uil Udine ha riguardato acciaieria e laminatoio, compresa Nuova Metallurgica, fino alle 6 di sabato 28 novembre."
+   ],
+   "why": "Le operazioni di sollevamento e movimentazione di carichi pesanti restano tra le più esposte a infortuni gravi. Le verifiche annunciate su procedure e condizioni dell'apparecchio sono le stesse che ogni azienda con carriponte dovrebbe poter documentare in qualsiasi momento.",
+   "deep": [
+    "Secondo il Messaggero Veneto, l'incidente è avvenuto domenica 22 novembre intorno alle 9, durante la sostituzione di un manufatto in acciaio che veniva movimentato con un carroponte. Samuele Corva ha riportato gravi traumi alla testa e al torace ed è morto dopo cinque giorni all'ospedale Santa Maria della Misericordia di Udine.",
+    "Sul posto sono intervenuti il 118, i vigili del fuoco di Gemona e i carabinieri. Gli ispettori del dipartimento di prevenzione dovranno chiarire come era organizzata l'operazione, in che condizioni era il carroponte e se le procedure sono state rispettate. Al momento la dinamica non è stata accertata.",
+    "I sindacati metalmeccanici hanno chiesto piena luce sulle responsabilità e hanno fermato gli impianti a caldo fino all'alba di sabato. Il sindaco di Raveo ha ricordato il giovane come un ragazzo ben voluto da tutti.",
+    "Per le imprese il caso richiama tre verifiche di base sugli apparecchi di sollevamento: le verifiche periodiche obbligatorie, le procedure scritte per le operazioni non ordinarie come le sostituzioni, e la formazione specifica di chi le esegue e di chi ne sorveglia l'area."
+   ],
+   "src": [
+    [
+     "Messaggero Veneto",
+     "https://www.messaggeroveneto.it/cronaca/osoppo-morto-loperaio-di-26-anni-schiacciato-da-un-manufatto-dacciaio-alla-pittini-xar810hg",
+     "IT"
+    ]
+   ],
+   "seo_title": "Osoppo, operaio di 26 anni muore alla Pittini",
+   "seo_desc": "Samuele Corva, 26 anni, è morto dopo l'infortunio del 22 novembre alla Pittini di Osoppo durante una movimentazione con carroponte. Indagini e sciopero.",
+   "pub": "2026-11-27"
+  },
+  {
+   "id": "regolamento-macchine-2023-1230",
+   "sec": "tecno",
+   "kick": "Regolamento macchine",
+   "date": "29 novembre",
+   "title": "Regolamento macchine, mancano 52 giorni: dal 20 gennaio 2027 cybersicurezza e IA diventano requisiti di sicurezza",
+   "sum": "Dal 20 gennaio 2027 il Regolamento (UE) 2023/1230 sostituisce la Direttiva macchine 2006/42/CE e si applica direttamente in tutti gli Stati membri. Le macchine immesse sul mercato da quella data dovranno rispettare i nuovi requisiti, tra cui la protezione da attacchi informatici e le regole per i sistemi con comportamento autonomo.",
+   "ev": {
+    "date": "mercoledì 20 gennaio 2027",
+    "place": "Unione europea"
+   },
+   "facts": [
+    "Il Regolamento è stato adottato il 14 giugno 2023 e si applica dal 20 gennaio 2027; da quella data la Direttiva 2006/42/CE è abrogata (UL, Certifico).",
+    "La Legge 17 marzo 2026 n. 36, art. 9, delega il Governo ad adeguare la normativa nazionale (Certifico).",
+    "Il testo è stato modificato dal Regolamento (UE) 2026/1744 dell'8 luglio 2026, nell'ambito della semplificazione delle regole sull'intelligenza artificiale (Certifico).",
+    "Le macchine dell'ex Allegato IV vengono ricollocate nei nuovi Allegati IA e IB, con procedure di valutazione della conformità che possono cambiare (TÜV Nord)."
+   ],
+   "why": "Il Regolamento riguarda prima di tutto i costruttori, ma tocca anche le PMI che acquistano, modificano o assemblano macchine: chi apporta una modifica sostanziale può diventare a sua volta fabbricante, e una macchina collegata in rete dovrà essere protetta anche dagli attacchi informatici.",
+   "deep": [
+    "Il nuovo Regolamento conserva gran parte dell'impianto della Direttiva, ma diventa direttamente applicabile senza recepimento nazionale e introduce obblighi nuovi lungo tutta la filiera: fabbricanti, importatori, distributori.",
+    "Le novità più rilevanti riguardano la cybersicurezza delle macchine connesse, con requisiti contro manomissioni che possano compromettere la sicurezza, e i sistemi con comportamento autonomo o basati su IA, che devono restare entro limiti definiti e prevedibili.",
+    "Cambia anche la classificazione delle macchine ad alto rischio: l'ex Allegato IV confluisce nei nuovi Allegati IA e IB, e per alcune categorie servirà l'organismo notificato. Le istruzioni potranno essere fornite in formato digitale.",
+    "Per una PMI utilizzatrice la domanda pratica è se nei prossimi mesi acquisterà macchine nuove o farà modifiche importanti a quelle esistenti. In entrambi i casi conviene chiedere fin d'ora ai fornitori come intendono garantire la conformità al Regolamento dopo il 20 gennaio."
+   ],
+   "src": [
+    [
+     "UL Solutions",
+     "https://www.ul.com/resources/navigating-new-eu-machinery-regulation-eu-20231230",
+     "EN"
+    ],
+    [
+     "Certifico",
+     "https://certifico.com/id/25848",
+     "IT"
+    ],
+    [
+     "TÜV Nord",
+     "https://www.tuev-nord.de/en/services/audit-and-expertise/product-certification/machinery-regulation/",
+     "EN"
+    ]
+   ],
+   "seo_title": "Regolamento macchine 2023/1230: cosa cambia dal 2027",
+   "seo_desc": "Dal 20 gennaio 2027 il Regolamento macchine 2023/1230 sostituisce la Direttiva 2006/42/CE: cybersicurezza, IA, nuovi allegati e cosa devono fare le PMI.",
+   "pub": "2026-11-29"
+  }
+ ]
+}

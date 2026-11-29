@@ -3,6 +3,8 @@
 Questo file è la fonte di verità per chi prepara l'edizione del mattino (persona o agente AI).
 Il sito legge un solo file: `edition.json`. Ogni mattina va riscritto per intero.
 
+- Gli `id` delle notizie: solo minuscole, cifre e trattini, massimo 40 caratteri (altrimenti la pagina li scarta).
+
 ## Pubblico e posizionamento
 
 Lettori: imprenditori e manager di PMI italiane B2B (manifattura, industria, 500K–5M€ di fatturato),
