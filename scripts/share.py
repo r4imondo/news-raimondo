@@ -15,7 +15,7 @@ import glob, html, json, os, re, sys
 SITE = "https://news.raimondo.it"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COL = {"ind": "#d97706", "inc": "#ca8a04", "ads": "#753cef", "ia": "#e0306a", "geo": "#0284c7",
-       "sci": "#0f766e", "uap": "#16a34a", "norme": "#ef7d00", "infortuni": "#dc2626", "tecno": "#0e7490", "bandi": "#ca8a04", "lavoro": "#059669", "regole": "#2563eb"}
+       "sci": "#0f766e", "uap": "#16a34a", "norme": "#ef7d00", "infortuni": "#dc2626", "tecno": "#0e7490", "bandi": "#ca8a04", "cons": "#24729b", "brand": "#b45309", "inno": "#0f766e", "metodi": "#6d28d9", "lavoro": "#059669", "regole": "#2563eb"}
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
         "settembre", "ottobre", "novembre", "dicembre"]
 
@@ -40,15 +40,29 @@ def seo_desc(s):
     return cut(d, 158)
 
 
-def card(path, title, cat, color, vs, brand=None):
+BRANDS = {
+    "tecnopiu/": {"label": "Tecno Più · Sicurezza industriale",
+                  "pal": {"bg": "#25282d", "ell": "#3a3f46", "bar": "#ef7d00", "vs": "#e25303"},
+                  "rep": (("<b>[R]</b> News.Raimondo.it", "<b>Tecno Più</b> Sicurezza industriale"), (" | News.Raimondo.it</title>", " | Tecno Più</title>"),
+                          ('content="News.Raimondo.it"', 'content="Tecno Più"'), ("#9b6bff", "#f59a3a"), ("#b592ff", "#ffb15c"), ("#753cef", "#ef7d00"),
+                          ("#e0306a", "#e25303"), ("#14121c", "#25282d"), ("#1d1a28", "#2f3339"))},
+    "beyond/": {"label": "Beyond Research Group · Consumatori e brand",
+                "pal": {"bg": "#1c2731", "ell": "#2a3d4c", "bar": "#24729b", "vs": "#2a86b8"},
+                "rep": (("<b>[R]</b> News.Raimondo.it", "<b>Beyond</b> Consumatori e brand"), (" | News.Raimondo.it</title>", " | Beyond Research Group</title>"),
+                        ('content="News.Raimondo.it"', 'content="Beyond Research Group"'), ("#9b6bff", "#7cc4dc"), ("#b592ff", "#a4d6e1"), ("#753cef", "#24729b"),
+                        ("#e0306a", "#2a86b8"), ("#14121c", "#1c2731"), ("#1d1a28", "#24313b"))},
+}
+
+def card(path, title, cat, color, vs, brand=None, pal=None):
+    pal = pal or {"bg": "#25282d", "ell": "#3a3f46", "bar": "#ef7d00", "vs": "#e0306a"}
     try:
         from PIL import Image, ImageDraw, ImageFont
     except Exception:
         return False
     W, H = 1200, 630
-    im = Image.new("RGB", (W, H), "#25282d" if brand else "#14121c")
+    im = Image.new("RGB", (W, H), pal["bg"] if brand else "#14121c")
     d = ImageDraw.Draw(im)
-    d.ellipse((820, -260, 1420, 340), fill="#3a3f46" if brand else "#2a1c55")
+    d.ellipse((820, -260, 1420, 340), fill=pal["ell"] if brand else "#2a1c55")
     d.rectangle((0, 0, 14, H), fill=color)
     fx = os.path.join(ROOT, "fonts", "Inter-ExtraBold.otf"); fm = os.path.join(ROOT, "fonts", "Inter-Medium.otf")
     big = lambda s: ImageFont.truetype(fx, s)
@@ -57,7 +71,7 @@ def card(path, title, cat, color, vs, brand=None):
     d.rounded_rectangle((70, 64, 70 + tw + 36, 64 + 52), 10, fill=color)
     d.text((88, 72), lab, font=f, fill="#ffffff")
     if vs:
-        d.rounded_rectangle((70 + tw + 56, 64, 70 + tw + 56 + 112, 116), 10, fill="#e0306a")
+        d.rounded_rectangle((70 + tw + 56, 64, 70 + tw + 56 + 112, 116), 10, fill=pal["vs"] if brand else "#e0306a")
         d.text((70 + tw + 74, 72), "1vs1", font=ImageFont.truetype(fx, 30), fill="#ffffff")
     for size in (76, 68, 60, 54, 48, 42):
         fo = big(size); lines = []; cur = ""
@@ -71,7 +85,7 @@ def card(path, title, cat, color, vs, brand=None):
     for ln in lines:
         d.text((70, y), ln, font=fo, fill="#ffffff"); y += size * 1.12
     if brand:
-        d.rectangle((70, 548, 420, 554), fill="#ef7d00")
+        d.rectangle((70, 548, 420, 554), fill=pal["bar"])
         d.text((70, 568), brand, font=ImageFont.truetype(fx, 34), fill="#ffffff")
     else:
         d.rectangle((70, 548, 330, 554), fill="#753cef"); d.rectangle((330, 548, 420, 554), fill="#e0306a")
@@ -203,16 +217,14 @@ def main():
         if not re.match(r"^[a-z0-9-]{1,80}$", sid): continue
         cat = names.get(s["sec"], s.get("kick", ""))
         img = f"{SITE}/{base}thumb.png"
-        tp = base == "tecnopiu/"
-        if card(os.path.join(out, sid + ".png"), s["title"], cat, COL.get(s["sec"], "#753cef"), bool(s.get("vs")), "Tecno Più · Sicurezza industriale" if tp else None):
+        B = BRANDS.get(base)
+        if card(os.path.join(out, sid + ".png"), s["title"], cat, COL.get(s["sec"], "#753cef"), bool(s.get("vs")), B["label"] if B else None, B["pal"] if B else None):
             img = f"{SITE}/{base}n/{date}/{sid}.png"
         url = f"{SITE}/{base}n/{date}/{sid}.html"
         target = f"{SITE}/{base}?d={date}#{sid}"
         h = page(s, ed, base, cat, img, url, target, noindex=bool(base))
-        if tp:
-            for a, b in (("<b>[R]</b> News.Raimondo.it", "<b>Tecno Più</b> Sicurezza industriale"), (" | News.Raimondo.it</title>", " | Tecno Più</title>"),
-                         ('content="News.Raimondo.it"', 'content="Tecno Più"'), ("#9b6bff", "#f59a3a"), ("#b592ff", "#ffb15c"), ("#753cef", "#ef7d00"),
-                         ("#e0306a", "#e25303"), ("#14121c", "#25282d"), ("#1d1a28", "#2f3339"), ("nell'edizione di <a", "nell'edizione di <a")):
+        if B:
+            for a, b in B["rep"]:
                 h = h.replace(a, b)
         open(os.path.join(out, sid + ".html"), "w", encoding="utf-8").write(h)
         n += 1

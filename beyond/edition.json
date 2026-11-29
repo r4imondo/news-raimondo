@@ -1,0 +1,148 @@
+{
+ "date": "2026-11-29",
+ "label": "Domenica 29 novembre 2026",
+ "lead": "cyber-week-2026-agenti-ai-acquisti",
+ "secs": [
+  [
+   "cons",
+   "Consumatori"
+  ],
+  [
+   "inno",
+   "Innovazione"
+  ],
+  [
+   "metodi",
+   "Ricerca e metodi"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "black-friday-usa-negozi-vuoti-o-pieni",
+   "sec": "cons",
+   "vs": true,
+   "kick": "Black Friday",
+   "date": "28 novembre",
+   "pub": "2026-11-28",
+   "title": "Black Friday negli Stati Uniti: negozi più vuoti o spesa in negozio in crescita? I dati si contraddicono",
+   "sum": "Il giorno dopo il Black Friday i principali misuratori raccontano due storie diverse. I contatori di passaggi nei negozi registrano meno visitatori dell'anno scorso, mentre i dati sui pagamenti di Mastercard indicano la spesa in negozio più alta dal 2022. Anche sull'online Adobe e Salesforce danno crescite diverse.",
+   "ev": {
+    "date": "venerdì 27 novembre",
+    "place": "Stati Uniti"
+   },
+   "facts": [
+    "Adobe Analytics: vendite online del Black Friday a 13,1 miliardi di dollari, +11% sul 2025, sopra la sua previsione (Associated Press).",
+    "Mastercard SpendingPulse: vendite totali +5,8% esclusi carburante e auto, spesa in negozio +3,8%, la crescita più alta dal 2022.",
+    "RetailNext: visitatori nei negozi -2,9%; Sensormatic: passaggi -4,2% rispetto al Black Friday precedente.",
+    "Salesforce: volume degli ordini +5%, vendite online globali record a 82,7 miliardi di dollari, di cui 19,1 negli Stati Uniti."
+   ],
+   "a": {
+    "h": "Il Black Friday si sposta online e i negozi si svuotano",
+    "who": "La lettura dei contatori di traffico e di Adobe",
+    "pts": [
+     "RetailNext conta il 2,9% di visitatori in meno nei negozi rispetto all'anno scorso, Sensormatic il 4,2% in meno.",
+     "Adobe, che osserva oltre mille miliardi di visite ai siti dei rivenditori statunitensi, misura l'online a +11%, sopra la propria previsione.",
+     "Secondo l'Associated Press anche il maltempo può aver ridotto le visite nei punti vendita."
+    ]
+   },
+   "b": {
+    "h": "No: in negozio si spende di più, e conta anche l'inflazione",
+    "who": "La lettura di Mastercard e Salesforce",
+    "pts": [
+     "Mastercard SpendingPulse, che misura tutte le forme di pagamento compreso il contante, vede la spesa in negozio a +3,8%, il massimo dal 2022.",
+     "La sua economista Michelle Meyer stima che metà della crescita attesa per le feste verrà dall'aumento dei prezzi.",
+     "Salesforce, con dati su oltre 1,5 miliardi di acquirenti nel mondo, registra ordini online in crescita del 5%, meno della metà della crescita in valore misurata da Adobe."
+    ]
+   },
+   "why": "Le due tesi misurano cose diverse: le persone che entrano in negozio, i soldi spesi, il valore o il numero degli ordini, su basi dati diverse. Meno visitatori che spendono di più, con prezzi più alti, possono convivere. Per un brand la lezione è non leggere un solo indicatore e chiedere sempre che cosa misura e su quale campione.",
+   "src": [
+    [
+     "Associated Press (via News4Jax)",
+     "https://www.news4jax.com/business/2026/11/28/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals/",
+     "EN"
+    ],
+    [
+     "IndexBox",
+     "https://www.indexbox.io/blog/black-friday-online-sales-hit-record-131-billion-as-store-traffic-declines/",
+     "EN"
+    ]
+   ],
+   "seo_title": "Black Friday 2026 USA: negozi vuoti o spesa in crescita?",
+   "seo_desc": "Black Friday 2026 negli Stati Uniti: Adobe, Mastercard, Salesforce e RetailNext misurano cose diverse. Perché i dati su online e negozi si contraddicono."
+  },
+  {
+   "id": "cyber-week-2026-agenti-ai-acquisti",
+   "sec": "inno",
+   "kick": "Agenti AI",
+   "date": "19 novembre",
+   "pub": "2026-11-19",
+   "title": "Cyber Week, un acquisto online su cinque passa dall'intelligenza artificiale: le stime di Salesforce",
+   "sum": "Secondo le previsioni di Salesforce per la Cyber Week in corso fino a lunedì 30 novembre, 75,8 miliardi di dollari di vendite online nel mondo saranno influenzati da assistenti e agenti di intelligenza artificiale, il 21% del totale. Il traffico generato dall'AI verso i siti dei rivenditori è più che raddoppiato.",
+   "ev": {
+    "date": "da martedì 24 a lunedì 30 novembre",
+    "place": "mondo"
+   },
+   "facts": [
+    "Salesforce prevede 357 miliardi di dollari di vendite online globali nella Cyber Week, +6%, e 84 miliardi negli Stati Uniti.",
+    "La quota influenzata da AI e agenti è stimata in 75,8 miliardi, +13% rispetto ai 67 miliardi del 2025.",
+    "Il traffico dall'AI verso i siti dei rivenditori cresce del 104% annuo; il 20% del traffico delle feste sarà non umano.",
+    "Le stime vengono dallo Shopping Index di Salesforce: oltre 1,5 miliardi di acquirenti e 89 paesi, Italia compresa tra i 18 mercati principali."
+   ],
+   "why": "Se una parte crescente delle scelte passa da un assistente che confronta prodotti e prezzi, il brand deve convincere anche la macchina, non solo la persona: schede prodotto complete, recensioni e notorietà costruita prima diventano decisive. Va però ricordato che la definizione di vendita influenzata dall'AI è di Salesforce e non è verificata da terzi.",
+   "deep": [
+    "Salesforce ha pubblicato le previsioni il 19 novembre, alla vigilia della settimana che va da martedì 24 a lunedì 30 novembre. Il dato più citato riguarda l'intelligenza artificiale: 75,8 miliardi di dollari di vendite, il 21% del totale globale, sarebbero influenzati da raccomandazioni personalizzate, assistenti conversazionali e agenti che cercano e confrontano offerte.",
+    "L'azienda segnala anche che le vendite online tra il 1° ottobre e il 15 novembre sono cresciute del 5,5% nel mondo, nonostante un pessimismo dei consumatori più alto rispetto all'anno scorso. Le categorie con gli sconti più forti sono bellezza e abbigliamento.",
+    "Le stime vanno lette con prudenza. Salesforce vende piattaforme di commercio elettronico e agenti AI ai rivenditori, e la definizione di vendita influenzata dall'AI è sua. Già lo scorso anno, commentando dati analoghi, gli analisti avevano osservato che poche fonti esterne confermavano un impatto di quella portata.",
+    "Per un'azienda di beni di consumo la domanda pratica è come compaiono i propri prodotti quando un consumatore chiede consiglio a un assistente AI. È un tema nuovo anche per la ricerca di mercato, che sta iniziando a misurare questa fase del percorso d'acquisto."
+   ],
+   "src": [
+    [
+     "Salesforce",
+     "https://www.salesforce.com/news/?p=96868",
+     "EN"
+    ],
+    [
+     "TechTarget",
+     "https://www.techtarget.com/searchcustomerexperience/opinion/At-this-juncture-AIs-influence-on-e-commerce-is-still-muddy",
+     "EN"
+    ]
+   ],
+   "seo_title": "Cyber Week 2026: il 21% degli acquisti passa dall'AI",
+   "seo_desc": "Salesforce stima 75,8 miliardi di dollari di vendite influenzate da AI e agenti nella Cyber Week 2026: cosa significa per i brand e quanto fidarsi."
+  },
+  {
+   "id": "wpp-viewerslogic-panel-llm-acquisti",
+   "sec": "metodi",
+   "kick": "Misurazione",
+   "date": "25 novembre",
+   "pub": "2026-11-25",
+   "title": "WPP misura come ChatGPT e simili cambiano gli acquisti: un panel di 10.000 britannici tracciato via app",
+   "sum": "WPP Media ha annunciato una collaborazione con la società di misurazione Viewerslogic per studiare il percorso d'acquisto dei consumatori e in particolare l'influenza dei modelli linguistici come ChatGPT sulla scoperta dei brand. Un panel di 10.000 consumatori britannici registra in modo passivo, tramite app, TV, pubblicità, navigazione, acquisti e uso dell'AI.",
+   "ev": {
+    "date": "mercoledì 25 novembre",
+    "place": "Londra, conferenza NextM di WPP Media"
+   },
+   "facts": [
+    "Il panel conta 10.000 consumatori del Regno Unito che partecipano volontariamente installando un'app (Daily Research News Online).",
+    "L'app rileva ogni giorno visione TV, esposizione pubblicitaria su più piattaforme, navigazione da mobile, acquisti e uso di modelli linguistici.",
+    "Rich Kirk, EVP Planning di WPP Media UK, sostiene che i fondamentali del percorso d'acquisto restano simili e che la pubblicità di brand prepara le risposte dei consumatori alle raccomandazioni dell'AI."
+   ],
+   "why": "Sondaggi e focus group faticano a cogliere un passaggio che spesso il consumatore non ricorda né dichiara: la domanda fatta a un assistente AI prima di scegliere. La raccolta passiva su panel con consenso è una delle strade per misurarlo, e sarà probabilmente una delle richieste dei clienti alle società di ricerca nei prossimi mesi.",
+   "deep": [
+    "L'accordo è stato presentato alla conferenza NextM di WPP Media e riportato da Daily Research News Online, che riprende The Media Leader. Viewerslogic è guidata dal fondatore Ronny Golan.",
+    "Il metodo è quello della misurazione passiva: i partecipanti scelgono di installare un'app che registra in background il comportamento sul telefono. In questo modo si può collegare l'esposizione a una pubblicità a ciò che la persona fa dopo, comprese le domande poste a un modello linguistico e l'eventuale acquisto.",
+    "Per WPP l'obiettivo è osservare in tempo reale come l'AI sta cambiando la fase finale della scelta. La tesi di Kirk è prudente: il percorso non è stravolto, e la notorietà costruita prima resta ciò che orienta anche le risposte dell'AI.",
+    "Il panel riguarda solo il Regno Unito e non sono stati pubblicati risultati. Per chi fa ricerca in Italia il tema aperto è come combinare dati passivi, che dicono cosa le persone fanno, con interviste e analisi qualitative, che spiegano perché lo fanno."
+   ],
+   "src": [
+    [
+     "Daily Research News Online",
+     "https://www.mrweb.com/drno/news40658.htm",
+     "EN"
+    ]
+   ],
+   "seo_title": "WPP e Viewerslogic: panel per misurare l'influenza AI",
+   "seo_desc": "WPP Media e Viewerslogic tracciano 10.000 consumatori britannici via app per capire come ChatGPT e gli altri chatbot cambiano la scelta dei brand."
+  }
+ ]
+}
