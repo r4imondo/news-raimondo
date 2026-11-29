@@ -1,7 +1,8 @@
 # UFO · News.Raimondo.it — regole per l'edizione automatica
 
 Giornale gemello di News.Raimondo.it, pubblicato in `/ufo/` e NON linkato da nessuna parte.
-Grafica e funzionamento sono identici al giornale principale; cambiano solo argomento e quantità.
+Grafica e funzionamento sono identici al giornale principale; cambiano argomento, quantità e periodicità:
+il giornale UFO è SETTIMANALE ed esce ogni domenica mattina.
 Valgono TUTTE le regole di `../EDITORIAL.md` (verifica, fonti lette per intero, freschezza 48 ore,
 1vs1, approfondimento, copyright, sicurezza, formato di `edition.json`), salvo quanto scritto qui.
 
@@ -16,9 +17,10 @@ extraterrestre, tecnosegnature e SETI, smentite e spiegazioni).
 
 ## Quantità e consumo
 
-Al massimo 6 notizie. Al massimo 3 fonti aperte per notizia (più una per la controparte del 1vs1).
-Per questo giornale la finestra di freschezza è di 72 ore (non 48): le notizie sul tema sono poche.
-Meglio un'edizione corta (anche 1-3 notizie) che notizie vecchie o deboli.
+Al massimo 8 notizie. Al massimo 3 fonti aperte per notizia (più una per la controparte del 1vs1).
+Finestra di freschezza: gli ultimi 7 giorni (dal lunedì precedente alla domenica dell'edizione).
+Non ripetere notizie già pubblicate nelle edizioni precedenti, salvo sviluppi nuovi.
+Meglio un'edizione corta che notizie vecchie o deboli.
 
 Registro obbligatorio: a OGNI esecuzione aggiungere in fondo a `ufo/LOG.md` una riga
 `AAAA-MM-GG HH:MM · notizie pubblicate N (1vs1 M) · ricerche X · pagine aperte Y · note`
