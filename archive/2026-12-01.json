@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "label": "Martedì 1 dicembre 2026",
+  "lead": "anthropic-pausa-60-90-giorni-amodei",
+  "secs": [
+    [
+      "ia",
+      "Intelligenza artificiale"
+    ]
+  ],
+  "stories": [
+    {
+      "id": "anthropic-pausa-60-90-giorni-amodei",
+      "sec": "ia",
+      "kick": "Anthropic",
+      "date": "30 novembre",
+      "title": "Anthropic rinvia il prossimo modello e chiede al Congresso una pausa di 60-90 giorni prima che l'AI migliori se stessa",
+      "sum": "Il CEO Dario Amodei propone che i laboratori attendano 60-90 giorni dopo l'addestramento di un modello molto più capace prima di usarlo per progettare i successori. Anthropic applica già una versione di 14 giorni e ha spostato di almeno sei settimane, da novembre a gennaio, l'avvio dell'addestramento del prossimo modello.",
+      "why": "Chi usa modelli Anthropic in azienda dovrebbe aspettarsi un possibile rallentamento nei rilasci dei modelli più avanzati, e un dibattito normativo americano che potrebbe toccare anche i fornitori di AI usati dalle PMI.",
+      "ev": {
+        "date": "lunedì 30 novembre"
+      },
+      "seo_title": "Anthropic e Amodei: pausa di 60-90 giorni sull'AI",
+      "seo_desc": "Anthropic rinvia a gennaio l'addestramento del prossimo modello e propone una pausa di 60-90 giorni: fatti, cifre e richieste del saggio di Amodei.",
+      "deep": [
+        "Il 30 novembre 2026 Dario Amodei, CEO di Anthropic, ha pubblicato sul suo sito il saggio «We Must Pace the Frontier, Part 2», secondo capitolo di un intervento uscito a settembre. Il cuore della proposta è un periodo di attesa, dell'ordine di 60-90 giorni, durante il quale un modello di frontiera molto più capace non verrebbe usato per migliorare i modelli futuri.",
+        "Nel saggio Anthropic descrive le misure già prese: l'avvio dell'addestramento del prossimo modello viene spostato di almeno sei settimane, da novembre a gennaio, e il ritardo sarà esteso se i progressi sulla sicurezza non saranno giudicati sufficienti. Oltre un centinaio di persone in più sono state assegnate ad allineamento, sicurezza e monitoraggio, e secondo l'azienda sono stati corretti oltre 18.000 problemi di sicurezza nei sistemi interni. Anthropic precisa che il rinvio non nasce da incidenti di sicurezza e che ha ritardato la distribuzione interna completa di un modello di frontiera, sospendendo il rilascio generale di nuovi modelli in attesa di classificatori migliori contro l'uso improprio.",
+        "Sul piano politico Amodei elenca cinque principi per una legge: valutazione dei rischi, test e audit, valutatori esterni con accesso da dipendente, un limite di velocità contro l'auto-miglioramento ricorsivo e un ritmo regolato della frontiera. Chiede al Congresso di inserire nella legge annuale sulla difesa le proposte MATCH, AI OVERWATCH e Chip Security.",
+        "Reuters ricorda che METR, valutatore indipendente, ha stimato che i modelli di Anthropic migliorano quasi il doppio più in fretta con l'aiuto dell'AI. Nelle fonti lette non compaiono ancora reazioni di governi o concorrenti a questo secondo saggio."
+      ],
+      "src": [
+        [
+          "Dario Amodei, We Must Pace the Frontier, Part 2",
+          "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "EN"
+        ],
+        [
+          "Reuters (via Investing.com)",
+          "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
+          "EN"
+        ]
+      ]
+    },
+    {
+      "id": "nvidia-compliance-export-huang-camera",
+      "sec": "ia",
+      "kick": "Nvidia",
+      "date": "30 novembre",
+      "title": "Nvidia rafforza i controlli sull'export dei chip: nuovo responsabile compliance sotto Huang, tracciamento obbligatorio per i cloud esteri",
+      "sum": "Nvidia annuncia tre nuovi ruoli su compliance e sicurezza nazionale, tutti sotto il CEO Jensen Huang, e richiederà ai fornitori cloud non statunitensi lo strumento Fleet Intelligence, che oggi copre oltre 100.000 GPU. Martedì 1 dicembre Huang sarà ascoltato a porte chiuse da tre commissioni della Camera USA.",
+      "why": "Le regole sull'export dei chip AI incidono su prezzi, disponibilità e localizzazione della potenza di calcolo da cui dipendono molti servizi AI che le imprese europee comprano in cloud.",
+      "ev": {
+        "date": "lunedì 30 novembre"
+      },
+      "seo_title": "Nvidia export chip: più controlli e compliance sotto Huang",
+      "seo_desc": "Nvidia crea tre nuovi ruoli su compliance e sicurezza nazionale e impone Fleet Intelligence ai cloud esteri: cosa cambia sull'export dei chip e i dubbi.",
+      "deep": [
+        "Il 30 novembre 2026 Nvidia ha annunciato un ampliamento dei programmi di conformità su sicurezza nazionale ed export, per controllare come la sua tecnologia viene venduta, impiegata e resa accessibile nel mondo. Nel comunicato il CEO Jensen Huang afferma che tutelare la sicurezza nazionale americana è una priorità centrale per l'azienda.",
+        "Le novità organizzative sono tre ruoli: un responsabile della compliance che riporta al CEO e al consiglio di amministrazione, un responsabile della sicurezza che riporta direttamente al CEO e un vicepresidente per intelligence globale e sicurezza nazionale, anch'esso sotto il CEO. Per la compliance Nvidia sta valutando candidati esterni.",
+        "Sul fronte operativo Nvidia richiederà ai fornitori cloud non statunitensi che noleggiano i suoi chip lo strumento Fleet Intelligence, con cui i clienti possono verificare identità e posizione dei prodotti per gli audit del Dipartimento del Commercio. Lo strumento, introdotto nel 2025, copre oggi oltre 100.000 GPU da data center. L'azienda applicherà in tutto il mondo le nuove norme americane sull'accesso remoto al cloud e dice di sostenere una legge del Congresso che le renda stabili.",
+        "Reuters riporta che la scelta di collocare la compliance sotto Huang ha sollevato dubbi di governance: Nvidia non ha risposto alla richiesta di chiarimenti. Secondo Reuters, Huang ha detto che non ci sono prove di dirottamento dei chip e sarà interrogato sotto giuramento il 1 dicembre da tre commissioni della Camera, secondo un portavoce della commissione Esteri. Adrian Balfour, consulente, osserva che la domanda chiave è quale linea di riporto abbia davvero autorità; John Busenbark, docente di management a Notre Dame, giudica il ruolo «almost certainly more ceremonial than substantive»."
+      ],
+      "src": [
+        [
+          "Nvidia Newsroom",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "EN"
+        ],
+        [
+          "Reuters (via Investing.com)",
+          "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
+          "EN"
+        ]
+      ]
+    }
+  ]
+}

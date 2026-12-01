@@ -1,357 +1,75 @@
 {
-  "date": "2026-11-29",
-  "label": "Domenica 29 novembre 2026",
-  "lead": "cina-profitti-industriali-ottobre-2026",
+  "date": "2026-12-01",
+  "label": "Martedì 1 dicembre 2026",
+  "lead": "anthropic-pausa-60-90-giorni-amodei",
   "secs": [
-    [
-      "ind",
-      "Economia e industria"
-    ],
-    [
-      "inc",
-      "Incentivi e formazione"
-    ],
-    [
-      "ads",
-      "Marketing e AI"
-    ],
     [
       "ia",
       "Intelligenza artificiale"
-    ],
-    [
-      "geo",
-      "Geopolitica e mercati"
-    ],
-    [
-      "sci",
-      "Scienza e filosofia"
     ]
   ],
   "stories": [
     {
-      "id": "anthropic-ipo-scontro-movimento-safety",
+      "id": "anthropic-pausa-60-90-giorni-amodei",
       "sec": "ia",
       "kick": "Anthropic",
-      "date": "28 novembre",
-      "vs": true,
-      "title": "Anthropic dopo la Borsa: il laboratorio della sicurezza accusato dal movimento che l'ha fatto nascere",
-      "sum": "Un'inchiesta di Fortune ricostruisce le tensioni dentro e attorno ad Anthropic, quotata in Borsa a novembre. Ex dipendenti e figure storiche della sicurezza AI accusano l'azienda di aver tradito la sua missione e di spingere la corsa verso sistemi sempre più potenti. Anthropic replica che la sicurezza resta al centro e che rallenterà lo sviluppo se servirà.",
-      "why": "Chi adotta Claude nei processi aziendali sceglie un fornitore anche per le sue garanzie su sicurezza e governance: capire se reggono alla pressione degli azionisti aiuta a valutare il rischio di dipendere da un solo modello.",
-      "seo_title": "Anthropic dopo l'IPO, scontro con il movimento safety",
-      "seo_desc": "Anthropic quotata in Borsa e accusata da ex dipendenti e dal movimento per la sicurezza AI: fatti, numeri e le due tesi a confronto su missione e profitti.",
-      "facts": [
-        "Anthropic, fondata nel 2021 da sette ex dipendenti di OpenAI guidati da Dario e Daniela Amodei, si è quotata a novembre 2026: a fine prima seduta valeva circa 1.760 miliardi di dollari, poi scesi verso i 1.000 miliardi (Fortune).",
-        "Il prospetto di quotazione avverte che l'AI avanzata potrebbe comportare rischi catastrofici o esistenziali per l'umanità; i dipendenti sono oltre 5.000.",
-        "Prima della quotazione è uscito il MisAnthropic Statement, promosso da Dan Hendrycks (Center for AI Safety), che definisce Anthropic un'azienda AI non sicura: 89 firmatari al lancio, tra cui Steven Pinker, Max Tegmark e il cofondatore di xAI Igor Babuschkin.",
-        "Il valutatore esterno METR ha concluso che il ritmo della ricerca AI dentro Anthropic è quasi raddoppiato in un anno, soprattutto grazie all'automazione, ma ha segnalato che l'azienda ha oscurato gran parte delle prove."
+      "date": "30 novembre",
+      "title": "Anthropic rinvia il prossimo modello e chiede al Congresso una pausa di 60-90 giorni prima che l'AI migliori se stessa",
+      "sum": "Il CEO Dario Amodei propone che i laboratori attendano 60-90 giorni dopo l'addestramento di un modello molto più capace prima di usarlo per progettare i successori. Anthropic applica già una versione di 14 giorni e ha spostato di almeno sei settimane, da novembre a gennaio, l'avvio dell'addestramento del prossimo modello.",
+      "why": "Chi usa modelli Anthropic in azienda dovrebbe aspettarsi un possibile rallentamento nei rilasci dei modelli più avanzati, e un dibattito normativo americano che potrebbe toccare anche i fornitori di AI usati dalle PMI.",
+      "ev": {
+        "date": "lunedì 30 novembre"
+      },
+      "seo_title": "Anthropic e Amodei: pausa di 60-90 giorni sull'AI",
+      "seo_desc": "Anthropic rinvia a gennaio l'addestramento del prossimo modello e propone una pausa di 60-90 giorni: fatti, cifre e richieste del saggio di Amodei.",
+      "deep": [
+        "Il 30 novembre 2026 Dario Amodei, CEO di Anthropic, ha pubblicato sul suo sito il saggio «We Must Pace the Frontier, Part 2», secondo capitolo di un intervento uscito a settembre. Il cuore della proposta è un periodo di attesa, dell'ordine di 60-90 giorni, durante il quale un modello di frontiera molto più capace non verrebbe usato per migliorare i modelli futuri.",
+        "Nel saggio Anthropic descrive le misure già prese: l'avvio dell'addestramento del prossimo modello viene spostato di almeno sei settimane, da novembre a gennaio, e il ritardo sarà esteso se i progressi sulla sicurezza non saranno giudicati sufficienti. Oltre un centinaio di persone in più sono state assegnate ad allineamento, sicurezza e monitoraggio, e secondo l'azienda sono stati corretti oltre 18.000 problemi di sicurezza nei sistemi interni. Anthropic precisa che il rinvio non nasce da incidenti di sicurezza e che ha ritardato la distribuzione interna completa di un modello di frontiera, sospendendo il rilascio generale di nuovi modelli in attesa di classificatori migliori contro l'uso improprio.",
+        "Sul piano politico Amodei elenca cinque principi per una legge: valutazione dei rischi, test e audit, valutatori esterni con accesso da dipendente, un limite di velocità contro l'auto-miglioramento ricorsivo e un ritmo regolato della frontiera. Chiede al Congresso di inserire nella legge annuale sulla difesa le proposte MATCH, AI OVERWATCH e Chip Security.",
+        "Reuters ricorda che METR, valutatore indipendente, ha stimato che i modelli di Anthropic migliorano quasi il doppio più in fretta con l'aiuto dell'AI. Nelle fonti lette non compaiono ancora reazioni di governi o concorrenti a questo secondo saggio."
       ],
-      "a": {
-        "h": "Sì: la cultura della sicurezza regge anche da quotata",
-        "who": "La tesi di Anthropic",
-        "pts": [
-          "Un portavoce afferma che l'azienda resta impegnata sulla sicurezza e che regolerà il ritmo dello sviluppo se necessario.",
-          "Dario Amodei dice di dedicare alla cultura aziendale fino al 40% del suo tempo e difende la strategia della corsa verso l'alto.",
-          "Resta società benefit, con un trust di lungo periodo che contribuisce a scegliere il consiglio; il cofondatore Sam McCandlish giustifica gli omissis nel rapporto METR come informazioni commercialmente sensibili.",
-          "Secondo Fortune ha tenuto il punto con il Pentagono sulle sue linee rosse per l'uso governativo dei modelli."
-        ]
-      },
-      "b": {
-        "h": "No: usa il marchio sicurezza e accelera la corsa",
-        "who": "La tesi di Hendrycks e critici",
-        "pts": [
-          "Il MisAnthropic Statement accusa l'azienda di usare l'immagine di laboratorio sicuro per attirare investitori e talenti mentre indebolisce i propri impegni (Gizmodo).",
-          "Per Hendrycks Anthropic ha quasi catturato l'ecosistema che dovrebbe controllarla: alcuni gruppi concordano in privato ma temono di perdere fondi.",
-          "Steven Adler, ex ricercatore di OpenAI, sostiene che Anthropic non rappresenta il movimento per la sicurezza e che Amodei elude le domande sul rischio di estinzione.",
-          "L'ex ricercatore Jacob Coxon si è dimesso a settembre e ha partecipato a una protesta di oltre 100 persone davanti alla sede di San Francisco per vietare l'auto-miglioramento ricorsivo dell'AI."
-        ]
-      },
       "src": [
         [
-          "Fortune",
-          "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism",
+          "Dario Amodei, We Must Pace the Frontier, Part 2",
+          "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "EN"
         ],
         [
-          "Gizmodo",
-          "https://gizmodo.com/the-accelerationists-are-trying-to-stop-anthropic-2000841831",
+          "Reuters (via Investing.com)",
+          "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
           "EN"
         ]
       ]
     },
     {
-      "id": "dazi-301-sovraccapacita-cina-ue",
-      "sec": "geo",
-      "kick": "Dazi USA",
-      "date": "27 novembre",
-      "title": "Nuovi dazi USA per «sovraccapacità»: 20% alla Cina, 15% all'UE. Pechino e Bruxelles respingono l'accusa",
-      "sum": "Washington propone una nuova serie di dazi su Cina, Unione europea e altre 12 economie, con la Sezione 301 del Trade Act al posto dei poteri d'emergenza bocciati dalla Corte Suprema. Le aliquote proposte sono 20% per la Cina, che può salire al 40% se i negoziati falliscono, e 15% per UE, Giappone e Svizzera, con possibili aumenti al 20%. Pechino parla di unilateralismo contrario alle regole WTO e si riserva contromisure. Bruxelles nega di essere una fonte di sovraccapacità e chiede che si rispetti il tetto del 15% concordato nel 2025. Prima della decisione finale, attesa non prima di gennaio, è prevista una consultazione pubblica.",
-      "why": "Per chi esporta negli Stati Uniti il tetto del 15% sui prodotti europei per ora regge, ma la Sezione 301 è più solida in tribunale e lascia margini di rialzo. Un'escalation tra USA e Cina può anche dirottare verso l'Europa merci cinesi a basso prezzo.",
-      "seo_title": "Dazi USA Sezione 301: 20% a Cina e 15% a UE, le reazioni",
-      "seo_desc": "Dazi USA per sovraccapacità: 20% alla Cina, 15% all'UE, decisione da gennaio. Washington contro Pechino e Bruxelles: le due tesi a confronto.",
-      "vs": true,
-      "facts": [
-        "L'ufficio del Rappresentante per il commercio (USTR) ha proposto dazi su 14 economie dopo un'indagine per sovraccapacità avviata a marzo: tra queste Cina, UE, Giappone, Svizzera, Corea del Sud, India, Taiwan, Vietnam e altri Paesi del Sud-est asiatico.",
-        "Le aliquote proposte sono 20% per la Cina (fino al 40% se i negoziati falliscono), 15% per UE, Giappone e Svizzera (fino al 20%), 15% per la Corea del Sud (fino al 25%) e 17% per l'India (fino al 25%).",
-        "Restano esclusi petrolio e gas, gli alimenti che non si producono negli USA e i beni già colpiti da dazi di settore, come farmaci e minerali critici. I nuovi dazi non si sommano a quelli del 10% o 12,5% legati al lavoro forzato: si applica solo l'aliquota più alta.",
-        "Le proposte passano da una consultazione pubblica. Secondo un funzionario USA la decisione finale può arrivare già a gennaio, quando scade anche la tregua commerciale tra USA e Cina. Trump e Xi dovrebbero incontrarsi al G20 di Miami a dicembre."
-      ],
-      "a": {
-        "h": "Sì: i dazi correggono una sovraccapacità che danneggia l'industria USA",
-        "who": "La tesi di Washington (USTR)",
-        "pts": [
-          "Secondo l'amministrazione, sovraccapacità e sovrapproduzione dei partner danneggiano le imprese americane. Il surplus commerciale cinese ha toccato il record di 1.190 miliardi di dollari.",
-          "Per il rappresentante al commercio Jamieson Greer, le nuove aliquote servono a mantenere in vita gli accordi già firmati e i partner sapevano cosa sarebbe stato proposto.",
-          "La Sezione 301 è più lenta da applicare dei poteri d'emergenza, ma è considerata più solida davanti ai giudici.",
-          "Greer ha detto che andare oltre il 20% verrebbe letto da Pechino come una rottura dell'intesa: per questo l'aliquota per la Cina resta dentro la tregua."
-        ]
-      },
-      "b": {
-        "h": "No: la sovraccapacità è un pretesto per misure unilaterali",
-        "who": "La tesi di Pechino e Bruxelles",
-        "pts": [
-          "Il ministero del Commercio cinese (MOFCOM) definisce l'indagine 301 un atto di unilateralismo che viola le regole WTO, chiede agli USA di correggere la rotta e si riserva misure di risposta.",
-          "Per il ministero degli Esteri cinese la sovraccapacità è un falso problema usato per fare manovre politiche: nessuno vince una guerra dei dazi.",
-          "La Commissione europea respinge «la premessa che l'Europa sia una fonte di sovraccapacità strutturale» e si aspetta che resti il tetto del 15% dell'accordo 2025."
-        ]
-      },
-      "src": [
-        [
-          "Bloomberg (via News Tribune)",
-          "https://www.newstribune.com/news/2026/nov/27/us-targets-china-eu-with-new-tariffs-citing/",
-          "EN"
-        ],
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
-          "EN"
-        ],
-        [
-          "The Paper 澎湃新闻",
-          "https://www.thepaper.cn/newsDetail_forward_34566721",
-          "ZH"
-        ]
-      ]
-    },
-    {
-      "id": "openai-controcausa-apple-fornitori",
+      "id": "nvidia-compliance-export-huang-camera",
       "sec": "ia",
-      "kick": "OpenAI contro Apple",
-      "date": "27 novembre",
-      "vs": true,
-      "title": "OpenAI contro-denuncia Apple: accuse di furto di segreti e pressioni sui fornitori comuni",
-      "sum": "OpenAI ha presentato una domanda riconvenzionale nella causa per segreti industriali avviata da Apple contro di lei e due suoi dipendenti ex Apple. Accusa Cupertino di aver ottenuto informazioni sui suoi dispositivi tramite un ex dipendente e di aver fatto pressione sui fornitori condivisi per ostacolare il suo ingresso nell'hardware. Apple parla di un tentativo di distogliere l'attenzione dalla propria causa.",
-      "why": "Lo scontro mostra quanto i fornitori di componenti possano finire stretti tra due grandi clienti in concorrenza: richieste di informazioni sui progetti altrui e gestione dei dipendenti in uscita sono rischi concreti anche per i subfornitori.",
+      "kick": "Nvidia",
+      "date": "30 novembre",
+      "title": "Nvidia rafforza i controlli sull'export dei chip: nuovo responsabile compliance sotto Huang, tracciamento obbligatorio per i cloud esteri",
+      "sum": "Nvidia annuncia tre nuovi ruoli su compliance e sicurezza nazionale, tutti sotto il CEO Jensen Huang, e richiederà ai fornitori cloud non statunitensi lo strumento Fleet Intelligence, che oggi copre oltre 100.000 GPU. Martedì 1 dicembre Huang sarà ascoltato a porte chiuse da tre commissioni della Camera USA.",
+      "why": "Le regole sull'export dei chip AI incidono su prezzi, disponibilità e localizzazione della potenza di calcolo da cui dipendono molti servizi AI che le imprese europee comprano in cloud.",
       "ev": {
-        "date": "venerdì 27 novembre",
-        "place": "San Jose, California"
+        "date": "lunedì 30 novembre"
       },
-      "seo_title": "OpenAI contro Apple, causa su segreti e fornitori",
-      "seo_desc": "OpenAI contro-denuncia Apple per furto di segreti industriali e pressioni sui fornitori dei dispositivi AI: i fatti e le due tesi a confronto.",
-      "facts": [
-        "Il 27 novembre OpenAI ha depositato la sua domanda riconvenzionale presso il tribunale federale di San Jose, distretto settentrionale della California.",
-        "Risponde alla causa con cui Apple, in estate, ha accusato OpenAI e due ex dipendenti Apple passati a OpenAI, Tang Tan e Chang Liu, di aver sottratto informazioni riservate per sviluppare hardware.",
-        "OpenAI sta progettando i suoi primi dispositivi personali con AI insieme allo studio di Jony Ive, ex capo del design di Apple; le due aziende sono partner dal 2024 per l'integrazione di ChatGPT nei prodotti Apple."
+      "seo_title": "Nvidia export chip: più controlli e compliance sotto Huang",
+      "seo_desc": "Nvidia crea tre nuovi ruoli su compliance e sicurezza nazionale e impone Fleet Intelligence ai cloud esteri: cosa cambia sull'export dei chip e i dubbi.",
+      "deep": [
+        "Il 30 novembre 2026 Nvidia ha annunciato un ampliamento dei programmi di conformità su sicurezza nazionale ed export, per controllare come la sua tecnologia viene venduta, impiegata e resa accessibile nel mondo. Nel comunicato il CEO Jensen Huang afferma che tutelare la sicurezza nazionale americana è una priorità centrale per l'azienda.",
+        "Le novità organizzative sono tre ruoli: un responsabile della compliance che riporta al CEO e al consiglio di amministrazione, un responsabile della sicurezza che riporta direttamente al CEO e un vicepresidente per intelligence globale e sicurezza nazionale, anch'esso sotto il CEO. Per la compliance Nvidia sta valutando candidati esterni.",
+        "Sul fronte operativo Nvidia richiederà ai fornitori cloud non statunitensi che noleggiano i suoi chip lo strumento Fleet Intelligence, con cui i clienti possono verificare identità e posizione dei prodotti per gli audit del Dipartimento del Commercio. Lo strumento, introdotto nel 2025, copre oggi oltre 100.000 GPU da data center. L'azienda applicherà in tutto il mondo le nuove norme americane sull'accesso remoto al cloud e dice di sostenere una legge del Congresso che le renda stabili.",
+        "Reuters riporta che la scelta di collocare la compliance sotto Huang ha sollevato dubbi di governance: Nvidia non ha risposto alla richiesta di chiarimenti. Secondo Reuters, Huang ha detto che non ci sono prove di dirottamento dei chip e sarà interrogato sotto giuramento il 1 dicembre da tre commissioni della Camera, secondo un portavoce della commissione Esteri. Adrian Balfour, consulente, osserva che la domanda chiave è quale linea di riporto abbia davvero autorità; John Busenbark, docente di management a Notre Dame, giudica il ruolo «almost certainly more ceremonial than substantive»."
       ],
-      "a": {
-        "h": "Sì: è Apple a usare mezzi scorretti",
-        "who": "La tesi di OpenAI",
-        "pts": [
-          "Apple avrebbe riassunto un ex dipendente rimasto sei mesi in OpenAI, con accesso ai dettagli di un nuovo dispositivo e alla roadmap hardware.",
-          "Avrebbe chiesto ai fornitori comuni di indicare i progetti per OpenAI e le persone coinvolte; un fornitore avrebbe spostato la produzione per OpenAI in orario notturno, con costi più alti.",
-          "Le regole di Apple sui dipendenti in uscita sarebbero una trappola per accusare chiunque se ne vada e rallentare i concorrenti.",
-          "Secondo i legali di OpenAI, Apple cerca di competere slealmente con ogni mezzo disponibile."
-        ]
-      },
-      "b": {
-        "h": "No: è solo un diversivo",
-        "who": "La tesi di Apple",
-        "pts": [
-          "Un portavoce definisce la contro-denuncia un tentativo evidente di distrarre dalla sostanza della causa di Apple.",
-          "Il caso riguarderebbe dipendenti di OpenAI che hanno preso e usato deliberatamente informazioni riservate su prodotti non ancora usciti.",
-          "Apple ricorda che a OpenAI è già stato ordinato di smettere di usare le sue informazioni riservate.",
-          "Nega di aver ottenuto segreti di OpenAI riassumendo l'ex dipendente e di voler soffocare la concorrenza nei dispositivi AI."
-        ]
-      },
       "src": [
         [
-          "CBS News",
-          "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
+          "Nvidia Newsroom",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
           "EN"
         ],
         [
-          "AFP (via Dawn)",
-          "https://dawn.com/news/2047814/openai-countersues-apple-in-row-over-trade-secrets",
+          "Reuters (via Investing.com)",
+          "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
           "EN"
-        ],
-        [
-          "每日经济新闻 (National Business Daily)",
-          "https://www.mrjjxw.com/articles/2026-11-28/4661963.html",
-          "ZH"
-        ]
-      ]
-    },
-    {
-      "id": "cina-profitti-industriali-ottobre-2026",
-      "sec": "ind",
-      "kick": "Manifattura cinese",
-      "date": "27 novembre",
-      "title": "Cina, profitti industriali +16% in dieci mesi: raddoppia l'elettronica spinta dall'IA, auto a -26%",
-      "sum": "Secondo l'Ufficio nazionale di statistica cinese, tra gennaio e ottobre gli utili delle imprese industriali sopra soglia sono saliti del 16,0%, a 6.737 miliardi di yuan, e nel solo ottobre del 20,1%. La crescita è molto concentrata: l'elettronica ha raddoppiato i profitti grazie alla domanda di calcolo per l'intelligenza artificiale, mentre auto, apparecchiature elettriche e macchinari speciali sono in calo.",
-      "why": "La Cina corre dove c'è domanda legata all'IA e soffre nei comparti più vicini alla meccanica italiana: auto, macchinari speciali e apparecchiature elettriche con margini sotto pressione possono tradursi in prezzi aggressivi sui mercati di esportazione.",
-      "ev": {
-        "date": "venerdì 27 novembre",
-        "time": "2:30 ora italiana",
-        "place": "Pechino"
-      },
-      "seo_title": "Profitti industriali Cina +16%: elettronica su, auto giù",
-      "seo_desc": "Profitti industriali in Cina a +16% nei primi dieci mesi del 2026: l'elettronica per l'IA raddoppia gli utili, auto -26% e macchinari speciali in calo.",
-      "deep": [
-        "I dati diffusi dall'Ufficio nazionale di statistica di Pechino riguardano le imprese industriali sopra la soglia dimensionale. Nei primi dieci mesi del 2026 hanno realizzato utili per 6.737 miliardi di yuan, il 16,0% in più rispetto a un anno prima, con ricavi in crescita del 6,7% e un margine sul fatturato salito al 5,69%. Il solo mese di ottobre ha segnato +20,1%, oltre cinque punti più di settembre.",
-        "Il motore è l'elettronica: il comparto di computer, comunicazioni ed elettronica ha raddoppiato i profitti e da solo spiega 9,7 punti della crescita complessiva. Il capo statistico Yu Weining collega l'andamento alla domanda di potenza di calcolo per l'intelligenza artificiale: gli utili dei computer completi sono cresciuti di oltre quattro volte, quelli della fibra ottica di quasi sette volte. L'alta tecnologia nel suo insieme segna +50,9%.",
-        "Pesano anche le materie prime: metalli non ferrosi +71,7%, carbone +61,4%, chimica di base +50,3%. La manifattura cresce del 17,5%, mentre il comparto di elettricità, gas e acqua scende del 14,8%.",
-        "Il quadro è però diviso. Le automobili perdono il 26,0% dei profitti, i minerali non metallici come cemento e vetro il 46,7%, la siderurgia il 14,2%, le apparecchiature elettriche l'8,0% e i macchinari speciali il 2,9%; i macchinari generali crescono appena del 2,9%. Anche le imprese a capitale estero restano quasi ferme, a +0,2%.",
-        "Per la prossima fase l'istituto indica il rafforzamento delle politiche macroeconomiche e il sostegno ai nuovi motori industriali, senza fornire previsioni numeriche."
-      ],
-      "src": [
-        [
-          "Ufficio nazionale di statistica cinese (NBS)",
-          "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965950.html",
-          "GOV"
-        ],
-        [
-          "Xinhua 新华网",
-          "https://www.news.cn/fortune/20261127/bbfacfb59c844ad091908f7c8a963619/c.html",
-          "GOV"
-        ]
-      ]
-    },
-    {
-      "id": "piemonte-manifattura-iii-trimestre-2026",
-      "sec": "ind",
-      "kick": "Congiuntura",
-      "date": "27 novembre",
-      "title": "Manifattura piemontese a +2,2% nel terzo trimestre, ordini esteri a +35,5%. Biella unica provincia in calo",
-      "sum": "Secondo la 220ª indagine congiunturale di Unioncamere Piemonte, nel trimestre luglio-settembre la produzione manifatturiera regionale è cresciuta del 2,2% sullo stesso periodo del 2025, con fatturato a +3,0% e ordinativi a +13,0%, trainati dall'estero. Sette province su otto crescono, guidate da Cuneo a +7,1%, mentre Biella perde il 6,0% per la crisi del tessile.",
-      "why": "Il Piemonte è uno dei termometri della meccanica e della componentistica italiana: ordini esteri in forte aumento e impianti più utilizzati indicano domanda in tenuta, ma la fiducia delle imprese resta sotto la soglia neutrale.",
-      "seo_title": "Manifattura Piemonte +2,2% nel terzo trimestre 2026",
-      "seo_desc": "Manifattura Piemonte: produzione +2,2% nel III trimestre 2026, ordini esteri +35,5%, Cuneo +7,1% e Biella -6%. I dati Unioncamere per settore e provincia.",
-      "deep": [
-        "L'indagine, condotta tra ottobre e novembre da Unioncamere Piemonte con le Camere di commercio provinciali e in collaborazione con Intesa Sanpaolo e UniCredit, ha coinvolto 1.772 imprese manifatturiere con circa 82 mila addetti e 51 miliardi di euro di fatturato. Il +2,2% del terzo trimestre segue il +2,3% del primo e il +2,8% del secondo.",
-        "Gli altri indicatori sono positivi: fatturato estero +4,4% e interno +2,4%, ordinativi esteri +35,5% e nazionali +3,6%, utilizzo degli impianti al 64,8% contro il 62,9% di un anno prima e 9,4 settimane di produzione assicurata. L'indice di fiducia si ferma però a 88,4, sotto quota 100.",
-        "Tra i settori guidano elettricità ed elettronica (+5,7%) e metalli (+4,1%). La meccanica cresce del 2,2%, i mezzi di trasporto del 2,6%, con gli autoveicoli a +20,0% e l'aerospazio a -2,7%. Il tessile-abbigliamento è l'unico comparto in calo, con produzione a -5,9%.",
-        "Per dimensione, le piccole imprese da 10 a 49 addetti fanno meglio (+4,4%), mentre le medie da 50 a 249 restano ferme. Il presidente di Unioncamere Piemonte, Gian Paolo Coscia, parla di una notevole capacità di tenuta della manifattura regionale.",
-        "Biella paga il peso del tessile, che in provincia scende del 9,0%, anche se la metalmeccanica locale cresce del 5,3%."
-      ],
-      "src": [
-        [
-          "Newsbiella (comunicato Unioncamere Piemonte)",
-          "https://www.newsbiella.it/2026/11/27/leggi-notizia/argomenti/economia-2/articolo/industria-manifatturiera-biella-unica-provincia-piemontese-in-calo-produzione-a-6.html",
-          ""
-        ],
-        [
-          "Targatocn",
-          "https://targatocn.it/2026/11/28/leggi-notizia/argomenti/economia-7/articolo/litalia-rallenta-il-piemonte-no-la-produzione-cresce-del-22-nel-terzo-trimestre-in-provincia-d.html",
-          ""
-        ]
-      ]
-    },
-    {
-      "id": "black-friday-adobe-traffico-ai-converte",
-      "sec": "ads",
-      "kick": "Ricerca con l'AI",
-      "date": "28 novembre",
-      "title": "Black Friday, Adobe: chi arriva dai chatbot compra il 68% in più",
-      "sum": "Secondo i dati finali di Adobe Analytics, il Black Friday 2026 negli Stati Uniti ha portato 13,1 miliardi di dollari di vendite online, l'11,1% in più del 2025. I clic dai servizi di intelligenza artificiale verso i siti di e-commerce sono raddoppiati rispetto a un anno fa. Le visite arrivate dall'AI hanno convertito il 68% meglio di quelle da social e ricerca a pagamento, e hanno generato il 126% di ricavi in più per visita.",
-      "why": "Chi viene indirizzato da un assistente AI arriva sul sito con le idee più chiare e compra di più: esserci nelle risposte di ChatGPT, Gemini e simili diventa un canale commerciale da misurare a parte, non solo una questione di immagine.",
-      "ev": {
-        "date": "sabato 28 novembre"
-      },
-      "seo_title": "Black Friday 2026: il traffico dai chatbot converte di più",
-      "seo_desc": "Black Friday 2026, dati Adobe: 13,1 miliardi di dollari online negli USA, clic dall'AI raddoppiati e visite dai chatbot che convertono il 68% in più.",
-      "deep": [
-        "Adobe misura le vendite online negli Stati Uniti analizzando le transazioni sui siti dei commercianti che usano i suoi strumenti. Per il Black Friday di venerdì 27 novembre aveva previsto 12,9 miliardi di dollari; il dato finale, diffuso il giorno dopo, è di 13,1 miliardi, in crescita dell'11,1%. Già il Giorno del Ringraziamento aveva segnato un record di 7,1 miliardi, più 10,4%.",
-        "Il capitolo più interessante per chi fa marketing riguarda l'AI. Nel Black Friday i clic provenienti da servizi di intelligenza artificiale verso i negozi online sono cresciuti del 100% su base annua, poco sopra la previsione di settembre (95%). Rispetto alle visite da social o da annunci di ricerca, quelle arrivate dall'AI hanno convertito il 68% in più (il divario un anno fa era del 38%), sono durate l'84% in più, hanno visto il 43% di pagine in più e hanno avuto il 51% di probabilità in meno di abbandonare subito il sito.",
-        "Il giorno prima, nel Ringraziamento, Adobe aveva rilevato un aumento del traffico dall'AI del 162% e ricavi per visita superiori del 92% rispetto al traffico tradizionale, secondo quanto riportato da Forbes.",
-        "Ci sono limiti da tenere presenti. Adobe non dice quale quota delle visite totali arrivi dall'AI, e conta solo i casi in cui l'utente clicca un link da un assistente verso il sito del venditore: chi legge una risposta e poi cerca il marchio altrove non viene attribuito. Il dato riguarda il commercio al dettaglio statunitense, non il B2B europeo."
-      ],
-      "src": [
-        [
-          "CMSWire",
-          "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
-          "EN"
-        ],
-        [
-          "Forbes",
-          "https://www.forbes.com/sites/joanverdon/2026/11/28/black-friday-isnt-dead-but-definitely-different-as-ai-and-online-grow/",
-          "EN"
-        ]
-      ]
-    },
-    {
-      "id": "materia-oscura-136-galassie-shanghai",
-      "sec": "sci",
-      "kick": "Astrofisica",
-      "date": "27 novembre",
-      "title": "Pesate 136 galassie: al centro delle più massicce c'è meno materia oscura del previsto",
-      "sum": "Un gruppo guidato dall'Osservatorio astronomico di Shanghai dell'Accademia cinese delle scienze ha misurato la distribuzione della materia oscura in 136 galassie vicine, dal centro alla periferia, unendo dati sul moto delle stelle e sul gas osservato dal radiotelescopio cinese FAST. Nelle galassie piccole i dati tornano con le simulazioni cosmologiche; in quelle grandi, al centro, la densità di materia oscura è nettamente più bassa del previsto. Lo studio è uscito su Nature Astronomy.",
-      "why": "È un esempio di come la Cina usi grandi infrastrutture proprie, come FAST, per produrre risultati di frontiera: un segnale della competizione scientifica e tecnologica in corso, che arriva fino a strumenti, sensori e calcolo.",
-      "ev": {
-        "date": "venerdì 27 novembre"
-      },
-      "seo_title": "Materia oscura, pesate 136 galassie dagli astronomi cinesi",
-      "seo_desc": "Materia oscura: uno studio su Nature Astronomy guidato da Shanghai trova meno materia oscura del previsto al centro delle galassie più massicce.",
-      "deep": [
-        "Gli astronomi dell'Osservatorio di Shanghai, con gli Osservatori astronomici nazionali, l'Università normale di Pechino, Tsinghua, l'Università di Pechino e altri enti, hanno condotto quella che le fonti descrivono come la più ampia pesata collettiva di galassie vicine finora realizzata: 136 sistemi, dalle galassie piccole a quelle giganti, di forme diverse.",
-        "Il metodo combina il moto delle stelle, preso da una survey internazionale di spettroscopia a campo integrale, con il moto del gas nelle regioni esterne, osservato da FAST. Un unico modello dinamico elabora insieme i due insiemi di dati e separa il contributo gravitazionale della materia ordinaria da quello della materia oscura.",
-        "Il risultato: nelle galassie più massicce la zona in cui le simulazioni sovrastimano la materia oscura si allarga con la massa e, nei casi estremi, supera i 50 kiloparsec. Sia il modello classico di materia oscura fredda sia quello di materia oscura autointeragente prevedono densità centrali più alte di quelle osservate.",
-        "I ricercatori avvertono che il dato non mette in dubbio l'esistenza della materia oscura né rovescia il quadro della materia oscura fredda: indica piuttosto che i modelli di formazione delle galassie non descrivono ancora bene come materia ordinaria e oscura interagiscono. Tra le spiegazioni possibili ci sono i buchi neri supermassicci che espellono gas o urti tra particelle di materia oscura, ma i dati attuali non permettono di scegliere.",
-        "Il lavoro offre un banco di prova omogeneo per la prossima generazione di simulazioni cosmologiche."
-      ],
-      "src": [
-        [
-          "Xinhua (via Sina)",
-          "https://k.sina.cn/article_5953190046_162d6789e06703yd5d.html",
-          "GOV"
-        ],
-        [
-          "澎湃新闻 The Paper",
-          "https://www.thepaper.cn/newsDetail_forward_34574533",
-          "ZH"
-        ]
-      ]
-    },
-    {
-      "id": "cina-societa-etica-scienza-fudan",
-      "sec": "sci",
-      "kick": "Etica e AI",
-      "date": "27 novembre",
-      "title": "La Cina fonda la sua Società nazionale di etica della scienza: AI, editing genetico e interfacce cervello-computer al centro",
-      "sum": "È nata la China Science and Technology Ethics Society, prima organizzazione accademica nazionale dedicata all'etica della scienza e della tecnologia, con segreteria all'Università Fudan e sotto la supervisione dell'Associazione cinese per la scienza e la tecnologia. Il primo presidente è Mei Hong, accademico dell'Accademia cinese delle scienze. La società lavorerà su norme e standard, consulenza, formazione e integrità della ricerca; nel convegno inaugurale si è discusso soprattutto di intelligenza artificiale, editing genetico e interfacce cervello-computer.",
-      "why": "Gli standard etici sull'AI che Pechino sta costruendo finiranno anche nelle regole per prodotti e servizi venduti in Cina e da lì nelle filiere: chi esporta o usa tecnologia cinese farà bene a seguirli accanto all'AI Act europeo.",
-      "ev": {
-        "date": "venerdì 27 novembre",
-        "place": "Shanghai, Università Fudan"
-      },
-      "seo_title": "Etica dell'AI, la Cina fonda una società nazionale a Fudan",
-      "seo_desc": "Etica dell'AI e della scienza: nasce a Shanghai la China Science and Technology Ethics Society, guidata da Mei Hong. Obiettivi, temi e posizioni emerse.",
-      "deep": [
-        "La nuova società era prevista da un documento del 2022 del Comitato centrale del Partito comunista e del Consiglio di Stato sul rafforzamento della governance etica della scienza. Xinhua cita come sfide di riferimento il caso dei neonati geneticamente modificati, i rischi di perdita di controllo dell'AI e i dilemmi delle interfacce cervello-computer.",
-        "Secondo lo statuto riportato da Xinhua, l'organizzazione riunirà scienze naturali, ingegneria e scienze umane e sociali. Mei Hong ha indicato come compiti la definizione di standard e norme, la consulenza tecnica, la formazione, l'integrità accademica e gli scambi internazionali, con l'idea di un sistema di conoscenze radicato in Cina ma aperto al mondo.",
-        "Il convegno inaugurale, il 27 e 28 novembre, ha contato nove forum tematici. Il rettore di Fudan, Jin Li, ha descritto la società come piattaforma di confronto, centro di consulenza per la governance e ponte internazionale. L'economista Jiang Xiaojuan ha proposto due criteri per un'AI benefica, uno di efficienza e uno di consenso sociale, sostenendo che il problema ora non è trovare un accordo ma agire, con una governance distribuita tra mercato, società e cittadini.",
-        "Il filosofo Liu Dachuan dell'Università Renmin ha elencato cinque nodi etici dell'AI: autonomia delle macchine, discriminazione algoritmica, responsabilità poco chiare, nuova collaborazione uomo-macchina e disoccupazione da automazione. Per la medicina, Huang Hefeng ha detto che l'etica è «il motivo per cui la scienza viene creduta», non un limite.",
-        "Tra i partecipanti c'erano università come Pechino e Tsinghua, l'Accademia cinese di scienze mediche e l'azienda di AI iFlytek."
-      ],
-      "src": [
-        [
-          "Xinhua 新华网",
-          "https://www.news.cn/tech/20261127/856ab2faba324a1fb47e7d5ae4a5eeb2/c.html",
-          "GOV"
-        ],
-        [
-          "上观新闻 / 新民晚报 (via Sina)",
-          "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahkve7355556.shtml",
-          "ZH"
         ]
       ]
     }
