@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-02",
+  "label": "Mercoledì 2 dicembre 2026",
+  "lead": "pmi-manifatturiero-italia-novembre-50-6",
+  "secs": [
+    [
+      "ind",
+      "Economia e industria"
+    ],
+    [
+      "inc",
+      "Incentivi e formazione"
+    ],
+    [
+      "ads",
+      "Marketing e AI"
+    ],
+    [
+      "ia",
+      "Intelligenza artificiale"
+    ],
+    [
+      "geo",
+      "Geopolitica e mercati"
+    ],
+    [
+      "sci",
+      "Scienza e filosofia"
+    ]
+  ],
+  "stories": [
+    {
+      "id": "limiti-ia-anthropic-vs-openai",
+      "sec": "ia",
+      "kick": "Anthropic vs OpenAI",
+      "date": "30 novembre",
+      "title": "Frenare la frontiera dell'AI: Anthropic chiede regole pubbliche, OpenAI standard condivisi tra i laboratori",
+      "sum": "Il 30 novembre Anthropic e OpenAI hanno pubblicato due proposte per rallentare e limitare i modelli più avanzati. Convergono sull'idea di soglie di capacità, ma divergono su chi deve farle rispettare.",
+      "why": "Le regole che usciranno da questo confronto decideranno con che ritmo arriveranno i nuovi modelli e a quali condizioni potrete adottarli in azienda.",
+      "ev": {
+        "date": "lunedì 30 novembre"
+      },
+      "seo_title": "Limiti all'AI: Anthropic e OpenAI a confronto",
+      "seo_desc": "Anthropic chiede regole pubbliche e controlli esterni, OpenAI standard comuni tra laboratori: le due proposte sui limiti all'AI a confronto.",
+      "vs": true,
+      "facts": [
+        "Anthropic ha spostato di almeno sei settimane, da novembre a gennaio, l'addestramento del prossimo modello e propone un'attesa di 60-90 giorni prima di usare un modello molto più capace per progettare i successori.",
+        "OpenAI ha pubblicato il 30 novembre «People must remain in control of the future», firmato da Altman e Brockman: propone limiti evolutivi a quanto la superintelligenza possa superare le persone.",
+        "OpenAI dice di aver sospeso a settembre addestramento e valutazione dei modelli più capaci, a un costo competitivo reale; Anthropic dichiara che il suo rinvio non è stato causato da incidenti."
+      ],
+      "a": {
+        "h": "Servono regole pubbliche, test esterni e controlli verificabili",
+        "who": "La tesi di Anthropic",
+        "pts": [
+          "Valutazione obbligatoria dei rischi e test da parte di enti pubblici o terzi, con valutatori esterni con accesso da dipendente.",
+          "Stop a addestramento o rilascio di modelli che superano certe soglie senza miglioramenti equivalenti di sicurezza, con supervisione di organismi governativi.",
+          "Un'attesa di 60-90 giorni prima di usare un modello molto più capace per migliorare i successori; per ora Anthropic sperimenta un'attesa di due settimane."
+        ]
+      },
+      "b": {
+        "h": "Servono limiti evolutivi e standard comuni, definiti dai laboratori",
+        "who": "La tesi di OpenAI",
+        "pts": [
+          "Limiti a quanto la superintelligenza può superare le persone, da allentare quando crescono fiducia e capacità umane.",
+          "Ogni soglia superata solo mostrando salvaguardie adeguate; prima soglia legata alla monitorabilità, con la metrica «perplexity» come base.",
+          "Standard condivisi, perché le aziende prudenti non restino indietro; nel testo non è indicato un ruolo specifico dello Stato."
+        ]
+      },
+      "src": [
+        [
+          "OpenAI",
+          "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "EN"
+        ],
+        [
+          "Business Standard",
+          "https://www.business-standard.com/technology/tech-news/is-ai-development-outpacing-human-control-anthropic-openai-raise-concerns-126120100715_1.html",
+          "EN"
+        ],
+        [
+          "The AI Insider",
+          "https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses/",
+          "EN"
+        ]
+      ]
+    },
+    {
+      "id": "pmi-manifatturiero-italia-novembre-50-6",
+      "sec": "ind",
+      "kick": "Manifattura",
+      "date": "1 dicembre",
+      "title": "Manifattura italiana sopra quota 50 a novembre: il PMI sale a 50,6, ma la ripresa resta a due velocità",
+      "sum": "Il PMI manifatturiero italiano è salito a 50,6 da 49,4 di ottobre, il livello più alto da luglio. Tornano a crescere gli ordini dall'estero e le assunzioni, ma ordini totali e produzione restano in calo e i costi accelerano.",
+      "why": "Per una PMI industriale il segnale è di stabilizzazione, non di svolta: conviene presidiare i margini, perché i costi delle materie prime salgono più dei prezzi di vendita.",
+      "ev": {
+        "date": "martedì 1 dicembre",
+        "time": "09:45 ora italiana"
+      },
+      "seo_title": "PMI manifatturiero Italia novembre: sale a 50,6",
+      "seo_desc": "Il PMI manifatturiero italiano sale a 50,6 a novembre, massimo da luglio: tornano export e assunzioni, ma ordini e produzione restano in calo.",
+      "deep": [
+        "Il 1° dicembre l'indagine PMI sul manifatturiero italiano, realizzata da S&P Global sulle risposte raccolte tra il 12 e il 23 novembre, ha segnato 50,6, contro 49,4 di ottobre. È il valore più alto da luglio e riporta l'indice sopra la soglia di 50 che separa espansione e contrazione, oltre le attese degli analisti, che stimavano circa 49,8.",
+        "Il quadro sotto il dato complessivo è però disomogeneo. I nuovi ordini totali calano da luglio, anche se in modo modesto, e la produzione scende più lentamente di ottobre. Gli ordini dall'estero crescono per la prima volta in cinque mesi, con l'aumento più marcato in un anno, ma di entità marginale. Le imprese tornano ad assumere a un ritmo tra i più alti da poco più di due anni.",
+        "L'economista S&P Global Eleanor Dennison parla di crescita significativa tra i produttori di beni capitali, contrapposta a riduzioni moderate negli altri comparti. Sul fronte dei prezzi, i costi operativi salgono al ritmo più rapido da giugno, per materie prime, energia, trasporti, elettronica, plastica e metalli; i prezzi di vendita aumentano ma meno dei costi.",
+        "Nello stesso giorno l'Istat ha rivisto la crescita del terzo trimestre a +0,1% sul trimestre precedente: nell'industria il valore aggiunto cala dello 0,8%, gli investimenti fissi lordi dello 0,7% e le esportazioni dello 0,8%. Nell'eurozona il PMI manifatturiero sale a 53,0, e l'Italia è settima su otto paesi censiti, davanti solo alla Francia. Le fonti descrivono la ripresa come ancora fragile."
+      ],
+      "src": [
+        [
+          "Manifattura B2B",
+          "https://manifatturab2b.it/pmi-manifatturiero-novembre-2026-export-assunzioni/",
+          ""
+        ],
+        [
+          "La Voce d'Italia",
+          "https://lavoceditalia.com/2026/12/01/846918/economia-italiana-migliorano-pil-e-pmi-ma-lindustria-resta-in-affanno/",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "pmi-cina-novembre-49-4-alta-tecnologia",
+      "sec": "geo",
+      "kick": "Cina",
+      "date": "1 dicembre",
+      "title": "Cina, PMI manifatturiero a 49,4 a novembre: la produzione risale, la domanda resta debole e i prezzi calano",
+      "sum": "Secondo i dati dell'Ufficio nazionale di statistica cinese il PMI manifatturiero di novembre è a 49,4, ancora sotto 50. La produzione è a 50,5, i nuovi ordini sono fermi a 49,4 e l'alta tecnologia cresce da 22 mesi.",
+      "why": "Una Cina con produzione in ripresa e prezzi alla produzione in calo può pesare sui prezzi dei concorrenti nei mercati di export e rendere più economiche alcune forniture.",
+      "ev": {
+        "date": "martedì 1 dicembre",
+        "place": "Pechino"
+      },
+      "seo_title": "PMI manifatturiero Cina novembre 2026: sale a 49,4",
+      "seo_desc": "Il PMI manifatturiero cinese di novembre è a 49,4: produzione in ripresa a 50,5, ordini deboli, prezzi in calo e alta tecnologia in espansione.",
+      "deep": [
+        "Il 1° dicembre l'Ufficio nazionale di statistica cinese (NBS), insieme alla federazione della logistica e degli acquisti, ha comunicato per novembre un PMI manifatturiero al 49,4%, un decimo di punto sopra il mese precedente ma ancora sotto la soglia di 50.",
+        "L'indice della produzione sale al 50,5%, in espansione, mentre i nuovi ordini restano al 49,4% senza variazioni. Occupazione a 48,3% e scorte di materie prime a 47,8%. La manifattura ad alta tecnologia è al 50,9% e cresce da 22 mesi consecutivi, quella dei beni strumentali al 50,3%; i settori ad alto consumo energetico restano deboli, a 47,5%. Le grandi imprese segnano 49,6%, le medie 49,8%, le piccole 47,8%.",
+        "I prezzi calano con decisione: l'indice dei prezzi di acquisto delle materie prime scende a 49,5% e quello dei prezzi alla produzione a 46,3%. Il funzionario dell'NBS Huo Lihui lo attribuisce alla discesa dei prezzi internazionali di materie prime, in particolare petrolio e metalli non ferrosi.",
+        "Gli esperti sono prudenti. Il professore Su Jian, dell'Università di Pechino, riassume il mese come produzione in ripresa, domanda debole e prezzi in calo, e chiede di sostenere domanda interna e occupazione; l'economista Wu Chaoming indica che la produzione si riprende più in fretta della domanda, con rischio di pressione sulle imprese a monte. L'analista Wen Tao prevede ulteriori miglioramenti a dicembre, con un possibile indebolimento dell'export."
+      ],
+      "src": [
+        [
+          "21 Shiji Jingji Baodao 21财经",
+          "https://m.21jingji.com/article/20261201/06a3bcb623d839a984b95fb569d55277.html",
+          "ZH"
+        ],
+        [
+          "Sina Finance 新浪财经",
+          "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkaqrkn3102523.shtml",
+          "ZH"
+        ]
+      ]
+    }
+  ]
+}
