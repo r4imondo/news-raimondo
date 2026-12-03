@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "label": "Mercoledì 2 dicembre 2026",
-  "lead": "pmi-manifatturiero-italia-novembre-50-6",
+  "date": "2026-12-03",
+  "label": "Giovedì 3 dicembre 2026",
+  "lead": "google-ads-etichetta-ai-annunci",
   "secs": [
     [
       "ind",
@@ -30,123 +30,92 @@
   ],
   "stories": [
     {
-      "id": "limiti-ia-anthropic-vs-openai",
-      "sec": "ia",
-      "kick": "Anthropic vs OpenAI",
-      "date": "30 novembre",
-      "title": "Frenare la frontiera dell'AI: Anthropic chiede regole pubbliche, OpenAI standard condivisi tra i laboratori",
-      "sum": "Il 30 novembre Anthropic e OpenAI hanno pubblicato due proposte per rallentare e limitare i modelli più avanzati. Convergono sull'idea di soglie di capacità, ma divergono su chi deve farle rispettare.",
-      "why": "Le regole che usciranno da questo confronto decideranno con che ritmo arriveranno i nuovi modelli e a quali condizioni potrete adottarli in azienda.",
-      "ev": {
-        "date": "lunedì 30 novembre"
-      },
-      "seo_title": "Limiti all'AI: Anthropic e OpenAI a confronto",
-      "seo_desc": "Anthropic chiede regole pubbliche e controlli esterni, OpenAI standard comuni tra laboratori: le due proposte sui limiti all'AI a confronto.",
+      "id": "dazi-301-sovracapacita-usa-vs-ue",
+      "sec": "geo",
+      "kick": "Dazi USA",
+      "date": "2 dicembre",
       "vs": true,
+      "title": "Dazi USA su 14 economie per «sovracapacità»: Washington accusa, Bruxelles respinge",
+      "sum": "Il 2 dicembre l'USTR ha pubblicato 14 avvisi con cui propone dazi aggiuntivi Sezione 301 su 14 economie, Unione Europea e Cina comprese, per la presunta sovracapacità produttiva strutturale. Bruxelles contesta la premessa; le associazioni industriali americane la sostengono.",
+      "why": "Per chi esporta negli USA il quadro dei dazi resta aperto fino almeno a gennaio 2027: conviene verificare con clienti e spedizionieri le voci doganali dei propri prodotti e seguire la consultazione pubblica.",
+      "ev": {
+        "date": "mercoledì 2 dicembre"
+      },
+      "seo_title": "Dazi USA Sezione 301: UE e Cina nel mirino, le due tesi",
+      "seo_desc": "Dazi USA Sezione 301 su 14 economie, UE e Cina incluse: la proposta dell'USTR, le aliquote indicate e le due tesi a confronto su sovracapacità ed export.",
       "facts": [
-        "Anthropic ha spostato di almeno sei settimane, da novembre a gennaio, l'addestramento del prossimo modello e propone un'attesa di 60-90 giorni prima di usare un modello molto più capace per progettare i successori.",
-        "OpenAI ha pubblicato il 30 novembre «People must remain in control of the future», firmato da Altman e Brockman: propone limiti evolutivi a quanto la superintelligenza possa superare le persone.",
-        "OpenAI dice di aver sospeso a settembre addestramento e valutazione dei modelli più capaci, a un costo competitivo reale; Anthropic dichiara che il suo rinvio non è stato causato da incidenti."
+        "L'USTR ha pubblicato il 2 dicembre 14 avvisi con proposte di dazi Sezione 301 su Bangladesh, Cambogia, Cina, Unione Europea, India, Indonesia, Giappone, Corea del Sud, Malaysia, Singapore, Svizzera, Taiwan, Thailandia e Vietnam.",
+        "Secondo la sintesi di KPMG, per l'UE la proposta principale è 15% (alternativa: fino al 20%); per la Cina fino al 20% sui beni non inclusi negli allegati, con ipotesi fino al 40%.",
+        "Pubblicazione nel Federal Register prevista il 3 dicembre; commenti entro il 5 gennaio 2027, audizioni dal 25 gennaio 2027. Italia non compare da sola: rientra tramite l'UE.",
+        "Un alto funzionario USA, citato da EU Insider, ha detto che i nuovi dazi rispetteranno il tetto del 15% previsto per UE, Giappone e Corea del Sud."
       ],
       "a": {
-        "h": "Servono regole pubbliche, test esterni e controlli verificabili",
-        "who": "La tesi di Anthropic",
+        "h": "Sì: la sovracapacità spiazza chi produce negli USA",
+        "who": "La tesi di USTR e industria USA",
         "pts": [
-          "Valutazione obbligatoria dei rischi e test da parte di enti pubblici o terzi, con valutatori esterni con accesso da dipendente.",
-          "Stop a addestramento o rilascio di modelli che superano certe soglie senza miglioramenti equivalenti di sicurezza, con supervisione di organismi governativi.",
-          "Un'attesa di 60-90 giorni prima di usare un modello molto più capace per migliorare i successori; per ora Anthropic sperimenta un'attesa di due settimane."
+          "Secondo l'USTR le pratiche di diversi partner sono irragionevoli e limitano il commercio americano: sovracapacità nel manifatturiero sostenuta da sussidi industriali, compressione salariale e politiche di export mirate.",
+          "Il sindacato United Steelworkers definisce l'azione «long overdue» e sostiene dazi mirati.",
+          "Le associazioni di cemento, carta e legno, latticini e carburanti puliti sostengono il processo Sezione 301.",
+          "La Coalition for a Prosperous America dice che si mette finalmente un prezzo alla sovracapacità."
         ]
       },
       "b": {
-        "h": "Servono limiti evolutivi e standard comuni, definiti dai laboratori",
-        "who": "La tesi di OpenAI",
+        "h": "No: l'Europa non è una fonte di sovracapacità",
+        "who": "La tesi della Commissione UE",
         "pts": [
-          "Limiti a quanto la superintelligenza può superare le persone, da allentare quando crescono fiducia e capacità umane.",
-          "Ogni soglia superata solo mostrando salvaguardie adeguate; prima soglia legata alla monitorabilità, con la metrica «perplexity» come base.",
-          "Standard condivisi, perché le aziende prudenti non restino indietro; nel testo non è indicato un ruolo specifico dello Stato."
+          "Il portavoce della Commissione, Olof Gill, respinge con forza la premessa che l'Europa sia fonte di sovracapacità strutturale, pur dicendo che Bruxelles studierà le conclusioni preliminari.",
+          "Secondo EU Insider l'etichetta pesa perché è l'accusa che l'UE rivolge alla Cina su acciaio, auto elettriche e chimica: l'inclusione indebolisce la sua linea di difesa commerciale.",
+          "Bruxelles spera che l'aliquota resti sotto il tetto del 15% concordato; oggi gran parte dei beni UE paga circa il 10%.",
+          "L'applicazione è giudicata improbabile prima di gennaio 2027, dopo consultazione e audizioni."
         ]
       },
       "src": [
         [
-          "OpenAI",
-          "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "USTR, comunicato del 2 dicembre",
+          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
           "EN"
         ],
         [
-          "Business Standard",
-          "https://www.business-standard.com/technology/tech-news/is-ai-development-outpacing-human-control-anthropic-openai-raise-concerns-126120100715_1.html",
+          "KPMG TaxNewsFlash",
+          "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
           "EN"
         ],
         [
-          "The AI Insider",
-          "https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses/",
+          "EU Insider",
+          "https://euinsider.eu/news/us-section-301-tariffs-eu-overcapacity-15-percent-cap-2026",
           "EN"
-        ]
-      ]
-    },
-    {
-      "id": "pmi-manifatturiero-italia-novembre-50-6",
-      "sec": "ind",
-      "kick": "Manifattura",
-      "date": "1 dicembre",
-      "title": "Manifattura italiana sopra quota 50 a novembre: il PMI sale a 50,6, ma la ripresa resta a due velocità",
-      "sum": "Il PMI manifatturiero italiano è salito a 50,6 da 49,4 di ottobre, il livello più alto da luglio. Tornano a crescere gli ordini dall'estero e le assunzioni, ma ordini totali e produzione restano in calo e i costi accelerano.",
-      "why": "Per una PMI industriale il segnale è di stabilizzazione, non di svolta: conviene presidiare i margini, perché i costi delle materie prime salgono più dei prezzi di vendita.",
-      "ev": {
-        "date": "martedì 1 dicembre",
-        "time": "09:45 ora italiana"
-      },
-      "seo_title": "PMI manifatturiero Italia novembre: sale a 50,6",
-      "seo_desc": "Il PMI manifatturiero italiano sale a 50,6 a novembre, massimo da luglio: tornano export e assunzioni, ma ordini e produzione restano in calo.",
-      "deep": [
-        "Il 1° dicembre l'indagine PMI sul manifatturiero italiano, realizzata da S&P Global sulle risposte raccolte tra il 12 e il 23 novembre, ha segnato 50,6, contro 49,4 di ottobre. È il valore più alto da luglio e riporta l'indice sopra la soglia di 50 che separa espansione e contrazione, oltre le attese degli analisti, che stimavano circa 49,8.",
-        "Il quadro sotto il dato complessivo è però disomogeneo. I nuovi ordini totali calano da luglio, anche se in modo modesto, e la produzione scende più lentamente di ottobre. Gli ordini dall'estero crescono per la prima volta in cinque mesi, con l'aumento più marcato in un anno, ma di entità marginale. Le imprese tornano ad assumere a un ritmo tra i più alti da poco più di due anni.",
-        "L'economista S&P Global Eleanor Dennison parla di crescita significativa tra i produttori di beni capitali, contrapposta a riduzioni moderate negli altri comparti. Sul fronte dei prezzi, i costi operativi salgono al ritmo più rapido da giugno, per materie prime, energia, trasporti, elettronica, plastica e metalli; i prezzi di vendita aumentano ma meno dei costi.",
-        "Nello stesso giorno l'Istat ha rivisto la crescita del terzo trimestre a +0,1% sul trimestre precedente: nell'industria il valore aggiunto cala dello 0,8%, gli investimenti fissi lordi dello 0,7% e le esportazioni dello 0,8%. Nell'eurozona il PMI manifatturiero sale a 53,0, e l'Italia è settima su otto paesi censiti, davanti solo alla Francia. Le fonti descrivono la ripresa come ancora fragile."
-      ],
-      "src": [
-        [
-          "Manifattura B2B",
-          "https://manifatturab2b.it/pmi-manifatturiero-novembre-2026-export-assunzioni/",
-          ""
-        ],
-        [
-          "La Voce d'Italia",
-          "https://lavoceditalia.com/2026/12/01/846918/economia-italiana-migliorano-pil-e-pmi-ma-lindustria-resta-in-affanno/",
-          ""
         ]
       ]
     },
     {
-      "id": "pmi-cina-novembre-49-4-alta-tecnologia",
-      "sec": "geo",
-      "kick": "Cina",
-      "date": "1 dicembre",
-      "title": "Cina, PMI manifatturiero a 49,4 a novembre: la produzione risale, la domanda resta debole e i prezzi calano",
-      "sum": "Secondo i dati dell'Ufficio nazionale di statistica cinese il PMI manifatturiero di novembre è a 49,4, ancora sotto 50. La produzione è a 50,5, i nuovi ordini sono fermi a 49,4 e l'alta tecnologia cresce da 22 mesi.",
-      "why": "Una Cina con produzione in ripresa e prezzi alla produzione in calo può pesare sui prezzi dei concorrenti nei mercati di export e rendere più economiche alcune forniture.",
+      "id": "google-ads-etichetta-ai-annunci",
+      "sec": "ads",
+      "kick": "Google Ads",
+      "date": "2 dicembre",
+      "title": "Google Ads, nuova dicitura «AI Disclosure» per gli annunci creati o modificati con l'AI",
+      "sum": "Search Engine Roundtable segnala una nuova variante dell'etichetta AI negli annunci Google: «AI Disclosure: Ad created or edited with AI». Compare nel pannello My Ad Center, alla voce «How this ad was made», per gli annunci con asset dichiarati come generati o modificati con l'intelligenza artificiale.",
+      "why": "Chi usa asset creati con l'AI nelle campagne Google Ads deve sapere che la trasparenza è una funzione di prodotto, con regole diverse per mercato: per chi punta all'Unione Europea l'etichetta è anche visibile sull'annuncio.",
       "ev": {
-        "date": "martedì 1 dicembre",
-        "place": "Pechino"
+        "date": "mercoledì 2 dicembre"
       },
-      "seo_title": "PMI manifatturiero Cina novembre 2026: sale a 49,4",
-      "seo_desc": "Il PMI manifatturiero cinese di novembre è a 49,4: produzione in ripresa a 50,5, ordini deboli, prezzi in calo e alta tecnologia in espansione.",
+      "seo_title": "Google Ads etichetta AI: come funziona la dichiarazione",
+      "seo_desc": "Google Ads mostra la dicitura AI Disclosure sugli annunci con asset creati o modificati con l'AI: dove compare, chi la imposta e quando è visibile in UE.",
       "deep": [
-        "Il 1° dicembre l'Ufficio nazionale di statistica cinese (NBS), insieme alla federazione della logistica e degli acquisti, ha comunicato per novembre un PMI manifatturiero al 49,4%, un decimo di punto sopra il mese precedente ma ancora sotto la soglia di 50.",
-        "L'indice della produzione sale al 50,5%, in espansione, mentre i nuovi ordini restano al 49,4% senza variazioni. Occupazione a 48,3% e scorte di materie prime a 47,8%. La manifattura ad alta tecnologia è al 50,9% e cresce da 22 mesi consecutivi, quella dei beni strumentali al 50,3%; i settori ad alto consumo energetico restano deboli, a 47,5%. Le grandi imprese segnano 49,6%, le medie 49,8%, le piccole 47,8%.",
-        "I prezzi calano con decisione: l'indice dei prezzi di acquisto delle materie prime scende a 49,5% e quello dei prezzi alla produzione a 46,3%. Il funzionario dell'NBS Huo Lihui lo attribuisce alla discesa dei prezzi internazionali di materie prime, in particolare petrolio e metalli non ferrosi.",
-        "Gli esperti sono prudenti. Il professore Su Jian, dell'Università di Pechino, riassume il mese come produzione in ripresa, domanda debole e prezzi in calo, e chiede di sostenere domanda interna e occupazione; l'economista Wu Chaoming indica che la produzione si riprende più in fretta della domanda, con rischio di pressione sulle imprese a monte. L'analista Wen Tao prevede ulteriori miglioramenti a dicembre, con un possibile indebolimento dell'export."
+        "Secondo il resoconto di Search Engine Roundtable del 2 dicembre, Google Ads sta mostrando una nuova variante dell'etichetta sull'uso dell'intelligenza artificiale: «AI Disclosure: Ad created or edited with AI». La scoperta è attribuita a un professionista che ne ha condiviso una schermata sui social. L'articolo ricorda che diciture simili, del tipo «made with AI» o «edited with AI», esistono già in alcune regioni.",
+        "La guida ufficiale di Google Ads chiarisce il meccanismo. L'inserzionista dichiara, tramite l'impostazione dell'etichetta AI, che certi asset sono stati generati o modificati con l'AI; gli annunci che li contengono riportano allora una dichiarazione nella sezione «How this ad was made» di My Ad Center, raggiungibile dal menu a tre puntini sugli annunci di Search, YouTube e Discover. L'impostazione si trova nella libreria degli asset, durante la creazione della campagna (nel passaggio di revisione degli asset) oppure quando si generano nuovi asset con l'AI; caricando un video su YouTube da Google Ads viene chiesto se sia stata usata l'AI.",
+        "C'è poi un livello più visibile. Oltre alla dichiarazione in My Ad Center, un'etichetta sovrapposta all'annuncio compare solo per le campagne rivolte a Unione Europea, India, New York, California, Corea del Sud e Vietnam. In alcuni casi, ad esempio dove la legge lo impone o in presenza di segnali provenienti da altre piattaforme, è Google stessa ad applicare l'etichetta, e con le funzioni completamente automatizzate gli asset possono essere etichettati per conto dell'inserzionista; queste etichette non si possono sovrascrivere.",
+        "La guida aggiunge due dettagli tecnici: Google inserisce filigrane invisibili (SynthID) e metadati C2PA in immagini e video generati con i suoi strumenti dentro Google Ads. Avverte inoltre che usare l'impostazione non garantisce la conformità a normative specifiche e consiglia di rivolgersi a un consulente legale. Dalle fonti lette non risulta una data di entrata in vigore: la novità confermata è il nuovo testo segnalato il 2 dicembre."
       ],
       "src": [
         [
-          "21 Shiji Jingji Baodao 21财经",
-          "https://m.21jingji.com/article/20261201/06a3bcb623d839a984b95fb569d55277.html",
-          "ZH"
+          "Google Ads Help: Use AI content label settings and disclosures",
+          "https://support.google.com/google-ads/answer/17140115?hl=en",
+          "EN"
         ],
         [
-          "Sina Finance 新浪财经",
-          "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkaqrkn3102523.shtml",
-          "ZH"
+          "Search Engine Roundtable",
+          "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
+          "EN"
         ]
       ]
     }
