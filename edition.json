@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
-  "label": "Giovedì 3 dicembre 2026",
-  "lead": "google-ads-etichetta-ai-annunci",
+  "date": "2026-12-04",
+  "label": "Venerdì 4 dicembre 2026",
+  "lead": "google-shopping-italia-stop-16-dicembre",
   "secs": [
     [
       "ind",
@@ -30,91 +30,109 @@
   ],
   "stories": [
     {
-      "id": "dazi-301-sovracapacita-usa-vs-ue",
-      "sec": "geo",
-      "kick": "Dazi USA",
-      "date": "2 dicembre",
-      "vs": true,
-      "title": "Dazi USA su 14 economie per «sovracapacità»: Washington accusa, Bruxelles respinge",
-      "sum": "Il 2 dicembre l'USTR ha pubblicato 14 avvisi con cui propone dazi aggiuntivi Sezione 301 su 14 economie, Unione Europea e Cina comprese, per la presunta sovracapacità produttiva strutturale. Bruxelles contesta la premessa; le associazioni industriali americane la sostengono.",
-      "why": "Per chi esporta negli USA il quadro dei dazi resta aperto fino almeno a gennaio 2027: conviene verificare con clienti e spedizionieri le voci doganali dei propri prodotti e seguire la consultazione pubblica.",
+      "id": "google-shopping-italia-stop-16-dicembre",
+      "sec": "ads",
+      "kick": "Google Shopping",
+      "date": "3 dicembre",
+      "title": "Google sospende gli annunci Shopping in Italia dal 16 dicembre per una richiesta di ingiunzione",
+      "sum": "Google ha avvisato gli inserzionisti che dal 16 dicembre rimuoverà temporaneamente in Italia gli annunci Shopping dei merchant, quelli dei servizi di confronto prezzi (CSS) e quelli di inventario locale, su Ricerca, immagini e Lens. Il motivo indicato è una richiesta di provvedimento cautelare. Restano annunci testuali, YouTube Shopping, display e risultati gratuiti; non c'è una data di fine.",
+      "why": "Per chi vende online in Italia il canale Shopping perde la sua vetrina principale su Google proprio a ridosso del Natale: conviene rivedere budget e campagne prima del 16 dicembre e tenere aggiornato il feed prodotti.",
       "ev": {
-        "date": "mercoledì 2 dicembre"
+        "date": "mercoledì 16 dicembre",
+        "time": "mattina, ora italiana",
+        "place": "Italia"
       },
-      "seo_title": "Dazi USA Sezione 301: UE e Cina nel mirino, le due tesi",
-      "seo_desc": "Dazi USA Sezione 301 su 14 economie, UE e Cina incluse: la proposta dell'USTR, le aliquote indicate e le due tesi a confronto su sovracapacità ed export.",
-      "facts": [
-        "L'USTR ha pubblicato il 2 dicembre 14 avvisi con proposte di dazi Sezione 301 su Bangladesh, Cambogia, Cina, Unione Europea, India, Indonesia, Giappone, Corea del Sud, Malaysia, Singapore, Svizzera, Taiwan, Thailandia e Vietnam.",
-        "Secondo la sintesi di KPMG, per l'UE la proposta principale è 15% (alternativa: fino al 20%); per la Cina fino al 20% sui beni non inclusi negli allegati, con ipotesi fino al 40%.",
-        "Pubblicazione nel Federal Register prevista il 3 dicembre; commenti entro il 5 gennaio 2027, audizioni dal 25 gennaio 2027. Italia non compare da sola: rientra tramite l'UE.",
-        "Un alto funzionario USA, citato da EU Insider, ha detto che i nuovi dazi rispetteranno il tetto del 15% previsto per UE, Giappone e Corea del Sud."
+      "seo_title": "Google Shopping Italia sospeso dal 16 dicembre 2026",
+      "seo_desc": "Google Shopping Italia sospeso dal 16 dicembre: quali annunci spariscono, cosa resta attivo e cosa consiglia Google agli inserzionisti prima di Natale.",
+      "deep": [
+        "La notizia nasce da un'email inviata da Google Ads agli inserzionisti che hanno pubblicato annunci Shopping in Italia nell'ultimo anno, intitolata «Update on Shopping ads on Google Search in Italy». Dalla mattina di mercoledì 16 dicembre, ora italiana, Google toglierà in via temporanea tre formati: gli annunci Shopping dei merchant, quelli venduti tramite i servizi di confronto prezzi e gli annunci di inventario locale. L'interruzione riguarda Ricerca, ricerca per immagini e Google Lens.",
+        "Restano attivi i risultati gratuiti nella Ricerca, gli annunci testuali, YouTube Shopping e il display, oltre agli annunci Shopping negli altri mercati europei e globali. Google non indica quando la sospensione terminerà, ma annuncia per gennaio 2027 una nuova esperienza per gli annunci Shopping in tutto lo Spazio economico europeo, Italia compresa, senza fornire dettagli.",
+        "Sul perché, l'email parla di una richiesta di ingiunzione cautelare sugli annunci Shopping, senza dire chi l'abbia presentata, davanti a quale tribunale e se sia stata concessa. PPC Land riporta che il sito Byte.it ricorda la causa da 2,97 miliardi di euro che Moltiply, gruppo del comparatore Trovaprezzi.it, ha aperto contro Google al Tribunale di Milano, ma precisa che l'email non collega le due vicende: resta un'ipotesi. Non sono emersi commenti di associazioni di categoria o concorrenti.",
+        "Ai clienti Google suggerisce di rivedere budget e prestazioni, spostando la spesa su ricerca testuale, YouTube e display, di adottare budget guidati dalla domanda e obiettivi di ROAS più flessibili e di mantenere aggiornati i feed in Merchant Center. Secondo Thomas Eccel di The PPC Times le campagne Performance Max e Shopping perderanno gran parte dei posizionamenti Shopping sulla Ricerca; Byte.it ritiene invece che continueranno a girare sugli altri canali."
       ],
-      "a": {
-        "h": "Sì: la sovracapacità spiazza chi produce negli USA",
-        "who": "La tesi di USTR e industria USA",
-        "pts": [
-          "Secondo l'USTR le pratiche di diversi partner sono irragionevoli e limitano il commercio americano: sovracapacità nel manifatturiero sostenuta da sussidi industriali, compressione salariale e politiche di export mirate.",
-          "Il sindacato United Steelworkers definisce l'azione «long overdue» e sostiene dazi mirati.",
-          "Le associazioni di cemento, carta e legno, latticini e carburanti puliti sostengono il processo Sezione 301.",
-          "La Coalition for a Prosperous America dice che si mette finalmente un prezzo alla sovracapacità."
-        ]
-      },
-      "b": {
-        "h": "No: l'Europa non è una fonte di sovracapacità",
-        "who": "La tesi della Commissione UE",
-        "pts": [
-          "Il portavoce della Commissione, Olof Gill, respinge con forza la premessa che l'Europa sia fonte di sovracapacità strutturale, pur dicendo che Bruxelles studierà le conclusioni preliminari.",
-          "Secondo EU Insider l'etichetta pesa perché è l'accusa che l'UE rivolge alla Cina su acciaio, auto elettriche e chimica: l'inclusione indebolisce la sua linea di difesa commerciale.",
-          "Bruxelles spera che l'aliquota resti sotto il tetto del 15% concordato; oggi gran parte dei beni UE paga circa il 10%.",
-          "L'applicazione è giudicata improbabile prima di gennaio 2027, dopo consultazione e audizioni."
-        ]
-      },
       "src": [
         [
-          "USTR, comunicato del 2 dicembre",
-          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
+          "Search Engine Roundtable",
+          "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html",
           "EN"
         ],
         [
-          "KPMG TaxNewsFlash",
-          "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
+          "The PPC Times",
+          "https://ppctimes.com/news/google-shopping-ads-italy-removed-interim-injunction",
           "EN"
         ],
         [
-          "EU Insider",
-          "https://euinsider.eu/news/us-section-301-tariffs-eu-overcapacity-15-percent-cap-2026",
+          "PPC Land",
+          "https://ppc.land/google-to-halt-shopping-ads-in-italy-nine-days-before-christmas/",
           "EN"
         ]
       ]
     },
     {
-      "id": "google-ads-etichetta-ai-annunci",
-      "sec": "ads",
-      "kick": "Google Ads",
-      "date": "2 dicembre",
-      "title": "Google Ads, nuova dicitura «AI Disclosure» per gli annunci creati o modificati con l'AI",
-      "sum": "Search Engine Roundtable segnala una nuova variante dell'etichetta AI negli annunci Google: «AI Disclosure: Ad created or edited with AI». Compare nel pannello My Ad Center, alla voce «How this ad was made», per gli annunci con asset dichiarati come generati o modificati con l'intelligenza artificiale.",
-      "why": "Chi usa asset creati con l'AI nelle campagne Google Ads deve sapere che la trasparenza è una funzione di prodotto, con regole diverse per mercato: per chi punta all'Unione Europea l'etichetta è anche visibile sull'annuncio.",
+      "id": "pmi-servizi-italia-novembre-sotto-50",
+      "sec": "ind",
+      "kick": "PMI Italia",
+      "date": "3 dicembre",
+      "title": "PMI dei servizi italiano sotto quota 50 a novembre: prima contrazione in sei mesi",
+      "sum": "A novembre l'indice PMI dei servizi italiani di S&P Global è sceso a 49,1 da 52,0 di ottobre, sotto la soglia di 50 e sotto il 51,7 atteso dagli analisti. Calano nuovi ordini (49,9) e occupazione (49,8); il PMI composito è a 49,2. La manifattura è invece tornata in espansione dopo la contrazione di ottobre.",
+      "why": "La domanda interna dei servizi si raffredda mentre, secondo Reuters, l'inflazione resta al 5,6% e il PIL del terzo trimestre è a +0,1%: per chi produce conviene tenere sotto controllo ordini dei clienti, scorte e condizioni di pagamento.",
       "ev": {
-        "date": "mercoledì 2 dicembre"
+        "date": "giovedì 3 dicembre"
       },
-      "seo_title": "Google Ads etichetta AI: come funziona la dichiarazione",
-      "seo_desc": "Google Ads mostra la dicitura AI Disclosure sugli annunci con asset creati o modificati con l'AI: dove compare, chi la imposta e quando è visibile in UE.",
+      "seo_title": "PMI servizi Italia novembre 2026: scende a 49,1",
+      "seo_desc": "PMI servizi Italia a 49,1 a novembre, prima contrazione in sei mesi: ordini, occupazione, prezzi e il dato sulla manifattura letti insieme.",
       "deep": [
-        "Secondo il resoconto di Search Engine Roundtable del 2 dicembre, Google Ads sta mostrando una nuova variante dell'etichetta sull'uso dell'intelligenza artificiale: «AI Disclosure: Ad created or edited with AI». La scoperta è attribuita a un professionista che ne ha condiviso una schermata sui social. L'articolo ricorda che diciture simili, del tipo «made with AI» o «edited with AI», esistono già in alcune regioni.",
-        "La guida ufficiale di Google Ads chiarisce il meccanismo. L'inserzionista dichiara, tramite l'impostazione dell'etichetta AI, che certi asset sono stati generati o modificati con l'AI; gli annunci che li contengono riportano allora una dichiarazione nella sezione «How this ad was made» di My Ad Center, raggiungibile dal menu a tre puntini sugli annunci di Search, YouTube e Discover. L'impostazione si trova nella libreria degli asset, durante la creazione della campagna (nel passaggio di revisione degli asset) oppure quando si generano nuovi asset con l'AI; caricando un video su YouTube da Google Ads viene chiesto se sia stata usata l'AI.",
-        "C'è poi un livello più visibile. Oltre alla dichiarazione in My Ad Center, un'etichetta sovrapposta all'annuncio compare solo per le campagne rivolte a Unione Europea, India, New York, California, Corea del Sud e Vietnam. In alcuni casi, ad esempio dove la legge lo impone o in presenza di segnali provenienti da altre piattaforme, è Google stessa ad applicare l'etichetta, e con le funzioni completamente automatizzate gli asset possono essere etichettati per conto dell'inserzionista; queste etichette non si possono sovrascrivere.",
-        "La guida aggiunge due dettagli tecnici: Google inserisce filigrane invisibili (SynthID) e metadati C2PA in immagini e video generati con i suoi strumenti dentro Google Ads. Avverte inoltre che usare l'impostazione non garantisce la conformità a normative specifiche e consiglia di rivolgersi a un consulente legale. Dalle fonti lette non risulta una data di entrata in vigore: la novità confermata è il nuovo testo segnalato il 2 dicembre."
+        "L'indagine S&P Global sui responsabili degli acquisti dei servizi italiani, pubblicata il 3 dicembre, indica per novembre un indice di 49,1, contro 52,0 di ottobre. Sotto 50 si parla di contrazione: è la prima in sei mesi e arriva sotto le attese, che secondo i sondaggi Reuters erano a 51,7. Il PMI composito, che unisce servizi e manifattura, scende a 49,2 da 50,8 e interrompe sette mesi di espansione.",
+        "Pesano i nuovi ordini, passati da 53,5 a 49,9, il livello più basso da sei mesi. DiarioDelWeb segnala che il calo degli ordini dall'estero è concentrato in trasporti e servizi ai consumatori. Anche l'occupazione scende sotto 50 (49,8 da 50,8) per la prima volta da gennaio 2025: secondo la stessa fonte molte aziende hanno scelto di non sostituire chi lasciava volontariamente, più che di licenziare.",
+        "Sul fronte dei prezzi l'indagine registra un rallentamento: i prezzi praticati ai clienti scendono a 53,7 da 55,9 e i costi di acquisto a 64,5 da 68,4, entrambi ai minimi da agosto ma ancora sopra 50, quindi in aumento. Nel contesto Reuters ricorda che l'inflazione annua armonizzata è rimasta al 5,6% a novembre e che la crescita del PIL nel terzo trimestre è stata dello 0,1%.",
+        "Per l'industria il quadro è meno negativo: secondo Reuters il PMI della manifattura italiana è tornato in espansione a novembre dopo l'inattesa contrazione di ottobre. Le fonti lette non riportano commenti di economisti sul dato, né il valore esatto del PMI manifatturiero."
       ],
       "src": [
         [
-          "Google Ads Help: Use AI content label settings and disclosures",
-          "https://support.google.com/google-ads/answer/17140115?hl=en",
+          "Reuters via Investing.com",
+          "https://it.investing.com/news/economic-indicators/italia-prima-contrazione-settore-servizi-in-sei-mesi--pmi-3674256",
+          ""
+        ],
+        [
+          "Reuters via MarketScreener",
+          "https://it.marketscreener.com/notizie/il-settore-dei-servizi-italiano-si-contrae-per-la-prima-volta-in-sei-mesi-secondo-il-pmi-ce7851dddb8afe23",
+          ""
+        ],
+        [
+          "DiarioDelWeb",
+          "https://diariodelweb.it/economia/i-servizi-italiani-frenano-dopo-cinque-mesi-cosa-dice-il-pmi-di-novembre",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "petrolio-brent-95-hormuz-opec",
+      "sec": "geo",
+      "kick": "Petrolio",
+      "date": "2 dicembre",
+      "title": "Petrolio vicino a 95 dollari: tensione a Hormuz e divisioni nell'OPEC+ pesano sui prezzi",
+      "sum": "Il Brent ha chiuso a 95,33 dollari il 2 dicembre, terzo rialzo consecutivo secondo Saxo Bank, sulle notizie di scontri tra Stati Uniti e Iran nello Stretto di Hormuz. Standard Chartered avverte che le dispute sulle capacità produttive nell'OPEC+ potrebbero indebolire il «pavimento» dei prezzi; Rystad Energy stima un possibile surplus fino a 5 milioni di barili al giorno nel 2027.",
+      "why": "Per le imprese energivore ed esportatrici la volatilità resta alta in entrambe le direzioni: conviene verificare le clausole di indicizzazione dei contratti energia e dei prezzi di vendita.",
+      "ev": {
+        "date": "mercoledì 2 dicembre"
+      },
+      "seo_title": "Prezzo del petrolio Brent a 95 dollari: Hormuz e OPEC+",
+      "seo_desc": "Prezzo del petrolio: Brent a 95,33 dollari tra tensioni a Hormuz e divisioni nell'OPEC+, con le stime di Standard Chartered e Rystad per il 2027.",
+      "deep": [
+        "Il 2 dicembre il Brent ha chiuso a 95,33 dollari al barile, il terzo rialzo consecutivo secondo Saxo Bank citata da Rigzone; dopo la chiusura è sceso leggermente, a 94,85. Il giorno prima, secondo The National, il greggio era salito di circa il 4,7% a 94,67 dollari dopo nuovi attacchi alle navi nello Stretto di Hormuz.",
+        "Sul piano dei fatti, la marina dei Pasdaran iraniani afferma che tre petroliere hanno urtato mine vicino a Musandam e Khasab, in Oman; The National precisa che l'affermazione non è verificabile in modo indipendente. Il presidente del parlamento iraniano Mohammad Bagher Ghalibaf ha minacciato di bloccare le esportazioni di petrolio di tutti i Paesi del Golfo se Teheran non potrà vendere il proprio, definendo il blocco navale americano un «crimine di guerra». L'articolo non riporta una risposta ufficiale di Washington.",
+        "Sul lato dell'offerta, Emily Ashford di Standard Chartered scrive che le dispute sulle capacità produttive e i rischi di coesione nell'OPEC+ potrebbero indebolire il «pavimento» del prezzo. Un articolo di stampa riferiva che l'Iraq valutava di lasciare il gruppo; il ministero del Petrolio iracheno ha smentito. Le consultazioni sulle capacità massime sostenibili dovrebbero proseguire fino a marzo 2027. La banca resta su un Brent stabile intorno alla metà dei 90 dollari, salvo nuovi fattori ribassisti, e prevede una ricostituzione delle scorte nel 2027.",
+        "Le letture del mercato divergono: Saxo cita l'IEA, che indica un possibile surplus già in questo trimestre, e Rystad Energy, che parla di fino a 5 milioni di barili al giorno nel 2027. Terri-Leigh Bennett di CMS Prime sostiene che il rialzo rifletta soprattutto il rischio di interruzioni dell'offerta, non un aumento reale dei consumi. Gli analisti MUFG osservano che, nonostante gli attacchi, le esportazioni mediorientali continuano ad arrivare ai mercati. L'OPEC non ha risposto alla richiesta di commento di Rigzone."
+      ],
+      "src": [
+        [
+          "Rigzone",
+          "https://www.rigzone.com/news/opec_risks_could_weaken_oil_price_floor-03-dec-2026-185227-article/",
           "EN"
         ],
         [
-          "Search Engine Roundtable",
-          "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
           "EN"
         ]
       ]
