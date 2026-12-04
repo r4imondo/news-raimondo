@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-04",
+ "label": "Venerdì 4 dicembre 2026",
+ "lead": "canada-comitato-studio-ufo-sky-canada",
+ "secs": [
+  [
+   "uap",
+   "UAP, UFO e alieni"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "canada-comitato-studio-ufo-sky-canada",
+   "sec": "uap",
+   "kick": "Parlamento canadese",
+   "date": "1 dicembre",
+   "title": "Il Parlamento canadese avvia uno studio sul rapporto ufficiale sugli UFO: audizioni dal 2027",
+   "sum": "Il comitato Scienza e ricerca della Camera dei Comuni canadese ha approvato all'unanimità, secondo CTV News, uno studio sul rapporto Sky Canada dell'Ufficio del consulente scientifico capo. La mozione è del deputato conservatore Vincent Ho. Sono previste quattro sedute con rappresentanti di Difesa, Transport Canada, RCMP e Nav Canada, probabilmente non prima di marzo 2027. Il rapporto non afferma alcuna origine extraterrestre degli avvistamenti.",
+   "why": "È uno dei primi casi in cui un Parlamento occidentale esamina in modo formale un rapporto scientifico governativo sugli UAP: sposta il dibattito dalle audizioni sulle presunte coperture alla gestione ordinaria dei dati sugli avvistamenti.",
+   "ev": {
+    "date": "martedì 1 dicembre"
+   },
+   "seo_title": "Studio parlamentare UFO in Canada: audizioni dal 2027",
+   "seo_desc": "Il Parlamento canadese avvia uno studio sul rapporto Sky Canada sugli UFO: quattro sedute dal 2027, cosa dice il rapporto e cosa non afferma sugli alieni.",
+   "deep": [
+    "La notizia, riportata da CTV News il 1° dicembre, riguarda il comitato permanente Scienza e ricerca della Camera dei Comuni, presieduto dalla liberale Salma Zahid. La mozione per lo studio è stata presentata dal conservatore Vincent Ho e, secondo CTV, è passata all'unanimità la settimana precedente alla pubblicazione. Zahid ha parlato di un forte interesse del pubblico per il tema e di uno studio «produttivo e illuminante» su scienza ed evidenze.",
+    "Il documento al centro dell'esame è il rapporto del Sky Canada Project, curato dall'Ufficio del consulente scientifico capo, guidato da Mona Nemer. Non indaga che cosa siano gli UAP: valuta come il Canada raccoglie le segnalazioni dei cittadini, stimate in 600-1.000 l'anno e prive di un ente che le centralizzi.",
+    "Le 14 raccomandazioni non chiedono una nuova agenzia: propongono un dipartimento federale responsabile e un servizio dedicato a raccogliere testimonianze e pubblicare analisi. Il rapporto dice che non è stata rilevata vita extraterrestre e che esiste un forte consenso scientifico sul fatto che gli UAP non siano veicoli extraterrestri, pur ammettendo che nuove prove potrebbero cambiare il quadro.",
+    "Il calendario è provvisorio: quattro sedute con il consulente scientifico capo e funzionari di Difesa, Transport Canada, RCMP e Nav Canada, non prima di marzo 2027 secondo il capo di gabinetto della presidente. Chris Rutkowski, divulgatore che ha collaborato al progetto, definisce lo studio un passo verso la legittimazione del tema. CTV non cita scettici né oppositori."
+   ],
+   "src": [
+    [
+     "CTV News (via CP24)",
+     "https://www.cp24.com/news/canada/2026/12/01/members-of-parliament-launch-ufo-study-expert-hearings-expected-in-2027/",
+     "EN"
+    ],
+    [
+     "Ufficio del consulente scientifico capo del Canada: rapporto Sky Canada",
+     "https://ised-isde.canada.ca/site/science/en/office-chief-science-advisor/sky-canada-project/management-public-reporting-unidentified-aerial-phenomena-canada",
+     "EN"
+    ]
+   ]
+  }
+ ]
+}
