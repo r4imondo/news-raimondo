@@ -50,7 +50,7 @@ Se in futuro verranno riattivate, non dovranno mai finire in questo repository (
      YouTube che non sono di testate o aziende.
    - Esclusi: siti senza autore o data, siti che riscrivono notizie altrui.
    - Media statali cinesi (Xinhua, China Securities Journal…): lingua "GOV" = etichetta "fonte governativa".
-4. **Quantità e consumo.** Al massimo 2 notizie per sezione e 10 in tutto, 1vs1 compresi. Per ogni notizia
+4. **Quantità e consumo.** Al massimo 3 notizie per sezione e 15 in tutto, 1vs1 compresi. Per ogni notizia
    aprire al massimo 3 fonti: se non regge con quelle, scartarla senza cercarne altre. Mai a scapito
    di freschezza e verifica.
 5. **Lingue e fonti cinesi.** Scrivere sempre in italiano. Indicare la lingua della fonte: "EN", "ZH",
@@ -156,7 +156,7 @@ JSON valido (verificarlo con `python3 -m json.tool edition.json` prima del commi
 
 1. Cercare le notizie degli ultimi 7 giorni per ogni sezione (WebSearch, anche in inglese e cinese).
 2. Aprire e leggere per intero le fonti candidate (WebFetch). Scartare ciò che non passa le regole.
-3. Scegliere al massimo 2 per sezione e 10 in tutto; scegliere l'apertura (la più rilevante non divisiva).
+3. Scegliere al massimo 3 per sezione e 15 in tutto; scegliere l'apertura (la più rilevante non divisiva).
 4. La data dell'edizione è SEMPRE quella di oggi nel fuso Europe/Rome (anche se l'esecuzione è serale).
    Scrivere `edition.json`, salvarne una copia identica in `archive/AAAA-MM-GG.json` (data di oggi) e aggiungere in fondo a `archive/index.json` la voce `{"date":"AAAA-MM-GG","label":"…","n":numero_notizie}` (senza duplicati). L'archivio si sfoglia dalla pagina con `?d=AAAA-MM-GG`.
 4b. Pagine articolo (SEO e anteprime social): eseguire `python3 scripts/share.py` (se manca Pillow: `pip install --break-system-packages pillow`).

@@ -346,11 +346,11 @@ mark{background:color-mix(in srgb,var(--lil) 35%,transparent);color:inherit;bord
   <div id="secs"></div>
   <div id="more"></div>
   <div class="end">
-    <div class="box"><h3>Come funziona</h3><ul><li>Solo notizie degli ultimi 7 giorni, al massimo 10 ogni lunedì.</li><li>Ogni notizia viene da fonti primarie o da due fonti indipendenti.</li><li>I temi che dividono escono in formato 1vs1, con le due tesi a confronto.</li></ul></div>
+    <div class="box"><h3>Come funziona</h3><ul><li>Solo notizie degli ultimi 7 giorni, al massimo 15 ogni lunedì.</li><li>Ogni notizia viene da fonti primarie o da due fonti indipendenti.</li><li>I temi che dividono escono in formato 1vs1, con le due tesi a confronto.</li></ul></div>
     <div class="box"><h3>Il giornale impara da te</h3><ul id="learn"></ul></div>
     <div class="box arch"><h3>Edizioni precedenti</h3><ul id="arch" class="archl"><li>Caricamento…</li></ul></div>
   </div>
-  <section class="done" id="done"><h2>Hai finito. A domani.</h2><p>Edizione chiusa, nessuno scroll infinito. La prossima arriva domattina.</p></section>
+  <section class="done" id="done"><h2>Hai finito. A lunedì.</h2><p>Edizione chiusa, nessuno scroll infinito. La prossima arriva lunedì mattina.</p></section>
   <footer><p style="margin:0 0 6px">Questo non è un giornale: è una rassegna automatica realizzata con l'intelligenza artificiale, senza redazione né direttore responsabile. I riassunti possono contenere errori: verifica sempre sulle fonti.</p>Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>. <a href="/privacy.html">Privacy</a>.</footer>
 </div>
 <script>
@@ -513,12 +513,12 @@ async function run(){const w=norm(qi.value.trim()).split(/\s+/).filter(x=>x.leng
 qi.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(run,350)});})();</script>
 <script>(()=>{const g=document.querySelector(".glass");if(!g)return;const r=document.createElement("div");r.className="nxr";r.setAttribute("role","timer");
 const C=2*Math.PI*21;r.innerHTML=`<svg viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="nxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b6bff"/><stop offset="1" stop-color="#e0306a"/></linearGradient></defs><circle cx="26" cy="26" r="21" class="nxb"/><circle cx="26" cy="26" r="21" class="nxp" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}" transform="rotate(-90 26 26)"/></svg><span class="nxt"><b></b><i>prossima<br>edizione</i></span>`;g.appendChild(r);
-const P=r.querySelector(".nxp"),B=r.querySelector("b");const T=6*3600+45*60,S=6*3600+21*60;
-const rome=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const q=t=>+p.find(x=>x.type===t).value;return q("hour")*3600+q("minute")*60+q("second")};
+const P=r.querySelector(".nxp"),B=r.querySelector("b");const D=86400,W=7*D,T=6*3600+45*60,S=6*3600+21*60;
+const rome=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const q=t=>p.find(x=>x.type===t).value;const wd=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(q("weekday"));return wd*D+(+q("hour"))*3600+(+q("minute"))*60+(+q("second"))};
 const tick=()=>{const now=rome();if(now>=S&&now<T){r.classList.add("prep");B.textContent="in arrivo";P.setAttribute("stroke-dashoffset",(C*.7).toFixed(2));r.title=r.ariaLabel="Nuova edizione in preparazione";return}
-  r.classList.remove("prep");let d=T-now;if(d<=0)d+=86400;const h=Math.floor(d/3600),m=Math.floor(d%3600/60);
-  B.textContent=h?h+"h"+String(m).padStart(2,"0"):m+"′";P.setAttribute("stroke-dashoffset",(C*(d/86400)).toFixed(2));
-  r.title=r.ariaLabel="Prossima edizione tra "+(h?h+" ore e ":"")+m+" minuti"};
+  r.classList.remove("prep");let d=(T-now+W)%W;if(d===0)d=W;const g=Math.floor(d/D),h=Math.floor(d%D/3600),m=Math.floor(d%3600/60);
+  B.textContent=g?g+"g "+h+"h":(h?h+"h"+String(m).padStart(2,"0"):m+"\u2032");P.setAttribute("stroke-dashoffset",(C*(d/W)).toFixed(2));
+  r.title=r.ariaLabel="Prossima edizione lunedì tra "+(g?g+(g===1?" giorno e ":" giorni e "):"")+(h?h+" ore e ":"")+m+" minuti"};
 tick();setInterval(tick,30000)})();</script>
 
 
