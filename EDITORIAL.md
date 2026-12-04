@@ -1,7 +1,7 @@
 # News.Raimondo.it — regole editoriali e istruzioni per l'edizione automatica
 
-Questo file è la fonte di verità per chi prepara l'edizione del mattino (persona o agente AI).
-Il sito legge un solo file: `edition.json`. Ogni mattina va riscritto per intero.
+Questo file è la fonte di verità per chi prepara l'edizione settimanale del lunedì (persona o agente AI).
+Il sito legge un solo file: `edition.json`. Ogni lunedì va riscritto per intero.
 
 - Gli `id` delle notizie: solo minuscole, cifre e trattini, massimo 40 caratteri (altrimenti la pagina li scarta).
 
@@ -28,8 +28,9 @@ Se in futuro verranno riattivate, non dovranno mai finire in questo repository (
 
 ## Regole (decise con Federico il 26/11/2026)
 
-1. **Freschezza.** Solo notizie pubblicate nelle ultime 48 ore. Se una sezione non ne ha, quel giorno
-   non compare. Meglio un'edizione corta che una notizia vecchia.
+1. **Freschezza.** Solo notizie pubblicate negli ultimi 7 giorni (da lunedì a domenica della settimana precedente). Non ripetere notizie già uscite
+   nelle edizioni precedenti, salvo sviluppi nuovi. Se una sezione non ne ha, quella settimana
+   non compare. Meglio un'edizione corta che una notizia vecchia. Nel settimanale ogni notizia mostra la data in cui è accaduta (`date`, `ev`).
 2. **Verifica.** Leggere SEMPRE l'articolo intero (WebFetch) prima di riassumerlo, mai solo gli estratti
    di ricerca. Una sola fonte basta solo se è primaria (comunicato ufficiale, documento dell'ente,
    blog dell'azienda, atto ufficiale). Altrimenti servono due fonti indipendenti.
@@ -75,7 +76,7 @@ Se in futuro verranno riattivate, non dovranno mai finire in questo repository (
    ricercatori); se non la trovi in fonti verificabili, la notizia esce in formato normale.
    Ordine: i 1vs1 vengono SEMPRE prima delle altre notizie, sia nella pagina sia dentro ogni sezione
    (in `stories` elencare prima tutti i 1vs1, in ordine cronologico: i più recenti per primi). La pagina mostra la fascia 1vs1 prima dell'apertura.
-   Il giornale non prende posizione. I primi due 1vs1 vanno nella fascia "Il confronto del giorno"
+   Il giornale non prende posizione. I primi due 1vs1 vanno nella fascia "Il confronto della settimana"
    in cima; gli altri restano nella loro sezione con il layout 1vs1 (lo fa la pagina, in ordine di
    `stories`: metti per primi i due confronti più forti).
 7. **Immagini.** Nessuna foto e nessun grafico: la copertina mostra solo il nome della categoria su un badge
@@ -151,9 +152,9 @@ La notizia di apertura (`lead`) non può essere un 1vs1.
 Regole tecniche: `id` solo lettere minuscole, cifre e trattini (max 40); tutti i link `https://`;
 JSON valido (verificarlo con `python3 -m json.tool edition.json` prima del commit).
 
-## Procedura del mattino
+## Procedura del lunedì
 
-1. Cercare le notizie delle ultime 48 ore per ogni sezione (WebSearch, anche in inglese e cinese).
+1. Cercare le notizie degli ultimi 7 giorni per ogni sezione (WebSearch, anche in inglese e cinese).
 2. Aprire e leggere per intero le fonti candidate (WebFetch). Scartare ciò che non passa le regole.
 3. Scegliere al massimo 2 per sezione e 10 in tutto; scegliere l'apertura (la più rilevante non divisiva).
 4. La data dell'edizione è SEMPRE quella di oggi nel fuso Europe/Rome (anche se l'esecuzione è serale).
