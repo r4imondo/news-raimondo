@@ -22,6 +22,36 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", 
 e = lambda x: html.escape(str(x or ""), quote=True)
 
 
+try:
+    OWN = {x["url"] for x in json.load(open(os.path.join(ROOT, "links.json"), encoding="utf-8"))}
+except Exception:
+    OWN = set()
+
+
+def lnk(s, txt, used, base):
+    """Testo con escape; per il solo giornale principale trasforma in link la prima occorrenza
+    dei testi del campo links (url ammessi solo da links.json)."""
+    h = e(txt)
+    if base or s.get("vs") or not isinstance(s.get("links"), list):
+        return h
+    for L in s["links"][:2]:
+        if not (isinstance(L, list) and len(L) == 2):
+            continue
+        a, u = L
+        if not isinstance(a, str) or not 3 <= len(a) <= 80 or u not in OWN or u in used:
+            continue
+        ea = e(a).lower()
+        seg = re.split(r"(<a [^>]*>.*?</a>)", h)
+        for k in range(0, len(seg), 2):
+            i = seg[k].lower().find(ea)
+            if i >= 0:
+                seg[k] = seg[k][:i] + f'<a class="own" href="{e(u)}">{seg[k][i:i + len(ea)]}</a>' + seg[k][i + len(ea):]
+                h = "".join(seg)
+                used.add(u)
+                break
+    return h
+
+
 def cut(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     if len(s) <= n:
@@ -106,7 +136,7 @@ h2{font-size:22px;color:#fff;margin:32px 0 10px}ul{padding-left:20px}li{margin:6
 .sides{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:18px}
 .side{border-radius:14px;padding:16px 18px;background:#1d1a28}.side.a{border-top:4px solid #753cef}.side.b{border-top:4px solid #e0306a}
 .side h3{margin:0 0 4px;font-size:19px;color:#fff;line-height:1.25}.side p{margin:0 0 8px;color:#a29db0;font-size:15px}
-.why{border-left:4px solid var(--c);padding:6px 0 6px 16px;margin:28px 0}.why b{display:block;color:var(--c);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+a.own{color:inherit;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:3px}.why{border-left:4px solid var(--c);padding:6px 0 6px 16px;margin:28px 0}.why b{display:block;color:var(--c);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .src a{word-break:break-word}.lang{font-size:12px;color:#a29db0;border:1px solid #3a3548;border-radius:5px;padding:1px 5px;margin-left:6px}
 .cta{display:inline-block;margin-top:30px;background:linear-gradient(90deg,#753cef,#e0306a);color:#fff;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:12px}
 footer{margin-top:40px;color:#8f8a9c;font-size:14px;border-top:1px solid #2c2838;padding-top:16px}"""
@@ -120,7 +150,7 @@ def page(s, ed, base, sec_name, img, url, target, noindex):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": cut(s.get("title"), 110),
           "description": desc, "datePublished": f"{date}T07:00:00+01:00", "dateModified": f"{date}T07:00:00+01:00",
           "inLanguage": "it-IT", "image": [img], "mainEntityOfPage": url, "articleSection": sec_name,
-          "author": {"@type": "Person", "name": "Federico Raimondo", "url": "https://raimondo.it"},
+          "author": {"@type": "Person", "name": "Federico Raimondo", "url": "https://raimondo.it/federico-raimondo/"},
           "publisher": {"@type": "Organization", "name": "News.Raimondo.it", "url": SITE + "/",
                         "logo": {"@type": "ImageObject", "url": SITE + "/thumb.png"}},
           "isBasedOn": [x[1] for x in s.get("src", []) if isinstance(x, list) and len(x) > 1]}
@@ -142,10 +172,12 @@ def page(s, ed, base, sec_name, img, url, target, noindex):
             body.append(f'<div class="side {k}"><h3>{e(x.get("h"))}</h3><p>{e(x.get("who"))}</p><ul>'
                         + "".join(f"<li>{e(p)}</li>" for p in x.get("pts", [])) + "</ul></div>")
         body.append("</div>")
+    used = set()
+    deep_html = "".join(f"<p>{lnk(s, p, used, base)}</p>" for p in s.get("deep") or [])
     if s.get("why"):
-        body.append(f'<div class="why"><b>Perché conta</b>{e(s["why"])}</div>')
-    if s.get("deep"):
-        body.append("<h2>Approfondimento</h2>" + "".join(f"<p>{e(p)}</p>" for p in s["deep"]))
+        body.append(f'<div class="why"><b>Perché conta</b>{lnk(s, s["why"], used, base)}</div>')
+    if deep_html:
+        body.append("<h2>Approfondimento</h2>" + deep_html)
     srcs = [x for x in s.get("src", []) if isinstance(x, list) and len(x) > 1 and str(x[1]).startswith("https://")]
     if srcs:
         body.append('<h2>Fonti</h2><ul class="src">' + "".join(
