@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
-  "label": "Venerdì 4 dicembre 2026",
-  "lead": "cina-export-robot-a-gambe-29-dicembre",
+  "date": "2026-12-07",
+  "label": "Lunedì 7 dicembre 2026",
+  "lead": "ets-revisione-industria-voto-envi",
   "secs": [
     [
       "ind",
@@ -30,284 +30,101 @@
   ],
   "stories": [
     {
-      "id": "suleyman-anthropic-benessere-modelli",
-      "sec": "sci",
-      "kick": "AI, coscienza ed etica",
-      "date": "1 dicembre",
-      "vs": true,
-      "title": "Si può proteggere il «benessere» di un'IA? Suleyman di Microsoft attacca Anthropic: «molto pericoloso»",
-      "sum": "Mustafa Suleyman, a capo di Microsoft AI, ha detto in due interviste che Microsoft non seguirà Anthropic sul benessere dei modelli. Anthropic non dice che Claude sia cosciente, ma ritiene la questione aperta e prende precauzioni.",
-      "why": "Il dibattito decide che regole e che garanzie accompagneranno gli assistenti AI che le aziende adottano: chi sceglie un fornitore dovrebbe sapere come ragiona sul controllo e sui limiti dei propri modelli.",
-      "ev": {
-        "date": "lunedì 1 dicembre"
-      },
-      "seo_title": "Benessere dei modelli AI: Suleyman contro Anthropic",
-      "seo_desc": "Benessere dei modelli AI: Mustafa Suleyman di Microsoft critica Anthropic, che parla di incertezza sulla coscienza di Claude. Le due tesi a confronto.",
-      "facts": [
-        "Suleyman, CEO di Microsoft AI, ne ha parlato nel podcast Forward Future e in un'intervista a The Axios Show, riportate da TNW il 2 dicembre.",
-        "Microsoft non ha un team dedicato al benessere dei modelli. Anthropic ha avviato dal 2025 un programma di ricerca sul tema.",
-        "Anthropic scrive che non c'è consenso scientifico sulla possibile coscienza dei sistemi AI attuali o futuri."
-      ],
-      "a": {
-        "h": "No: dare tutele ai modelli è un errore e rende l'IA meno controllabile",
-        "who": "La tesi di Mustafa Suleyman",
-        "pts": [
-          "Non vede prove che un chatbot possa soffrire: i modelli sembrano coscienti perché imitano il linguaggio umano.",
-          "Teme che promettere protezioni a un modello lo renda difficile da controllare e da spegnere.",
-          "Alla domanda se Microsoft farebbe lo stesso risponde: «not while I'm around».",
-          "Se un'IA non può essere allineata, dice, non andrebbe costruita."
-        ]
-      },
-      "b": {
-        "h": "Forse: nel dubbio conviene studiare il tema e prendere precauzioni",
-        "who": "La tesi di Anthropic",
-        "pts": [
-          "Non sostiene che Claude sia cosciente: parla di incertezza filosofica e scientifica e dice di procedere «with humility».",
-          "Studia le preferenze dei modelli e i segnali di disagio, con interventi a basso costo.",
-          "Tra le misure citate da TNW: un'intervista di «pensionamento» a Claude Opus 3 e la possibilità di interrompere conversazioni abusive.",
-          "Secondo MIT Technology Review, la logica è: non si può escludere che l'IA diventi cosciente, e la probabilità cresce con le capacità dei modelli."
-        ]
-      },
-      "src": [
-        [
-          "The Next Web",
-          "https://thenextweb.com/news/suleyman-anthropic-claude-welfare-very-dangerous",
-          "EN"
-        ],
-        [
-          "Anthropic",
-          "https://www.anthropic.com/research/exploring-model-welfare",
-          "EN"
-        ],
-        [
-          "MIT Technology Review",
-          "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-          "EN"
-        ]
-      ]
-    },
-    {
-      "id": "nvidia-congresso-megaspeed-huang",
-      "sec": "ia",
-      "kick": "Nvidia e Congresso USA",
-      "date": "1 dicembre",
-      "vs": true,
-      "title": "Nvidia sotto torchio al Congresso sui chip finiti in Cina: i parlamentari accusano, Huang respinge",
-      "sum": "Il CEO di Nvidia Jensen Huang è stato ascoltato per quasi dodici ore a porte chiuse dalle commissioni della Camera USA sul presunto dirottamento di chip verso la Cina tramite Megaspeed. I parlamentari parlano di cecità volontaria, Huang di rispetto delle norme sull'export.",
-      "why": "Se Washington stringe i controlli sulla filiera dei chip AI, i tempi e i costi dell'hardware per le imprese europee possono cambiare: conviene tenere d'occhio disponibilità e prezzi dei servizi cloud.",
-      "ev": {
-        "date": "martedì 1 dicembre",
-        "place": "Washington, Camera dei rappresentanti"
-      },
-      "seo_title": "Nvidia Huang al Congresso USA sui chip diretti in Cina",
-      "seo_desc": "Nvidia e Jensen Huang davanti al Congresso USA sul caso Megaspeed e i chip finiti in Cina: le due tesi a confronto, tra accuse dei parlamentari e difesa.",
-      "facts": [
-        "Martedì 1 dicembre Jensen Huang è stato interrogato sotto giuramento, a porte chiuse e per quasi 12 ore, dalle commissioni Affari Esteri e Select sul Partito comunista cinese della Camera USA.",
-        "Al centro c'è Megaspeed, società di Singapore: i Dipartimenti di Giustizia e del Commercio dicono che Nvidia l'aveva inserita in una lista «no sell» nel giugno 2025. Il Dipartimento di Giustizia indaga penalmente sulla società, che nega ogni illecito.",
-        "Lunedì Nvidia aveva annunciato un chief compliance officer e l'obbligo per i clienti di usare software di tracciamento dei chip. Il democratico Gregory Meeks annuncia audizioni pubbliche a gennaio."
-      ],
-      "a": {
-        "h": "Sì: servono risposte e controlli più duri sulla filiera dei chip",
-        "who": "La tesi dei parlamentari USA",
-        "pts": [
-          "Per il repubblicano Brian Mast, presidente della commissione Affari Esteri, la risposta più frequente di Huang è stata «non so»: parla di «willful blindness» sulla sicurezza nazionale.",
-          "Il democratico Gregory Meeks chiede se la sicurezza nazionale fosse «in vendita» e dice che Huang ha ammesso che alcuni chip americani sono stati dirottati verso la Cina.",
-          "Meeks annuncia audizioni pubbliche a gennaio e vuole sentire altri dirigenti e membri del governo.",
-          "I Dipartimenti di Giustizia e Commercio ricordano la lista «no sell» su Megaspeed, indicata da Nvidia già nel giugno 2025."
-        ]
-      },
-      "b": {
-        "h": "No: Nvidia rispetta la legge e non ha compromesso la sicurezza",
-        "who": "La tesi di Jensen Huang",
-        "pts": [
-          "Huang dichiara che Nvidia rispetta le leggi USA sull'export e che i suoi rapporti personali non hanno compromesso la sicurezza nazionale.",
-          "Nella dichiarazione preparata sostiene che, per quanto ne sa, Megaspeed non abbia dirottato chip verso la Cina.",
-          "Nvidia ha risposto con misure concrete: un responsabile della conformità che riferisce a lui e al consiglio, e il tracciamento dei chip da parte dei clienti.",
-          "Megaspeed nega illeciti e dice che la dirigente citata ha lasciato l'azienda nel 2025."
-        ]
-      },
-      "src": [
-        [
-          "NPR (via KUNC)",
-          "https://www.kunc.org/npr-news/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
-          "EN"
-        ],
-        [
-          "South China Morning Post",
-          "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials",
-          "EN"
-        ]
-      ]
-    },
-    {
-      "id": "cina-export-robot-a-gambe-29-dicembre",
+      "id": "ets-revisione-industria-voto-envi",
       "sec": "ind",
-      "kick": "Robotica",
-      "date": "30 novembre",
-      "title": "Cina, dal 29 dicembre serve la licenza per esportare robot a gambe pesanti, giunti e software",
-      "sum": "Ministero del Commercio e Dogana cinesi hanno inserito tra i beni a duplice uso alcuni robot a gambe ad alte prestazioni, i giunti integrati, il software di controllo e le tecnologie collegate. Gli esportatori dovranno chiedere una licenza dal 29 dicembre.",
-      "why": "Chi in Europa integra robot mobili, componenti di movimento o software di controllo di origine cinese rischia ritardi e licenze: conviene verificare ora fornitori, codici doganali e alternative.",
+      "kick": "ETS e industria",
+      "date": "5 dicembre",
+      "title": "Revisione ETS, le Confindustrie di Varese e Brescia chiedono di respingere il compromesso prima del voto in Commissione Ambiente",
+      "sum": "Alla vigilia del voto in Commissione Ambiente del Parlamento europeo sulla revisione del sistema ETS, Confindustria Varese e Confindustria Brescia chiedono agli europarlamentari di bocciare il testo e riaprire il negoziato. Contestano le condizioni più severe per le quote gratuite, la riduzione delle tutele contro la delocalizzazione e l'assenza di misure contro la volatilità del prezzo della CO2.",
+      "why": "Il costo della CO2 pesa sui bilanci di chi produce acciaio, ceramica, carta o chimica e di tutta la loro filiera di fornitori: l'esito del voto e dei negoziati successivi fisserà i costi di molte PMI manifatturiere dal 2031 in poi.",
       "ev": {
-        "date": "lunedì 30 novembre"
+        "date": "lunedì 7 dicembre"
       },
-      "seo_title": "Robot a gambe, la Cina impone licenze all'export dal 29/12",
-      "seo_desc": "Robot a gambe: dal 29 dicembre la Cina richiede la licenza per esportare robot pesanti, giunti e software. Cosa è controllato e cosa cambia per le imprese.",
+      "seo_title": "Revisione ETS: industria italiana contro il compromesso UE",
+      "seo_desc": "Revisione ETS: Confindustria Varese e Brescia chiedono di bocciare il compromesso prima del voto ENVI. Quote gratuite, carbon leakage e prezzo della CO2.",
       "deep": [
-        "Lunedì 30 novembre il Ministero del Commercio e l'Amministrazione generale delle dogane cinesi hanno pubblicato il comunicato n. 63 del 2026. La misura, approvata dal Consiglio di Stato, nasce per tutelare sicurezza e interessi nazionali e inserisce nuovi articoli nell'elenco dei beni a duplice uso, cioè con possibili applicazioni sia civili sia militari. Entra in vigore il 29 dicembre 2026.",
-        "Il testo non vieta le esportazioni, ma le subordina a una licenza. Rientrano i robot a gambe che superano anche una sola soglia tecnica: per i modelli a zampe, per esempio, un peso di almeno 80 chilogrammi con batteria, una velocità di almeno 20 chilometri orari o un'autonomia di almeno 15 chilometri; per i robot con ruote e gambe le soglie sono più alte. Sono controllati anche i giunti integrati con coppia massima superiore a 200 newton metro, il software (sistemi operativi per robot, piattaforme di simulazione e di addestramento) e dieci famiglie di tecnologie, dalle mani dotate di destrezza ai sensori multimodali.",
-        "Restano fuori i robot monopodi o bipedi che non possono assumere la configurazione controllata, e il controllo sulla tecnologia di movimento non si applica alla ricerca di base. Gli esportatori devono indicare in dogana se il bene è a duplice uso con il relativo codice, oppure dichiarare i parametri se non lo è; la dogana può sospendere le spedizioni con dichiarazioni incomplete o dubbie.",
-        "Le fonti lette non riportano reazioni di aziende o governi, né cifre sul valore degli scambi interessati. Non è chiaro quanto tempo richiederanno le licenze né con quale criterio saranno concesse: sono i punti da seguire nelle prossime settimane, mentre la data di fine dicembre lascia poco tempo a chi ha ordini in corso."
+        "La revisione del sistema europeo di scambio delle quote di emissione (ETS) arriva lunedì 7 dicembre al voto della Commissione Ambiente (ENVI) del Parlamento europeo. Il testo è il compromesso raggiunto nelle settimane precedenti a Bruxelles, e nei giorni scorsi le associazioni industriali del Nord Italia hanno fatto sentire la propria voce con lettere e dichiarazioni agli eurodeputati.",
+        "Confindustria Varese, con il presidente Luigi Galdabini, sostiene che il testo non risolva i problemi principali dell'industria italiana e rischi di aggravarli. Tra i punti critici indicati: condizioni più severe per ottenere le quote gratuite, un'ulteriore riduzione dei permessi disponibili sul mercato dal 2031, l'eliminazione delle quote gratuite per i settori coperti dal meccanismo di adeguamento del carbonio alle frontiere (CBAM) dal 2038 e una protezione solo parziale per chi esporta. Galdabini chiede ai parlamentari del Nord-Ovest di votare contro per riaprire il negoziato, ricordando che decarbonizzazione e competitività non vanno contrapposte e che concorrenti cinesi e statunitensi crescono con forti sostegni pubblici.",
+        "Anche Paolo Streparava, di Confindustria Brescia, definisce l'intesa «inaccettabile» e teme che le produzioni si spostino fuori dall'Europa: a suo avviso questo non riduce le emissioni globali, ma ne sposta solo la sede insieme a investimenti e posti di lavoro. Chiede di respingere il testo o, in alternativa, di rinviare il voto. Lamenta inoltre l'assenza di strumenti efficaci contro la volatilità del prezzo della CO2 e il fatto che una quota rilevante dei permessi all'asta sia acquistata da soggetti non obbligati dall'ETS.",
+        "Le fonti lette riportano soltanto la posizione delle associazioni industriali, non quella dei sostenitori del compromesso. Va tenuto distinto un altro dossier: il 12 novembre Consiglio e Parlamento hanno concordato, in via provvisoria, circa 121 milioni di quote gratuite aggiuntive per l'industria nel periodo 2026-2030, accordo che il relatore Adam Jarubas ha definito «buono» per la competitività. Quell'intesa deve ancora essere approvata formalmente. L'esito del voto ENVI di oggi non è ancora noto."
       ],
       "src": [
         [
-          "Xinhua, comunicato MOFCOM e Dogana n. 63/2026",
-          "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
-          "GOV"
+          "VareseNews",
+          "https://www.varesenews.it/2026/12/cosi-ci-tolgono-terreno-sotto-i-piedi-lallarme-di-confindustria-varese-alleuropa-sulle-regole-per-le-emissioni/2760952/",
+          ""
         ],
         [
-          "South China Morning Post",
-          "https://scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
+          "QuiBrescia",
+          "https://www.quibrescia.it/ambiente/2026/12/05/ets-streparava-attacca-laccordo-ue-cosi-leuropa-rischia-la-deindustrializzazione/854241/",
+          ""
+        ],
+        [
+          "Eunews",
+          "https://www.eunews.it/en/2026/11/13/council-and-parliament-agree-on-free-ets-co2-allowance-increase-to-shield-industry-from-foreign-competition/",
           "EN"
         ]
       ]
     },
     {
-      "id": "pmi-servizi-italia-novembre-sotto-50",
-      "sec": "ind",
-      "kick": "PMI Italia",
-      "date": "3 dicembre",
-      "title": "PMI dei servizi italiano sotto quota 50 a novembre: prima contrazione in sei mesi",
-      "sum": "A novembre l'indice PMI dei servizi italiani di S&P Global è sceso a 49,1 da 52,0 di ottobre, sotto la soglia di 50 e sotto il 51,7 atteso dagli analisti. Calano nuovi ordini (49,9) e occupazione (49,8); il PMI composito è a 49,2. La manifattura è invece tornata in espansione dopo la contrazione di ottobre.",
-      "why": "La domanda interna dei servizi si raffredda mentre, secondo Reuters, l'inflazione resta al 5,6% e il PIL del terzo trimestre è a +0,1%: per chi produce conviene tenere sotto controllo ordini dei clienti, scorte e condizioni di pagamento.",
-      "ev": {
-        "date": "giovedì 3 dicembre"
-      },
-      "seo_title": "PMI servizi Italia novembre 2026: scende a 49,1",
-      "seo_desc": "PMI servizi Italia a 49,1 a novembre, prima contrazione in sei mesi: ordini, occupazione, prezzi e il dato sulla manifattura letti insieme.",
-      "deep": [
-        "L'indagine S&P Global sui responsabili degli acquisti dei servizi italiani, pubblicata il 3 dicembre, indica per novembre un indice di 49,1, contro 52,0 di ottobre. Sotto 50 si parla di contrazione: è la prima in sei mesi e arriva sotto le attese, che secondo i sondaggi Reuters erano a 51,7. Il PMI composito, che unisce servizi e manifattura, scende a 49,2 da 50,8 e interrompe sette mesi di espansione.",
-        "Pesano i nuovi ordini, passati da 53,5 a 49,9, il livello più basso da sei mesi. DiarioDelWeb segnala che il calo degli ordini dall'estero è concentrato in trasporti e servizi ai consumatori. Anche l'occupazione scende sotto 50 (49,8 da 50,8) per la prima volta da gennaio 2025: secondo la stessa fonte molte aziende hanno scelto di non sostituire chi lasciava volontariamente, più che di licenziare.",
-        "Sul fronte dei prezzi l'indagine registra un rallentamento: i prezzi praticati ai clienti scendono a 53,7 da 55,9 e i costi di acquisto a 64,5 da 68,4, entrambi ai minimi da agosto ma ancora sopra 50, quindi in aumento. Nel contesto Reuters ricorda che l'inflazione annua armonizzata è rimasta al 5,6% a novembre e che la crescita del PIL nel terzo trimestre è stata dello 0,1%.",
-        "Per l'industria il quadro è meno negativo: secondo Reuters il PMI della manifattura italiana è tornato in espansione a novembre dopo l'inattesa contrazione di ottobre. Le fonti lette non riportano commenti di economisti sul dato, né il valore esatto del PMI manifatturiero."
-      ],
-      "src": [
-        [
-          "Reuters via Investing.com",
-          "https://it.investing.com/news/economic-indicators/italia-prima-contrazione-settore-servizi-in-sei-mesi--pmi-3674256",
-          ""
-        ],
-        [
-          "Reuters via MarketScreener",
-          "https://it.marketscreener.com/notizie/il-settore-dei-servizi-italiano-si-contrae-per-la-prima-volta-in-sei-mesi-secondo-il-pmi-ce7851dddb8afe23",
-          ""
-        ],
-        [
-          "DiarioDelWeb",
-          "https://diariodelweb.it/economia/i-servizi-italiani-frenano-dopo-cinque-mesi-cosa-dice-il-pmi-di-novembre",
-          ""
-        ]
-      ]
-    },
-    {
-      "id": "excelsior-5-93-milioni-assunzioni-2026",
-      "sec": "inc",
-      "kick": "Lavoro e competenze",
-      "date": "30 novembre",
-      "title": "Excelsior: 5,93 milioni di assunzioni previste nel 2026, ma il 44,3% dei profili è difficile da trovare",
-      "sum": "Il sistema Excelsior di Unioncamere e Ministero del Lavoro stima 5,93 milioni di ingressi nel 2026, circa 120mila in più del 2025. Le posizioni difficili da coprire sono 2,62 milioni; i diplomati ITS Academy sono i più introvabili.",
-      "why": "Per una PMI industriale trovare tecnici e meccatronici resta la sfida: formare chi è già in azienda e legarsi a ITS e scuole del territorio diventa una leva concreta, anche con la formazione finanziata.",
-      "ev": {
-        "date": "lunedì 30 novembre",
-        "place": "Roma"
-      },
-      "seo_title": "Excelsior 2026: assunzioni previste e profili introvabili",
-      "seo_desc": "Excelsior 2026: 5,93 milioni di assunzioni previste, 44,3% difficili da coprire. ITS Academy al 58,8%, competenze digitali richieste nel 61,3% dei casi.",
-      "deep": [
-        "I dati sono stati diffusi lunedì 30 novembre a Roma nell'incontro «Anticipare i fabbisogni delle imprese, costruire competenze» e arrivano dal Sistema informativo Excelsior, curato da Unioncamere e Ministero del Lavoro. Le imprese programmano 5,93 milioni di ingressi nel 2026, circa 120mila più dell'anno scorso (+2,1%). Più del 60% della crescita viene dal Sud e dalle Isole, con 1,87 milioni di entrate previste (+4%), mentre Toscana ed Emilia-Romagna scendono.",
-        "La difficoltà di reperimento riguarda il 44,3% delle posizioni, pari a 2,62 milioni di ingressi, soprattutto per mancanza di candidati; nel 2025 la quota era del 47%. Tra i diplomati ITS Academy, che pesano l'1,4% della domanda con 84mila entrate, la difficoltà sale al 58,8% ed è l'unico titolo in cui peggiora (+1,5 punti). Le richieste maggiori riguardano meccatronica, servizi alle imprese e ICT.",
-        "Per i diplomati le aree più cercate sono amministrazione, finanza e marketing, turismo e meccanica; le qualifiche professionali valgono il 40,1% degli ingressi, con ristorazione, logistica e meccanica in testa. Tra le figure più difficili da trovare ci sono meccanici e riparatori di auto (76,1%), ingegneri elettronici e delle telecomunicazioni (71,5%) e idraulici (79,4%).",
-        "Sul fronte delle competenze, quelle digitali sono richieste per il 61,3% delle entrate programmate, la quota più alta tra quelle citate; seguono flessibilità e adattamento (65,2% tra le trasversali) e lavoro di gruppo (55,5%). Le competenze di risparmio energetico e sostenibilità contano per il 38,4%. Le fonti lette non offrono il dettaglio per settore o per dimensione d'impresa."
-      ],
-      "src": [
-        [
-          "ItaliaOggi",
-          "https://www.italiaoggi.it/economia-e-politica/lavoro-5-9-milioni-di-assunzioni-ma-una-figura-su-due-e-introvabile-ecco-i-profili-piu-richiesti-f90mvmy6",
-          ""
-        ],
-        [
-          "Il Diario del Lavoro",
-          "https://www.ildiariodellavoro.it/lavoro-unioncamere-593-milioni-le-entrate-programmate-dalle-imprese-nel-2026-ma-il-443-delle-posizioni-e-difficile-da-coprire/",
-          ""
-        ]
-      ]
-    },
-    {
-      "id": "google-shopping-italia-stop-16-dicembre",
+      "id": "google-ads-corrispondenza-esatta-ai-overviews",
       "sec": "ads",
-      "kick": "Google Shopping",
-      "date": "3 dicembre",
-      "title": "Google sospende gli annunci Shopping in Italia dal 16 dicembre per una richiesta di ingiunzione",
-      "sum": "Google ha avvisato gli inserzionisti che dal 16 dicembre rimuoverà temporaneamente in Italia gli annunci Shopping dei merchant, quelli dei servizi di confronto prezzi (CSS) e quelli di inventario locale, su Ricerca, immagini e Lens. Il motivo indicato è una richiesta di provvedimento cautelare. Restano annunci testuali, YouTube Shopping, display e risultati gratuiti; non c'è una data di fine.",
-      "why": "Per chi vende online in Italia il canale Shopping perde la sua vetrina principale su Google proprio a ridosso del Natale: conviene rivedere budget e campagne prima del 16 dicembre e tenere aggiornato il feed prodotti.",
+      "kick": "Google Ads",
+      "date": "4 dicembre",
+      "title": "Google conferma: gli annunci con parole chiave a corrispondenza esatta e di frase possono comparire nelle AI Overviews e in AI Mode",
+      "sum": "Google ha aggiornato la guida agli annunci nelle esperienze di ricerca con l'AI: le parole chiave a corrispondenza esatta e di frase sono idonee quando la query mostra un'intenzione commerciale diretta. Restano escluse dall'abbinamento contestuale sulle domande esplorative più ampie. Tra i mercati elencati non c'è l'Italia.",
+      "why": "Chi gestisce campagne Search potrebbe trovare impressioni provenienti dalle risposte AI anche senza usare corrispondenza generica, ma la reportistica non le separa dal resto della Ricerca: conviene tenerne conto quando si leggono i risultati.",
       "ev": {
-        "date": "mercoledì 16 dicembre",
-        "time": "mattina, ora italiana",
-        "place": "Italia"
+        "date": "venerdì 4 dicembre"
       },
-      "seo_title": "Google Shopping Italia sospeso dal 16 dicembre 2026",
-      "seo_desc": "Google Shopping Italia sospeso dal 16 dicembre: quali annunci spariscono, cosa resta attivo e cosa consiglia Google agli inserzionisti prima di Natale.",
+      "seo_title": "Google Ads AI Overviews: annunci con corrispondenza esatta",
+      "seo_desc": "Google Ads: gli annunci con corrispondenza esatta e di frase possono comparire in AI Overviews e AI Mode con intento commerciale diretto. Cosa cambia.",
       "deep": [
-        "La notizia nasce da un'email inviata da Google Ads agli inserzionisti che hanno pubblicato annunci Shopping in Italia nell'ultimo anno, intitolata «Update on Shopping ads on Google Search in Italy». Dalla mattina di mercoledì 16 dicembre, ora italiana, Google toglierà in via temporanea tre formati: gli annunci Shopping dei merchant, quelli venduti tramite i servizi di confronto prezzi e gli annunci di inventario locale. L'interruzione riguarda Ricerca, ricerca per immagini e Google Lens.",
-        "Restano attivi i risultati gratuiti nella Ricerca, gli annunci testuali, YouTube Shopping e il display, oltre agli annunci Shopping negli altri mercati europei e globali. Google non indica quando la sospensione terminerà, ma annuncia per gennaio 2027 una nuova esperienza per gli annunci Shopping in tutto lo Spazio economico europeo, Italia compresa, senza fornire dettagli.",
-        "Sul perché, l'email parla di una richiesta di ingiunzione cautelare sugli annunci Shopping, senza dire chi l'abbia presentata, davanti a quale tribunale e se sia stata concessa. PPC Land riporta che il sito Byte.it ricorda la causa da 2,97 miliardi di euro che Moltiply, gruppo del comparatore Trovaprezzi.it, ha aperto contro Google al Tribunale di Milano, ma precisa che l'email non collega le due vicende: resta un'ipotesi. Non sono emersi commenti di associazioni di categoria o concorrenti.",
-        "Ai clienti Google suggerisce di rivedere budget e prestazioni, spostando la spesa su ricerca testuale, YouTube e display, di adottare budget guidati dalla domanda e obiettivi di ROAS più flessibili e di mantenere aggiornati i feed in Merchant Center. Secondo Thomas Eccel di The PPC Times le campagne Performance Max e Shopping perderanno gran parte dei posizionamenti Shopping sulla Ricerca; Byte.it ritiene invece che continueranno a girare sugli altri canali."
+        "Il 4 dicembre Google ha confermato a Search Engine Roundtable un cambiamento nella documentazione sugli annunci nelle esperienze di ricerca con l'intelligenza artificiale. Le parole chiave a corrispondenza esatta e di frase delle campagne Search sono ora idonee a comparire sia nelle AI Overviews sia in AI Mode, ma solo quando la query indica un'intenzione commerciale diretta. Non sono invece idonee all'abbinamento contestuale sulle domande esplorative più ampie.",
+        "Secondo la ricostruzione di PPC Land, la pagina di aiuto è stata riscritta il 28 ottobre, quando Google ha esteso gli annunci in AI Mode a dieci mercati in più. A inizio settembre erano comparsi i primi annunci a corrispondenza esatta in AI Mode, nell'ambito di un piccolo test; tra il 3 e il 4 dicembre un inserzionista ha segnalato gli stessi annunci nelle AI Overviews. Corrispondenza generica, AI Max, Shopping e Performance Max restano idonee sia all'abbinamento diretto sia a quello contestuale.",
+        "Restano diversi punti aperti. La guida non definisce l'espressione «intento commerciale diretto» oltre a un esempio, e Google non ha detto quante impressioni siano in gioco. PPC Land osserva che la reportistica non distingue le impressioni e i clic provenienti dalle risposte AI dal resto della Ricerca, e che il nuovo parametro ValueTrack indica come la query ha corrisposto alla parola chiave, non dove è comparso l'annuncio. Gli annunci in AI Overviews e AI Mode risultano disponibili in 12 mercati di lingua inglese; Brasile, Messico e Regno Unito non sono ancora elencati, e l'Italia non compare."
       ],
       "src": [
         [
           "Search Engine Roundtable",
-          "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html",
-          "EN"
-        ],
-        [
-          "The PPC Times",
-          "https://ppctimes.com/news/google-shopping-ads-italy-removed-interim-injunction",
+          "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
           "EN"
         ],
         [
           "PPC Land",
-          "https://ppc.land/google-to-halt-shopping-ads-in-italy-nine-days-before-christmas/",
+          "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
           "EN"
         ]
       ]
     },
     {
-      "id": "petrolio-brent-95-hormuz-opec",
-      "sec": "geo",
-      "kick": "Petrolio",
-      "date": "2 dicembre",
-      "title": "Petrolio vicino a 95 dollari: tensione a Hormuz e divisioni nell'OPEC+ pesano sui prezzi",
-      "sum": "Il Brent ha chiuso a 95,33 dollari il 2 dicembre, terzo rialzo consecutivo secondo Saxo Bank, sulle notizie di scontri tra Stati Uniti e Iran nello Stretto di Hormuz. Standard Chartered avverte che le dispute sulle capacità produttive nell'OPEC+ potrebbero indebolire il «pavimento» dei prezzi; Rystad Energy stima un possibile surplus fino a 5 milioni di barili al giorno nel 2027.",
-      "why": "Per le imprese energivore ed esportatrici la volatilità resta alta in entrambe le direzioni: conviene verificare le clausole di indicizzazione dei contratti energia e dei prezzi di vendita.",
+      "id": "openai-ricavi-sotto-obiettivo-anthropic-borsa",
+      "sec": "ia",
+      "kick": "OpenAI e Anthropic",
+      "date": "4 dicembre",
+      "title": "OpenAI sotto di quasi il 20% sull'obiettivo interno di ricavi, mentre Anthropic sale in Borsa dopo l'IPO",
+      "sum": "Secondo quanto riportato dal Wall Street Journal, OpenAI avrebbe chiuso novembre con circa 50 miliardi di dollari di ricavi annualizzati, quasi il 20% sotto l'obiettivo interno del quarto trimestre. Anthropic, quotata dal 19 novembre, ha chiuso il 3 dicembre a 121,04 dollari per azione. Reuters ha precisato di non aver verificato in modo indipendente il dato su OpenAI, che non l'ha confermato.",
+      "why": "Il mercato dei modelli AI sta cambiando rapidamente equilibri e prezzi: per un'impresa che costruisce processi su un singolo fornitore conviene tenere alternative e contratti flessibili.",
       "ev": {
-        "date": "mercoledì 2 dicembre"
+        "date": "giovedì 3 dicembre"
       },
-      "seo_title": "Prezzo del petrolio Brent a 95 dollari: Hormuz e OPEC+",
-      "seo_desc": "Prezzo del petrolio: Brent a 95,33 dollari tra tensioni a Hormuz e divisioni nell'OPEC+, con le stime di Standard Chartered e Rystad per il 2027.",
+      "seo_title": "OpenAI ricavi sotto obiettivo mentre Anthropic sale in Borsa",
+      "seo_desc": "OpenAI a circa 50 miliardi di ricavi annualizzati, quasi il 20% sotto l'obiettivo, mentre Anthropic vola in Borsa dopo l'IPO: fatti, cifre e dubbi aperti.",
       "deep": [
-        "Il 2 dicembre il Brent ha chiuso a 95,33 dollari al barile, il terzo rialzo consecutivo secondo Saxo Bank citata da Rigzone; dopo la chiusura è sceso leggermente, a 94,85. Il giorno prima, secondo The National, il greggio era salito di circa il 4,7% a 94,67 dollari dopo nuovi attacchi alle navi nello Stretto di Hormuz.",
-        "Sul piano dei fatti, la marina dei Pasdaran iraniani afferma che tre petroliere hanno urtato mine vicino a Musandam e Khasab, in Oman; The National precisa che l'affermazione non è verificabile in modo indipendente. Il presidente del parlamento iraniano Mohammad Bagher Ghalibaf ha minacciato di bloccare le esportazioni di petrolio di tutti i Paesi del Golfo se Teheran non potrà vendere il proprio, definendo il blocco navale americano un «crimine di guerra». L'articolo non riporta una risposta ufficiale di Washington.",
-        "Sul lato dell'offerta, Emily Ashford di Standard Chartered scrive che le dispute sulle capacità produttive e i rischi di coesione nell'OPEC+ potrebbero indebolire il «pavimento» del prezzo. Un articolo di stampa riferiva che l'Iraq valutava di lasciare il gruppo; il ministero del Petrolio iracheno ha smentito. Le consultazioni sulle capacità massime sostenibili dovrebbero proseguire fino a marzo 2027. La banca resta su un Brent stabile intorno alla metà dei 90 dollari, salvo nuovi fattori ribassisti, e prevede una ricostituzione delle scorte nel 2027.",
-        "Le letture del mercato divergono: Saxo cita l'IEA, che indica un possibile surplus già in questo trimestre, e Rystad Energy, che parla di fino a 5 milioni di barili al giorno nel 2027. Terri-Leigh Bennett di CMS Prime sostiene che il rialzo rifletta soprattutto il rischio di interruzioni dell'offerta, non un aumento reale dei consumi. Gli analisti MUFG osservano che, nonostante gli attacchi, le esportazioni mediorientali continuano ad arrivare ai mercati. L'OPEC non ha risposto alla richiesta di commento di Rigzone."
+        "Il 4 dicembre l'International Business Times, riprendendo il Wall Street Journal e il Financial Times che citano persone informate, ha riportato che OpenAI avrebbe chiuso novembre con ricavi annualizzati intorno a 50 miliardi di dollari, sostanzialmente invariati rispetto a settembre e quasi il 20% sotto il target interno del quarto trimestre. Il testo collega il rallentamento, in parte, all'accoglienza debole dell'ultimo modello, GPT-6.2. Si tratta di un valore annualizzato e non di ricavi già incassati nel trimestre.",
+        "Sempre secondo le stesse ricostruzioni, OpenAI faticherebbe a chiudere un round da 20 miliardi di dollari, sceso dai 30 miliardi inizialmente cercati dopo un calo dei titoli tecnologici, e si starebbe preparando a una possibile quotazione. L'azienda non ha confermato pubblicamente questi dati; il testo ricorda soltanto che la direttrice finanziaria Sarah Friar aveva parlato a novembre di circa 50 miliardi annualizzati a fine terzo trimestre. Reuters ha dichiarato di non aver potuto verificare in modo indipendente la notizia del Wall Street Journal.",
+        "Sul fronte opposto, Anthropic ha fissato l'IPO a 83 dollari il 19 novembre, ha aperto a 111,50, è scesa sotto il prezzo di collocamento il 24 novembre toccando 73,85 e il 3 dicembre ha chiuso a 121,04, circa il 46% sopra il prezzo di collocamento. Entrerà nel Nasdaq-100 il 21 dicembre con la procedura accelerata per i nuovi titoli.",
+        "In un commento su Fortune, l'autore Igor Pejic sostiene che l'IPO abbia trasformato la corsa all'AI in un confronto a due tra Anthropic e Google, con OpenAI penalizzata da una strategia più orientata ai consumatori e da investimenti diretti in chip e server. È un'opinione dell'autore, che riconosce anche punti a favore di OpenAI, tra cui la leadership di ChatGPT tra i consumatori. Resta da vedere se i numeri riportati verranno confermati."
       ],
       "src": [
         [
-          "Rigzone",
-          "https://www.rigzone.com/news/opec_risks_could_weaken_oil_price_floor-03-dec-2026-185227-article/",
+          "International Business Times (via Yahoo Finance)",
+          "https://sg.finance.yahoo.com/news/anthropic-riding-high-wall-street-141652566.html",
           "EN"
         ],
         [
-          "The National",
-          "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+          "Fortune",
+          "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/",
           "EN"
         ]
       ]

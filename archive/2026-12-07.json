@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-07",
+  "label": "Lunedì 7 dicembre 2026",
+  "lead": "ets-revisione-industria-voto-envi",
+  "secs": [
+    [
+      "ind",
+      "Economia e industria"
+    ],
+    [
+      "inc",
+      "Incentivi e formazione"
+    ],
+    [
+      "ads",
+      "Marketing e AI"
+    ],
+    [
+      "ia",
+      "Intelligenza artificiale"
+    ],
+    [
+      "geo",
+      "Geopolitica e mercati"
+    ],
+    [
+      "sci",
+      "Scienza e filosofia"
+    ]
+  ],
+  "stories": [
+    {
+      "id": "ets-revisione-industria-voto-envi",
+      "sec": "ind",
+      "kick": "ETS e industria",
+      "date": "5 dicembre",
+      "title": "Revisione ETS, le Confindustrie di Varese e Brescia chiedono di respingere il compromesso prima del voto in Commissione Ambiente",
+      "sum": "Alla vigilia del voto in Commissione Ambiente del Parlamento europeo sulla revisione del sistema ETS, Confindustria Varese e Confindustria Brescia chiedono agli europarlamentari di bocciare il testo e riaprire il negoziato. Contestano le condizioni più severe per le quote gratuite, la riduzione delle tutele contro la delocalizzazione e l'assenza di misure contro la volatilità del prezzo della CO2.",
+      "why": "Il costo della CO2 pesa sui bilanci di chi produce acciaio, ceramica, carta o chimica e di tutta la loro filiera di fornitori: l'esito del voto e dei negoziati successivi fisserà i costi di molte PMI manifatturiere dal 2031 in poi.",
+      "ev": {
+        "date": "lunedì 7 dicembre"
+      },
+      "seo_title": "Revisione ETS: industria italiana contro il compromesso UE",
+      "seo_desc": "Revisione ETS: Confindustria Varese e Brescia chiedono di bocciare il compromesso prima del voto ENVI. Quote gratuite, carbon leakage e prezzo della CO2.",
+      "deep": [
+        "La revisione del sistema europeo di scambio delle quote di emissione (ETS) arriva lunedì 7 dicembre al voto della Commissione Ambiente (ENVI) del Parlamento europeo. Il testo è il compromesso raggiunto nelle settimane precedenti a Bruxelles, e nei giorni scorsi le associazioni industriali del Nord Italia hanno fatto sentire la propria voce con lettere e dichiarazioni agli eurodeputati.",
+        "Confindustria Varese, con il presidente Luigi Galdabini, sostiene che il testo non risolva i problemi principali dell'industria italiana e rischi di aggravarli. Tra i punti critici indicati: condizioni più severe per ottenere le quote gratuite, un'ulteriore riduzione dei permessi disponibili sul mercato dal 2031, l'eliminazione delle quote gratuite per i settori coperti dal meccanismo di adeguamento del carbonio alle frontiere (CBAM) dal 2038 e una protezione solo parziale per chi esporta. Galdabini chiede ai parlamentari del Nord-Ovest di votare contro per riaprire il negoziato, ricordando che decarbonizzazione e competitività non vanno contrapposte e che concorrenti cinesi e statunitensi crescono con forti sostegni pubblici.",
+        "Anche Paolo Streparava, di Confindustria Brescia, definisce l'intesa «inaccettabile» e teme che le produzioni si spostino fuori dall'Europa: a suo avviso questo non riduce le emissioni globali, ma ne sposta solo la sede insieme a investimenti e posti di lavoro. Chiede di respingere il testo o, in alternativa, di rinviare il voto. Lamenta inoltre l'assenza di strumenti efficaci contro la volatilità del prezzo della CO2 e il fatto che una quota rilevante dei permessi all'asta sia acquistata da soggetti non obbligati dall'ETS.",
+        "Le fonti lette riportano soltanto la posizione delle associazioni industriali, non quella dei sostenitori del compromesso. Va tenuto distinto un altro dossier: il 12 novembre Consiglio e Parlamento hanno concordato, in via provvisoria, circa 121 milioni di quote gratuite aggiuntive per l'industria nel periodo 2026-2030, accordo che il relatore Adam Jarubas ha definito «buono» per la competitività. Quell'intesa deve ancora essere approvata formalmente. L'esito del voto ENVI di oggi non è ancora noto."
+      ],
+      "src": [
+        [
+          "VareseNews",
+          "https://www.varesenews.it/2026/12/cosi-ci-tolgono-terreno-sotto-i-piedi-lallarme-di-confindustria-varese-alleuropa-sulle-regole-per-le-emissioni/2760952/",
+          ""
+        ],
+        [
+          "QuiBrescia",
+          "https://www.quibrescia.it/ambiente/2026/12/05/ets-streparava-attacca-laccordo-ue-cosi-leuropa-rischia-la-deindustrializzazione/854241/",
+          ""
+        ],
+        [
+          "Eunews",
+          "https://www.eunews.it/en/2026/11/13/council-and-parliament-agree-on-free-ets-co2-allowance-increase-to-shield-industry-from-foreign-competition/",
+          "EN"
+        ]
+      ]
+    },
+    {
+      "id": "google-ads-corrispondenza-esatta-ai-overviews",
+      "sec": "ads",
+      "kick": "Google Ads",
+      "date": "4 dicembre",
+      "title": "Google conferma: gli annunci con parole chiave a corrispondenza esatta e di frase possono comparire nelle AI Overviews e in AI Mode",
+      "sum": "Google ha aggiornato la guida agli annunci nelle esperienze di ricerca con l'AI: le parole chiave a corrispondenza esatta e di frase sono idonee quando la query mostra un'intenzione commerciale diretta. Restano escluse dall'abbinamento contestuale sulle domande esplorative più ampie. Tra i mercati elencati non c'è l'Italia.",
+      "why": "Chi gestisce campagne Search potrebbe trovare impressioni provenienti dalle risposte AI anche senza usare corrispondenza generica, ma la reportistica non le separa dal resto della Ricerca: conviene tenerne conto quando si leggono i risultati.",
+      "ev": {
+        "date": "venerdì 4 dicembre"
+      },
+      "seo_title": "Google Ads AI Overviews: annunci con corrispondenza esatta",
+      "seo_desc": "Google Ads: gli annunci con corrispondenza esatta e di frase possono comparire in AI Overviews e AI Mode con intento commerciale diretto. Cosa cambia.",
+      "deep": [
+        "Il 4 dicembre Google ha confermato a Search Engine Roundtable un cambiamento nella documentazione sugli annunci nelle esperienze di ricerca con l'intelligenza artificiale. Le parole chiave a corrispondenza esatta e di frase delle campagne Search sono ora idonee a comparire sia nelle AI Overviews sia in AI Mode, ma solo quando la query indica un'intenzione commerciale diretta. Non sono invece idonee all'abbinamento contestuale sulle domande esplorative più ampie.",
+        "Secondo la ricostruzione di PPC Land, la pagina di aiuto è stata riscritta il 28 ottobre, quando Google ha esteso gli annunci in AI Mode a dieci mercati in più. A inizio settembre erano comparsi i primi annunci a corrispondenza esatta in AI Mode, nell'ambito di un piccolo test; tra il 3 e il 4 dicembre un inserzionista ha segnalato gli stessi annunci nelle AI Overviews. Corrispondenza generica, AI Max, Shopping e Performance Max restano idonee sia all'abbinamento diretto sia a quello contestuale.",
+        "Restano diversi punti aperti. La guida non definisce l'espressione «intento commerciale diretto» oltre a un esempio, e Google non ha detto quante impressioni siano in gioco. PPC Land osserva che la reportistica non distingue le impressioni e i clic provenienti dalle risposte AI dal resto della Ricerca, e che il nuovo parametro ValueTrack indica come la query ha corrisposto alla parola chiave, non dove è comparso l'annuncio. Gli annunci in AI Overviews e AI Mode risultano disponibili in 12 mercati di lingua inglese; Brasile, Messico e Regno Unito non sono ancora elencati, e l'Italia non compare."
+      ],
+      "src": [
+        [
+          "Search Engine Roundtable",
+          "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+          "EN"
+        ],
+        [
+          "PPC Land",
+          "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
+          "EN"
+        ]
+      ]
+    },
+    {
+      "id": "openai-ricavi-sotto-obiettivo-anthropic-borsa",
+      "sec": "ia",
+      "kick": "OpenAI e Anthropic",
+      "date": "4 dicembre",
+      "title": "OpenAI sotto di quasi il 20% sull'obiettivo interno di ricavi, mentre Anthropic sale in Borsa dopo l'IPO",
+      "sum": "Secondo quanto riportato dal Wall Street Journal, OpenAI avrebbe chiuso novembre con circa 50 miliardi di dollari di ricavi annualizzati, quasi il 20% sotto l'obiettivo interno del quarto trimestre. Anthropic, quotata dal 19 novembre, ha chiuso il 3 dicembre a 121,04 dollari per azione. Reuters ha precisato di non aver verificato in modo indipendente il dato su OpenAI, che non l'ha confermato.",
+      "why": "Il mercato dei modelli AI sta cambiando rapidamente equilibri e prezzi: per un'impresa che costruisce processi su un singolo fornitore conviene tenere alternative e contratti flessibili.",
+      "ev": {
+        "date": "giovedì 3 dicembre"
+      },
+      "seo_title": "OpenAI ricavi sotto obiettivo mentre Anthropic sale in Borsa",
+      "seo_desc": "OpenAI a circa 50 miliardi di ricavi annualizzati, quasi il 20% sotto l'obiettivo, mentre Anthropic vola in Borsa dopo l'IPO: fatti, cifre e dubbi aperti.",
+      "deep": [
+        "Il 4 dicembre l'International Business Times, riprendendo il Wall Street Journal e il Financial Times che citano persone informate, ha riportato che OpenAI avrebbe chiuso novembre con ricavi annualizzati intorno a 50 miliardi di dollari, sostanzialmente invariati rispetto a settembre e quasi il 20% sotto il target interno del quarto trimestre. Il testo collega il rallentamento, in parte, all'accoglienza debole dell'ultimo modello, GPT-6.2. Si tratta di un valore annualizzato e non di ricavi già incassati nel trimestre.",
+        "Sempre secondo le stesse ricostruzioni, OpenAI faticherebbe a chiudere un round da 20 miliardi di dollari, sceso dai 30 miliardi inizialmente cercati dopo un calo dei titoli tecnologici, e si starebbe preparando a una possibile quotazione. L'azienda non ha confermato pubblicamente questi dati; il testo ricorda soltanto che la direttrice finanziaria Sarah Friar aveva parlato a novembre di circa 50 miliardi annualizzati a fine terzo trimestre. Reuters ha dichiarato di non aver potuto verificare in modo indipendente la notizia del Wall Street Journal.",
+        "Sul fronte opposto, Anthropic ha fissato l'IPO a 83 dollari il 19 novembre, ha aperto a 111,50, è scesa sotto il prezzo di collocamento il 24 novembre toccando 73,85 e il 3 dicembre ha chiuso a 121,04, circa il 46% sopra il prezzo di collocamento. Entrerà nel Nasdaq-100 il 21 dicembre con la procedura accelerata per i nuovi titoli.",
+        "In un commento su Fortune, l'autore Igor Pejic sostiene che l'IPO abbia trasformato la corsa all'AI in un confronto a due tra Anthropic e Google, con OpenAI penalizzata da una strategia più orientata ai consumatori e da investimenti diretti in chip e server. È un'opinione dell'autore, che riconosce anche punti a favore di OpenAI, tra cui la leadership di ChatGPT tra i consumatori. Resta da vedere se i numeri riportati verranno confermati."
+      ],
+      "src": [
+        [
+          "International Business Times (via Yahoo Finance)",
+          "https://sg.finance.yahoo.com/news/anthropic-riding-high-wall-street-141652566.html",
+          "EN"
+        ],
+        [
+          "Fortune",
+          "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/",
+          "EN"
+        ]
+      ]
+    }
+  ]
+}
