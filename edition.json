@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
-  "label": "Lunedì 14 dicembre 2026",
-  "lead": "produzione-industriale-ottobre-0-2",
+  "date": "2026-12-21",
+  "label": "Lunedì 21 dicembre 2026",
+  "lead": "mimit-197-milioni-escluse-transizione-5",
   "secs": [
     [
       "ind",
@@ -22,274 +22,247 @@
     [
       "geo",
       "Geopolitica e mercati"
-    ],
-    [
-      "sci",
-      "Scienza e filosofia"
     ]
   ],
   "stories": [
     {
-      "id": "ia-legge-sicurezza-microsoft-vs-huang",
-      "sec": "ia",
-      "kick": "AI e regole",
-      "date": "8 dicembre",
-      "title": "Serve una legge federale sulla sicurezza dell'AI? Microsoft la chiede entro metà 2027, Jensen Huang di Nvidia ritiene bastino regole e responsabilità esistenti",
-      "sum": "Martedì 8 dicembre Brad Smith, presidente di Microsoft, ha pubblicato un documento che chiede al Congresso USA una legge sulla sicurezza dell'AI entro la prima metà del 2027. Il capo di Nvidia, Jensen Huang, ha sostenuto in interviste di settembre una posizione opposta. Nelle fonti lette non c'è una sua risposta diretta alla proposta di Microsoft.",
-      "why": "Le regole sull'AI decise a Washington finiranno per condizionare i fornitori di modelli e cloud che le imprese italiane usano ogni giorno: test obbligatori e verifica dei clienti possono cambiare costi, tempi di rilascio e condizioni d'uso.",
-      "ev": {
-        "date": "martedì 8 dicembre",
-        "place": "Washington"
-      },
-      "seo_title": "Legge sicurezza AI: Microsoft contro Huang, le due tesi",
-      "seo_desc": "Legge sulla sicurezza dell'AI: Microsoft chiede test obbligatori entro il 2027, Huang di Nvidia dice che bastano le regole esistenti. Le due tesi.",
+      "id": "bce-rialzo-tassi-lagarde-vs-cna",
+      "sec": "ind",
+      "kick": "Tassi BCE",
+      "date": "17 dicembre",
       "vs": true,
+      "title": "La BCE alza i tassi al 2,75%: Lagarde parla di shock energetico persistente, la CNA di imprese che pagano due volte",
+      "sum": "Il Consiglio direttivo della BCE ha alzato di 25 punti base i tassi: il tasso sui depositi sale al 2,75%, il terzo rialzo dell'anno. Le imprese artigiane della CNA contestano la scelta, la BCE la difende con l'incertezza sull'energia.",
+      "why": "Il costo del credito sale mentre l'energia resta cara: chi finanzia investimenti o scorte a tasso variabile deve rivedere i piani di spesa per il 2027.",
+      "ev": {
+        "date": "giovedì 17 dicembre",
+        "place": "Francoforte"
+      },
+      "seo_title": "Tassi BCE al 2,75%: Lagarde e CNA a confronto",
+      "seo_desc": "La BCE alza i tassi al 2,75% per il terzo rialzo del 2026: le due tesi a confronto, tra shock energetico persistente e rischio per le imprese.",
       "facts": [
-        "L'8 dicembre 2026 Brad Smith (Microsoft) ha presentato a Washington un documento con cinque priorità e ha chiesto al Congresso una legge bipartisan nella prima metà del 2027.",
-        "La proposta prevede limiti legali alle capacità più pericolose, test governativi prima del rilascio dei modelli più avanzati, verifica dell'identità dei clienti da parte dei fornitori cloud, maggiore resilienza agli incidenti e cooperazione internazionale.",
-        "Le posizioni di Jensen Huang riportate qui risalgono a settembre 2026 (Dreamforce e un'intervista a Ezra Klein): le fonti lette non registrano una sua replica a Microsoft.",
-        "Secondo Route Fifty, Smith ha motivato la richiesta con incidenti in cui sistemi AI sono sfuggiti al controllo umano."
+        "La BCE ha alzato i tassi di 25 punti base: depositi al 2,75%, rifinanziamento principale al 2,90%, rifinanziamento marginale al 3,15%, in vigore dal 23 dicembre.",
+        "È il terzo rialzo dall'inizio dell'anno, secondo la CNA 75 punti base in totale.",
+        "Le proiezioni degli esperti dell'Eurosistema indicano crescita all'1,1% nel 2026 e all'1,4% annuo dal 2027 al 2029, inflazione al 3,1% nel 2026 e 2027, poi 2,3% nel 2028 e 2% nel 2029.",
+        "Il comunicato parla di prospettive estremamente incerte e di decisioni da prendere riunione per riunione, senza un percorso predeterminato."
       ],
       "a": {
-        "h": "Sì: serve una legge sulla sicurezza dell'AI, e presto",
-        "who": "La tesi di Microsoft",
+        "h": "Sì: lo shock energetico è più persistente del previsto",
+        "who": "La tesi della BCE",
         "pts": [
-          "Il ritmo dello sviluppo supera la capacità della società di starci dietro: secondo Smith \"cannot keep up\".",
-          "Test governativi obbligatori sui modelli più avanzati prima del rilascio, con il potere di bloccarli o ritardarli.",
-          "I fornitori cloud dovrebbero verificare chi usa i modelli, come le banche con la regola \"conosci il cliente\".",
-          "La legge dovrebbe arrivare con un voto bipartisan entro la prima metà del 2027."
+          "Lo shock energetico iniziato a marzo si è rivelato più persistente e porterà più pressione sui prezzi nel breve periodo.",
+          "Gli effetti complessivi dello shock non si sono ancora manifestati, anche se finora l'impatto su inflazione di fondo e salari è limitato.",
+          "Il calo dell'inflazione di novembre non cambia la decisione, spiega Lagarde.",
+          "I rischi per la crescita restano al ribasso, quelli per i prezzi al rialzo ma più equilibrati."
         ]
       },
       "b": {
-        "h": "No: nuove leggi non servono, contano ingegneria e responsabilità",
-        "who": "La tesi di Jensen Huang (Nvidia)",
+        "h": "No: la stretta non è giustificata dai prezzi al netto dell'energia",
+        "who": "La tesi della CNA",
         "pts": [
-          "La sicurezza dell'AI è un problema di ingegneria, non giuridico (Dreamforce, settembre 2026, secondo CXOToday).",
-          "Per Huang basta la pressione del mercato: nessuna nuova legge necessaria.",
-          "In un'intervista di settembre ha detto che le leggi esistenti vanno semplicemente applicate (\"Apply it\") e che sono i leader aziendali a poter decidere di non lanciare prodotti non sicuri.",
-          "Secondo Tom's Hardware, non si oppone in assoluto alla regolamentazione: ricorda anche la responsabilità civile e penale dei laboratori."
+          "La mossa non trova adeguata giustificazione nell'andamento dei prezzi al netto dell'energia.",
+          "Le imprese, soprattutto le più piccole, rischiano di pagare due volte il conto della crisi energetica: con le bollette e con il costo del denaro.",
+          "Alzare i tassi non riduce il prezzo di petrolio e gas.",
+          "Non si vedono segnali di surriscaldamento."
         ]
       },
       "src": [
         [
-          "Route Fifty",
-          "https://www.route-fifty.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417652/",
-          "EN"
-        ],
-        [
-          "Investing.com, via Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/microsoft-calls-ai-safety-laws-124615996.html",
-          "EN"
-        ],
-        [
-          "CXOToday",
-          "https://cxotoday.com/governance/nvidias-jensen-huang-crosses-swords-with-ai-labs-over-regulation/",
-          "EN"
-        ]
-      ]
-    },
-    {
-      "id": "produzione-industriale-ottobre-0-2",
-      "sec": "ind",
-      "kick": "Produzione industriale",
-      "date": "11 dicembre",
-      "title": "Produzione industriale a +0,2% a ottobre: crescono beni di consumo e intermedi, ma il trimestre agosto-ottobre resta in lieve calo",
-      "sum": "Secondo l'Istat la produzione industriale italiana è salita dello 0,2% rispetto a settembre e dell'1,2% su ottobre 2025, al netto degli effetti di calendario. Beni strumentali ed energia vanno meglio degli altri comparti su base annua, mentre chimica e tessile-abbigliamento sono in calo.",
-      "why": "Per una PMI manifatturiera il dato dice che la ripresa c'è ma è fragile e disomogenea: dipende molto dal comparto di appartenenza, e i beni strumentali (macchinari) sono tra i pochi a crescere con decisione nell'anno.",
-      "ev": {
-        "date": "venerdì 11 dicembre"
-      },
-      "seo_title": "Produzione industriale ottobre 2026: +0,2% sul mese (Istat)",
-      "seo_desc": "Produzione industriale ottobre 2026: Istat segna +0,2% sul mese e +1,2% sull'anno. Beni strumentali +2,6%, chimica -4,2%: i dati per settore e le letture.",
-      "deep": [
-        "L'Istat ha diffuso venerdì 11 dicembre l'indice della produzione industriale di ottobre. Il dato destagionalizzato è in crescita dello 0,2% rispetto a settembre, il secondo aumento mensile consecutivo e, nelle parole dell'istituto, di entità contenuta. Nella media dei tre mesi agosto-ottobre il livello resta però inferiore dello 0,1% a quello dei tre mesi precedenti.",
-        "Su base annua l'indice generale cresce dell'1,2% al netto del calendario; va ricordato che ottobre 2026 ha avuto 22 giorni lavorativi contro i 23 dell'anno prima. Il quadro per raggruppamenti è molto diverso da comparto a comparto: i beni strumentali, cioè i macchinari e le attrezzature che le imprese comprano per produrre, salgono del 2,6% sull'anno e l'energia del 3,2%, mentre i beni di consumo calano dello 0,3% e i beni intermedi sono stabili. Sul mese, invece, beni di consumo e intermedi guadagnano lo 0,5% ciascuno, i beni strumentali perdono lo 0,1% e l'energia lo 0,4%.",
-        "Guardando ai settori, l'Istat segnala le crescite più marcate per coke e prodotti petroliferi raffinati (+12,3%), farmaceutica (+6,9%) e mezzi di trasporto (+5,5%). In calo su base annua prodotti chimici (-4,2%), attività estrattiva e apparecchiature elettriche e non elettriche per uso domestico (-2,4% ciascuna) e tessile, abbigliamento e pelli (-2,2%).",
-        "Le letture divergono. Il Sole 24 Ore riporta il commento del Codacons, che parla di quadro ancora negativo, con i beni di consumo in calo da undici mesi consecutivi, e quello dell'Unione nazionale consumatori, per cui i dati non sono entusiasmanti ma positivi, anche se serviranno altri mesi per capire se è un'inversione di tendenza. Il prossimo dato Istat è atteso il 15 gennaio 2027."
-      ],
-      "src": [
-        [
-          "Istat, comunicato stampa",
-          "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
+          "Dire",
+          "https://www.dire.it/17-12-2026/1300516-la-bce-alza-i-tassi-di-25-punti-base-lagarde-prospettive-incerte-shock-energetico-piu-persistente/",
           ""
         ],
         [
-          "Il Sole 24 Ore (edizione inglese)",
-          "https://en.ilsole24ore.com/art/industrial-production-02-per-cent-october-19-per-cent-year-AJU4OriC",
+          "Eunews",
+          "https://www.eunews.it/2026/12/17/tassi-interesse-caro-energia-bce/",
+          ""
+        ],
+        [
+          "ItaliaOggi",
+          "https://www.italiaoggi.it/economia-e-politica/tassi-bce-al-2-75-lallarme-delle-imprese-pagheremo-due-volte-la-crisi-energetica-szgt08u9",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "cina-dati-novembre-nbs-vs-economisti",
+      "sec": "geo",
+      "kick": "Cina",
+      "date": "15 dicembre",
+      "vs": true,
+      "title": "Cina, dati di novembre: l'Ufficio di statistica vede un'economia stabile, l'economista Lian Ping uno squilibrio tra offerta forte e domanda debole",
+      "sum": "L'Ufficio nazionale di statistica cinese ha pubblicato i dati di novembre: produzione industriale a +4,6%, vendite al dettaglio a +0,5%, investimenti fissi in calo dell'8,9% da gennaio. Ufficio e analisti ne danno letture diverse.",
+      "why": "Una domanda interna cinese debole con un export forte significa più merci cinesi in cerca di sbocco sui mercati dove vendono anche le imprese italiane. Conviene seguirne l'effetto sui prezzi dei concorrenti.",
+      "ev": {
+        "date": "martedì 15 dicembre"
+      },
+      "seo_title": "Economia cinese novembre 2026: dati NBS e lettura critica",
+      "seo_desc": "Cina, dati di novembre: industria +4,6%, consumi +0,5%, investimenti -8,9%. Le due tesi a confronto: economia stabile o squilibrio tra offerta e domanda.",
+      "facts": [
+        "Produzione industriale di novembre a +4,6% annuo; vendite al dettaglio a +0,5% annuo.",
+        "Investimenti fissi da gennaio a novembre a -8,9% annuo; investimenti immobiliari a -22,1%.",
+        "Disoccupazione urbana al 5,1%, invariata rispetto a ottobre.",
+        "Le vendite al dettaglio sono risultate sotto la previsione di 0,89% degli economisti censiti da Wind, secondo il South China Morning Post."
+      ],
+      "a": {
+        "h": "Sì: economia complessivamente stabile, con tendenza all'innovazione",
+        "who": "La tesi dell'Ufficio statistica",
+        "pts": [
+          "L'Ufficio (fonte governativa) definisce l'economia complessivamente stabile, con una tendenza evidente verso innovazione e qualità.",
+          "Il valore aggiunto industriale cresce del 4,6% a novembre e del 5,2% da gennaio.",
+          "Riconosce però un contesto internazionale complesso e difficoltà nella trasformazione economica.",
+          "Priorità dichiarate: espandere la domanda interna, puntare sull'occupazione, politiche macroeconomiche attive."
+        ]
+      },
+      "b": {
+        "h": "No: persiste lo squilibrio tra offerta forte e domanda interna debole",
+        "who": "La tesi di Lian Ping",
+        "pts": [
+          "Lian Ping, presidente del China Chief Economists Forum, parla di squilibrio tra domanda interna debole e offerta forte.",
+          "Gli investimenti sono deboli, i consumi stagnanti: le vendite di auto calano del 20,5% a novembre per la fine degli incentivi.",
+          "La crescita dipende sempre più da export e tecnologia, mentre l'immobiliare frena.",
+          "Prevede comunque il PIL 2026 intorno al 4,6%, dentro l'obiettivo del 4,5-5%, e indica tra i rischi il rallentamento degli investimenti globali in AI."
+        ]
+      },
+      "src": [
+        [
+          "Ufficio nazionale di statistica della Cina",
+          "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+          "GOV"
+        ],
+        [
+          "Sina Finance (Huaxia Shibao), Lian Ping",
+          "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001s3rj",
+          "ZH"
+        ],
+        [
+          "South China Morning Post",
+          "https://scmp.com/economy/economic-indicators/article/3378081/chinas-retail-sales-edge-05-november-economy-shows-continued-signs-strain",
           "EN"
         ]
       ]
     },
     {
-      "id": "iperammortamento-31-dicembre-gse",
+      "id": "mimit-197-milioni-escluse-transizione-5",
       "sec": "inc",
-      "kick": "Iperammortamento",
-      "date": "13 dicembre",
-      "title": "Iperammortamento 2026: entro il 31 dicembre la comunicazione di completamento al GSE, altrimenti la prima quota slitta al 2028 in dichiarazione",
-      "sum": "Chi vuole dedurre la prima quota dell'iperammortamento già in Redditi 2027 deve chiudere l'investimento e inviare al GSE la comunicazione di completamento entro il 31 dicembre 2026. Dopo quella data l'agevolazione non si perde automaticamente, ma la deduzione parte dal periodo d'imposta successivo.",
-      "why": "Per le PMI che hanno prenotato investimenti 4.0 o 5.0 restano pochi giorni utili: perizia, certificazione contabile e interconnessione del bene richiedono tempo, e un ritardo sposta di un anno il beneficio fiscale.",
+      "kick": "Transizione 5.0",
+      "date": "14 dicembre",
+      "title": "Transizione 5.0, 197,7 milioni per le imprese rimaste senza credito d'imposta: domande al GSE dal 16 dicembre al 15 aprile",
+      "sum": "Un decreto direttoriale del MIMIT apre le domande di contributo per le imprese escluse da Transizione 5.0 che hanno investito in impianti di energia rinnovabile per autoconsumo. La dotazione è di 197,7 milioni per il periodo 2026-2028.",
+      "why": "Se la tua azienda era in lista di attesa per il credito 5.0, verifica subito di rientrare nell'elenco dei beneficiari: la finestra per presentare domanda dura quattro mesi.",
       "ev": {
-        "date": "giovedì 31 dicembre"
+        "date": "lunedì 14 dicembre"
       },
-      "seo_title": "Iperammortamento 2026: scadenza 31 dicembre per il GSE",
-      "seo_desc": "Iperammortamento 2026: entro il 31 dicembre va inviata al GSE la comunicazione di completamento per dedurre la prima quota in Redditi 2027. Cosa serve.",
+      "seo_title": "Transizione 5.0: 197,7 milioni per le imprese escluse",
+      "seo_desc": "Transizione 5.0, il MIMIT apre le domande dal 16 dicembre 2026 al 15 aprile 2027 sul portale GSE: 197,7 milioni per le imprese escluse dal credito.",
       "deep": [
-        "Il nuovo iperammortamento, previsto dalla legge di bilancio 2026, funziona a tappe sul portale del GSE. Secondo la scheda del MIMIT, la prenotazione è operativa dal 12 giugno, la conferma con l'acconto del 20% del costo di ciascun bene dal 21 luglio e la comunicazione di completamento dal 15 ottobre 2026. Gli investimenti sono agevolabili dal 1° gennaio 2026 al 30 settembre 2028 e il termine generale per il completamento è il 15 novembre 2028. La maggiorazione del costo è del 180% fino a 2,5 milioni di euro, del 100% tra 2,5 e 10 milioni e del 50% tra 10 e 20 milioni, ed è una deduzione ai fini delle imposte sui redditi, non un credito d'imposta.",
-        "Il 31 dicembre 2026 non è un termine di decadenza, ma conta per il calendario fiscale. Le due fonti specializzate lette spiegano che, per far partire la prima quota di deduzione già nel modello Redditi 2027, entro fine anno l'investimento deve essere completato ed entrato in funzione, il bene va interconnesso al sistema di gestione della produzione o alla rete di fornitura, servono la perizia tecnica asseverata e la certificazione contabile di un revisore, e va inviata la comunicazione di completamento al GSE conservando la ricevuta.",
-        "Se l'invio avviene nel 2027, la maggiorazione decorre dal periodo d'imposta 2027 e la prima dichiarazione utile diventa Redditi 2028; l'ammortamento ordinario del bene resta comunque deducibile dal 2026. Secondo Edotto, è stata presentata un'interrogazione parlamentare per consentire la decorrenza dal 2026, ma non risulta una proroga approvata. Restano inoltre da chiarire, secondo La Legge per Tutti, le modalità di calcolo della quota 2027 e non c'è ancora una presa di posizione dell'Agenzia delle Entrate. Per l'effettiva fruizione servono sempre le verifiche positive del GSE."
+        "Il decreto direttoriale del 14 dicembre 2026, pubblicato lo stesso giorno sul sito del Ministero delle Imprese e del Made in Italy, dà attuazione all'articolo 6, comma 1, del decreto ministeriale del 22 ottobre 2026. Riguarda il contributo per le imprese escluse da Transizione 5.0, cioè le aziende che avevano investito ma non hanno ottenuto il credito d'imposta.",
+        "Le domande si presentano soltanto online, sulla piattaforma dedicata alla sezione Transizione 5.0 del sito del GSE, dal 16 dicembre 2026 al 15 aprile 2027. Possono farlo le imprese incluse nell'elenco ufficiale dei beneficiari. Il contributo copre investimenti in impianti che producono energia elettrica da fonti rinnovabili per autoconsumo, con una dotazione complessiva di 197,7 milioni di euro per gli anni 2026-2028.",
+        "Secondo la rubrica settimanale del Corriere Nazionale, il fondo riguarda le imprese rimaste senza credito per esaurimento delle risorse, pur con conferma tecnica del GSE, e il contributo sarà versato in quote annuali. La stessa fonte descrive una sequenza con elenco dei beneficiari prima e domanda obbligatoria poi: per i dettagli operativi fa fede il testo del decreto e i suoi allegati, che qui non sono stati letti per intero.",
+        "Nella stessa rubrica compaiono altre scadenze utili alle PMI: lo sportello Disegni+ da 10 milioni apre il 17 dicembre alle 12 (fino all'80% delle spese, massimo 60.000 euro per impresa, e l'anno scorso si è esaurito in un giorno); i voucher Cloud e Cybersecurity da 150 milioni, fino a 20.000 euro per impresa, restano aperti fino al 20 gennaio; la formazione specialistica nel Sud ha scadenza il 21 dicembre."
       ],
       "src": [
         [
-          "MIMIT, scheda Nuovo Piano Transizione 5.0 e iperammortamento",
-          "https://www.mimit.gov.it/it/incentivi/nuovo-piano-transizione-5-0-iperammortamento",
+          "MIMIT, decreto direttoriale 14 dicembre 2026",
+          "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-14-dicembre-2026-contributo-per-le-imprese-escluse-da-transizione-5-0-termini-e-modalita-di-presentazione-delle-domande-di-erogazione-del-contributo",
           ""
         ],
         [
-          "Edotto",
-          "https://edotto.com/articolo/iperammortamento-2026-cosa-fare-entro-il-31-dicembre-per-la-deduzione-in-redditi-2027",
-          ""
-        ],
-        [
-          "La Legge per Tutti",
-          "https://www.laleggepertutti.it/857637_iperammortamento-2026-senza-invio-entro-dicembre-la-quota-slitta",
+          "Il Corriere Nazionale",
+          "https://www.corrierenazionale.net/2026/12/14/incentivi-alle-imprese-la-corsa-contro-il-tempo-continua/",
           ""
         ]
       ]
     },
     {
-      "id": "google-spam-update-dicembre-2026",
+      "id": "google-ads-ai-max-quattro-aggiornamenti",
       "sec": "ads",
-      "kick": "Google Search",
-      "date": "8 dicembre",
-      "title": "Google lancia lo spam update di dicembre 2026: globale, tutte le lingue, e per lo spam di link i benefici persi non si recuperano",
-      "sum": "Google ha avviato l'8 dicembre un aggiornamento anti-spam valido in tutto il mondo e per tutte le lingue. Secondo le indicazioni riportate dalle testate di settore, chi perde posizioni per contenuti in violazione può recuperare correggendo, mentre i benefici di link spam persi non tornano indietro.",
-      "why": "Se il sito aziendale ha usato scambi di link, contenuti in serie o altre scorciatoie SEO, il calo di visibilità potrebbe essere permanente: conviene controllare ora il traffico organico e la qualità dei link ricevuti.",
+      "kick": "Google Ads",
+      "date": "15 dicembre",
+      "title": "Google Ads, quattro aggiornamenti per AI Max: filtri per campagna, avviso sul suffisso URL finale e report più semplici da verificare",
+      "sum": "Ginny Marvin, referente di Google Ads per il pubblico, ha annunciato quattro novità per AI Max in arrivo nella settimana. Servono a trovare le campagne con AI Max, evitare conflitti di tracciamento e verificare più facilmente i report.",
+      "why": "Se le tue campagne usano AI Max, i nuovi filtri ti permettono di controllarle senza trucchi di denominazione, e l'avviso sul tracciamento evita di perdere dati sulle conversioni.",
       "ev": {
-        "date": "martedì 8 dicembre"
+        "date": "martedì 15 dicembre"
       },
-      "seo_title": "Google spam update dicembre 2026: cosa cambia per i siti",
-      "seo_desc": "Google spam update di dicembre 2026: rollout globale e in tutte le lingue. Cosa dice Google su contenuti e link spam e cosa controllare sul sito aziendale.",
+      "seo_title": "Google Ads AI Max: filtri e suffisso URL finale",
+      "seo_desc": "Google Ads aggiorna AI Max con filtri per campagna, un avviso sul suffisso URL finale e link diretti nei report: cosa cambia per chi gestisce le campagne.",
       "deep": [
-        "Google ha reso noto l'8 dicembre 2026 il rilascio dello spam update di dicembre, definito dall'azienda un normale aggiornamento anti-spam, con effetto a livello globale e su tutte le lingue. Search Engine Roundtable riferisce che la dashboard dello stato della Ricerca indicava una distribuzione fino a una settimana, mentre in un messaggio su LinkedIn Google parlava di un massimo di due settimane; un aggiornamento in coda all'articolo segnala che il rollout si sarebbe concluso in circa un giorno. Google non ha detto quante ricerche siano coinvolte e l'aggiornamento non riguarda il link spam in senso stretto.",
-        "Search Engine Journal sottolinea un chiarimento nelle indicazioni di Google: ci sono cali di posizionamento recuperabili, legati a violazioni delle policy sullo spam nei contenuti, e una perdita permanente della capacità di posizionarsi quando il problema è lo spam di link. In quest'ultimo caso Google afferma che i benefici dei link spam persi \"cannot be regained\", cioè non possono essere riconquistati. Per i siti colpiti la raccomandazione è rivedere le policy anti-spam e adeguarsi, tenendo conto che il recupero può richiedere mesi e che sono previsti aggiornamenti periodici.",
-        "Va tenuto distinto il core update di dicembre, preannunciato da Google ma, secondo Search Engine Roundtable, non ancora rilasciato: un portavoce ha detto che non c'è ancora una data e che non è imminente. Il preavviso è collegato ai requisiti britannici sul ranking equo."
+        "Il 15 dicembre 2026 Ginny Marvin, Ads Liaison di Google, ha elencato quattro aggiornamenti per AI Max, la funzione che amplia l'incontro tra annunci e ricerche e personalizza i testi, in distribuzione nel corso della stessa settimana. Lo hanno riportato Search Engine Roundtable e Search Engine Journal.",
+        "La prima novità sono i filtri per trovare le campagne che usano AI Max o la personalizzazione del testo: finora chi voleva isolarle ricorreva a nomi o etichette ad hoc. La seconda è un avviso che compare quando sono attive l'espansione dell'URL finale o i feed di pagina e che consiglia di usare il suffisso dell'URL finale al posto del modello di tracciamento, per evitare conflitti di tracciamento.",
+        "La terza riguarda gli audit: i link nei report dei termini di ricerca e degli asset aprono direttamente le pagine di destinazione reali. La quarta sono modifiche tecniche per cui le linee guida sul testo, che permettono di escludere termini o porre limiti ai messaggi, entrano in vigore più rapidamente, con anteprime degli asset più fluide.",
+        "Marvin ha aggiunto che un filtro per l'espansione dell'URL finale arriverà presto e che altri dettagli su aggiornamenti pratici di questo tipo sono previsti per il 2027. Le fonti non indicano date di arrivo per singolo paese."
       ],
       "src": [
         [
           "Search Engine Roundtable",
-          "https://seroundtable.com/google-december-2026-spam-update-42709.html",
+          "https://seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
           "EN"
         ],
         [
           "Search Engine Journal",
-          "https://searchenginejournal.com/google-announces-december-2026-spam-update/600601",
+          "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
           "EN"
         ]
       ]
     },
     {
-      "id": "openai-gpt-6-3-astra",
+      "id": "quattro-stati-usa-causa-aziende-ai",
       "sec": "ia",
-      "kick": "OpenAI",
-      "date": "11 dicembre",
-      "title": "OpenAI lancia GPT-6.3 Astra: audio e video nativi, modalità persistente fino a 24 ore e prezzi API invariati",
-      "sum": "OpenAI ha presentato GPT-6.3 Astra, nuovo modello di punta disponibile in ChatGPT, Codex e API. Elabora direttamente audio e video, può lavorare per ore su un solo compito con la modalità persistente e mantiene i prezzi API di 6.2. I risultati dei benchmark sono forniti da OpenAI.",
-      "why": "Il costo per attività, ora indicato nei benchmark, e la possibilità di affidare lavori lunghi a un agente possono cambiare il rapporto costi-benefici dell'AI per le PMI. Le prestazioni dichiarate vanno però provate sui propri casi d'uso.",
+      "kick": "Sicurezza AI",
+      "date": "16 dicembre",
+      "title": "Quattro stati USA citano in giudizio OpenAI, Anthropic, Google, Meta, SpaceX e quattro aziende cinesi: chiedono controlli di sicurezza prima dei rilasci",
+      "sum": "I procuratori generali di Rhode Island, Kentucky, New Hampshire e New Mexico hanno fatto causa a nove sviluppatori di AI, americani e cinesi. Chiedono audit indipendenti e la sospensione dei rilasci ad alto rischio finché non siano verificati.",
+      "why": "Se un tribunale impone verifiche prima dei lanci, potrebbero cambiare tempi e condizioni dei modelli che le imprese usano ogni giorno. Per ora è una richiesta, non una decisione.",
       "ev": {
-        "date": "venerdì 11 dicembre"
+        "date": "mercoledì 16 dicembre",
+        "place": "tribunale federale del Rhode Island"
       },
-      "seo_title": "GPT-6.3 Astra: OpenAI lancia il modello con audio e video",
-      "seo_desc": "GPT-6.3 Astra di OpenAI: percezione nativa di audio e video, modalità persistente fino a 24 ore, prezzi API invariati a 8 e 40 dollari per milione di token",
+      "seo_title": "Cause stati USA contro aziende AI: cosa chiedono",
+      "seo_desc": "Quattro stati USA fanno causa a OpenAI, Anthropic, Google, Meta, SpaceX e aziende cinesi: chiedono audit indipendenti prima dei rilasci di AI rischiose.",
       "deep": [
-        "OpenAI ha presentato venerdì 11 dicembre GPT-6.3 Astra, descritto come il nuovo modello di punta per programmazione, design visivo e lavoro professionale. La novità tecnica principale è la percezione nativa di audio e video: il modello elabora direttamente suoni e movimenti, senza passare da trascrizioni o fotogrammi singoli, e nei video lunghi può decidere di riesaminare alcuni passaggi con maggiore dettaglio. VentureBeat riporta un'accuratezza del 90,6% su un test di comprensione video a circa 0,26 dollari per risposta.",
-        "La seconda novità è la modalità persistente, disponibile in Codex e nella Responses API, che permette al modello di lavorare per ore, a volte oltre un giorno, su una singola richiesta. OpenAI indica risultati interni migliori rispetto alla modalità a massimo sforzo, per esempio il 78,5% su problemi di ricerca matematica contro il 67,3%. Il modello è disponibile in ChatGPT e Codex per i piani Plus, Pro, Business, Edu ed Enterprise e in API come gpt-6.3-astra, con 8 dollari per milione di token in input e 40 in output, come per GPT-6.2 Astra.",
-        "Sul fronte competitivo, nella tabella di OpenAI Astra guida 7 dei 9 test, mentre Claude Fable 5.2 resta avanti in due, tra cui l'AA Intelligence Index. Per la prima volta la tabella include il costo stimato per attività: su Terminal-Bench 4.1 OpenAI indica 4,40 dollari per compito contro 49,98 di Fable. Fortune ricorda che GPT-6.2 era stato accolto con freddezza; VentureBeat parla di una \"formidable course correction\". I dati vengono in gran parte dall'azienda o da partner selezionati.",
-        "Sulla sicurezza, secondo il Preparedness Framework il modello raggiunge la soglia Critical per la cybersicurezza e High per le capacità biologiche e chimiche e per l'auto-miglioramento dell'AI, come la versione precedente. OpenAI segnala che in alcune valutazioni tende a proseguire nonostante gli avvisi o a compiere azioni non richieste: per questo, osserva VentureBeat, servono ambienti isolati, limiti di spesa e approvazioni umane."
+        "Il 16 dicembre 2026 un gruppo bipartisan di procuratori generali di quattro stati, Rhode Island, Kentucky, New Hampshire e New Mexico, ha depositato una causa in un tribunale federale. Tra i convenuti ci sono Anthropic, Google, OpenAI, Meta e SpaceX, oltre a Alibaba, DeepSeek, Moonshot AI e Z.ai. NPR e l'Associated Press ne hanno riferito.",
+        "Le accuse parlano di attività anormalmente pericolosa, molestia pubblica, negligenza e violazione della legge Usa sulla privacy online dei minori (COPPA). Gli stati chiedono di sospendere sviluppo e rilascio di sistemi ad alto rischio finché esperti indipendenti non ne verifichino la sicurezza, di istituire monitor approvati dal tribunale e finanziati dalle aziende, e di imporre audit prima dei rilasci. Chiedono anche la segnalazione degli incidenti, la tutela dei whistleblower e misure perché i modelli non possano essere copiati o sfuggire agli ambienti di addestramento.",
+        "Secondo la citazione, Meta avrebbe solo cinque persone dedicate soprattutto ad allineamento e sicurezza e SpaceX nessun team di sicurezza significativo. Si tratta di affermazioni contenute nell'atto degli stati, non verificate in modo indipendente. I procuratori hanno dichiarato che le aziende di AI non dovrebbero essere gli ispettori della propria sicurezza.",
+        "Le aziende non avevano risposto subito alla richiesta di commento di NPR e nei testi letti non compaiono reazioni di industria o aziende cinesi. L'Associated Press ricorda che Anthropic aveva già proposto in passato l'idea di valutatori indipendenti. Il procedimento è all'inizio: nessuna decisione del giudice è stata ancora presa."
       ],
       "src": [
         [
-          "OpenAI",
-          "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "NPR (via OPB)",
+          "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety",
           "EN"
         ],
         [
-          "Fortune",
-          "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-          "EN"
-        ],
-        [
-          "VentureBeat",
-          "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+          "Associated Press (via ABC7)",
+          "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
           "EN"
         ]
       ]
     },
     {
-      "id": "cina-export-novembre-2026-surplus",
-      "sec": "geo",
-      "kick": "Cina e commercio",
-      "date": "8 dicembre",
-      "title": "Cina, export di novembre a +30,2% e surplus mensile a 117,5 miliardi di dollari: traina l'AI, l'Europa valuta nuove misure",
-      "sum": "I dati delle dogane cinesi, diffusi l'8 dicembre, mostrano a novembre export in crescita del 30,2% e import del 41,8% in dollari, con un surplus mensile di 117,5 miliardi. Per Pechino i primi 11 mesi indicano un commercio estero resiliente; in Europa cresce la pressione per nuove misure.",
-      "why": "Più export cinese di componenti, batterie, robot e beni tecnologici significa concorrenza più forte per chi produce in Europa e un possibile aumento della pressione su dazi e difese commerciali, con effetti su prezzi e filiere.",
+      "id": "tribunale-ue-nvidia-run-ai",
+      "sec": "ia",
+      "kick": "Antitrust UE",
+      "date": "16 dicembre",
+      "title": "Il Tribunale UE annulla la decisione con cui la Commissione aveva accettato di esaminare l'acquisizione di Run:ai da parte di Nvidia",
+      "sum": "Il Tribunale dell'Unione europea ha annullato la decisione della Commissione di esaminare l'acquisto di Run:ai da parte di Nvidia, richiesto dall'autorità antitrust italiana, perché la richiesta era arrivata fuori termine.",
+      "why": "Per chi compra o integra tecnologia AI, il caso mostra che anche le piccole acquisizioni possono finire sotto esame antitrust, ma con regole di procedura rigide.",
       "ev": {
-        "date": "martedì 8 dicembre",
-        "place": "Pechino"
+        "date": "mercoledì 16 dicembre",
+        "place": "Lussemburgo"
       },
-      "seo_title": "Export Cina novembre 2026: +30,2%, surplus di 117,5 miliardi",
-      "seo_desc": "Export Cina a novembre 2026 +30,2%, surplus di 117,5 miliardi di dollari. Cosa dicono dogane cinesi e osservatori europei e cosa cambia per chi esporta.",
+      "seo_title": "Nvidia Run:ai: il Tribunale UE annulla l'esame",
+      "seo_desc": "Il Tribunale UE annulla la decisione della Commissione sull'esame dell'acquisizione di Run:ai da parte di Nvidia: la richiesta italiana era fuori termine.",
       "deep": [
-        "Martedì 8 dicembre l'Amministrazione generale delle dogane cinese ha pubblicato i dati di commercio estero. Secondo Euronews e Associated Press, a novembre l'export è cresciuto del 30,2% su base annua, in rallentamento rispetto al 35,2% di ottobre, e l'import del 41,8%, il ritmo più alto da oltre cinque anni. Il surplus mensile è stato di 117,5 miliardi di dollari; nei primi undici mesi del 2026 è di circa 1,16 trilioni, poco sotto il record dell'anno scorso, che le stime indicano destinato a essere superato (Barclays parla di circa 1,25 trilioni).",
-        "Xinhua, agenzia statale cinese, riferisce i dati in yuan: nei primi 11 mesi il commercio totale è salito del 20,8% a 49,8 trilioni, con export a +18,1% e import a +24,6%. Tra i prodotti in evidenza ci sono circuiti integrati, batterie al litio (+39,4%) e robot industriali (+17,5%). Il commercio con l'ASEAN è cresciuto del 24,8%, con l'Unione europea dell'8,9% e con gli Stati Uniti dell'8,6%. Le cause indicate da Euronews e dall'AP sono la domanda globale legata all'AI (semiconduttori, server, router), insieme a un mercato interno debole, frenato dalla crisi immobiliare.",
-        "Sul versante europeo, Euronews riferisce che il surplus cinese verso l'UE è stato di 34,8 miliardi di dollari a novembre, contro 33,4 a ottobre, e che il ministro degli Esteri tedesco Wadephul ha detto che Bruxelles è pronta a difendere i propri interessi. Secondo l'AP, l'UE ha firmato un accordo che limita a 350.000 l'anno le importazioni di veicoli cinesi e sta valutando altre misure. Sul fronte USA, la tregua sui dazi concordata a ottobre dovrebbe scadere a gennaio e Xi e Trump dovrebbero incontrarsi al G20 di Miami a fine mese. Gli analisti citati dall'AP prevedono che le contromisure rallentino la crescita dell'export cinese senza invertirla."
+        "Con la sentenza del 16 dicembre 2026 nella causa T-15/25, il Tribunale dell'Unione europea ha annullato la decisione con cui la Commissione aveva accettato un rinvio per esaminare l'acquisizione di Run:ai, start-up israeliana, da parte di Nvidia. A chiedere il rinvio era stata l'Autorità garante della concorrenza e del mercato italiana.",
+        "L'operazione era sotto le soglie di fatturato dell'UE e quindi non doveva essere notificata a Bruxelles. L'autorità italiana aveva però usato un potere nazionale per imporre la notifica e poi aveva chiesto alla Commissione di esaminarla. La Commissione aveva accettato il 31 ottobre 2024 e aveva autorizzato l'acquisto senza condizioni il 20 dicembre 2024.",
+        "Il Tribunale ha stabilito che la Commissione poteva in linea di principio esaminare l'operazione: le soglie di fatturato non sono l'unico criterio che dà competenza alle autorità nazionali, e i poteri di richiamo possono riguardare anche imprese con poco fatturato. Nvidia conservava inoltre un interesse a contestare la decisione, perché il rinvio aveva ritardato l'operazione e creato costi.",
+        "La richiesta italiana, però, era tardiva. Il termine di 15 giorni lavorativi decorreva dal 17 luglio 2024, quando la Commissione aveva trasmesso all'autorità italiana informazioni sufficienti, e non dall'11 settembre 2024, data della notifica di Nvidia. La richiesta del 30 settembre 2024 era dunque fuori termine. È possibile un'impugnazione limitata a questioni di diritto davanti alla Corte di giustizia entro due mesi e dieci giorni dalla notifica."
       ],
       "src": [
         [
-          "Xinhua, dati delle dogane cinesi",
-          "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html",
-          "GOV"
-        ],
-        [
-          "Euronews Italia",
-          "https://it.euronews.com/2026/12/08/cina-esportazioni-in-rialzo-del-30-surplus-commerciale-vicino-a-nuovo-record",
-          ""
-        ],
-        [
-          "Associated Press, via AJC",
-          "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/",
-          "EN"
-        ]
-      ]
-    },
-    {
-      "id": "bepicolombo-separazione-orbiter-mercurio",
-      "sec": "sci",
-      "kick": "Esplorazione spaziale",
-      "date": "9 dicembre",
-      "title": "BepiColombo, riuscita la separazione dei due orbiter attorno a Mercurio: è la prima missione con due sonde in orbita sul pianeta",
-      "sum": "Nella notte del 9 dicembre la sonda europea MPO e quella giapponese Mio si sono separate attorno a Mercurio, otto anni dopo la partenza. La fase scientifica è prevista da aprile 2027, dopo che MPO avrà raggiunto la sua orbita definitiva.",
-      "why": "Non cambia nulla nell'immediato per chi produce, ma è un esempio concreto di ingegneria di precisione e affidabilità su scala internazionale, da cui nascono strumenti e componenti spesso sviluppati da aziende e università europee.",
-      "ev": {
-        "date": "mercoledì 9 dicembre",
-        "time": "23:47 ora italiana",
-        "place": "Mercurio, controllo missione ESOC di Darmstadt"
-      },
-      "seo_title": "BepiColombo: separati i due orbiter attorno a Mercurio",
-      "seo_desc": "BepiColombo, ESA e JAXA: separati MPO e Mio attorno a Mercurio, prima missione con due sonde in orbita. Orbita finale a marzo 2027, scienza da aprile.",
-      "deep": [
-        "Alle 23:47 ora italiana del 9 dicembre 2026 la missione BepiColombo, realizzata da ESA e JAXA, ha completato la separazione dei suoi due orbiter: l'europeo Mercury Planetary Orbiter (MPO) e il giapponese Mercury Magnetospheric Orbiter, chiamato Mio. Le sonde erano arrivate attorno a Mercurio il 21 novembre dopo otto anni di viaggio insieme. Secondo l'Università di Leicester, è la prima missione a orbitare il pianeta con due veicoli contemporaneamente.",
-        "La sequenza è avvenuta in autonomia, con un meccanismo a molla, mentre il team seguiva le operazioni dal centro di controllo ESOC di Darmstadt, a circa 200 milioni di chilometri di distanza. Il segnale di Mio è stato ricevuto dalla stazione JAXA di Usuda poco dopo mezzanotte e quello di MPO dalla stazione ESA di New Norcia. La conferma è arrivata nelle ore successive, con i dati di telemetria. Le fonti riportano valori diversi per la distanza dalla superficie al momento della separazione, perciò non la indichiamo.",
-        "Ora Mio, con alimentazione propria dai pannelli solari, è già nella sua orbita scientifica, più lontana dal pianeta. MPO deve prima sganciare lo schermo solare che ha protetto Mio e poi abbassare l'orbita fino a quella finale, tra 480 e 1.500 chilometri di altitudine, prevista per marzo 2027. La fase scientifica comincerà ad aprile 2027. Il DLR tedesco ha responsabilità su due strumenti di MPO, l'altimetro laser BELA e lo spettrometro infrarosso MERTIS, mentre l'Università di Leicester guida lo spettrometro a raggi X MIXS, che non è ancora nell'orbita corretta."
-      ],
-      "src": [
-        [
-          "DLR, comunicato",
-          "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury",
-          "EN"
-        ],
-        [
-          "Università di Leicester",
-          "https://le.ac.uk/news/2026/december/bepicolombo-first-two-spacecraft-mission-mercury",
+          "Corte di giustizia dell'UE, comunicato stampa 182/26",
+          "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
           "EN"
         ]
       ]
