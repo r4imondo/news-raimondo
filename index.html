@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News.Raimondo.it</title>
-<meta name="description" content="Rassegna mensile di notizie su marketing digitale, intelligenza artificiale e industria per le PMI B2B, selezionate e riassunte con l'intelligenza artificiale.">
+<meta name="description" content="Rassegna di notizie su marketing digitale, intelligenza artificiale e industria per le PMI B2B, selezionate e riassunte con l'intelligenza artificiale.">
 <meta property="og:title" content="News.Raimondo.it">
-<meta property="og:description" content="Industria, incentivi, marketing e AI per le PMI B2B. Ogni primo lunedì del mese, dalle fonti originali.">
+<meta property="og:description" content="Industria, incentivi, marketing e AI per le PMI B2B. Dalle fonti originali.">
 <meta property="og:image" content="https://news.raimondo.it/thumb.png">
 <meta property="og:url" content="https://news.raimondo.it/">
 <meta name="twitter:card" content="summary_large_image">
@@ -346,11 +346,11 @@ mark{background:color-mix(in srgb,var(--lil) 35%,transparent);color:inherit;bord
   <div id="secs"></div>
   <div id="more"></div>
   <div class="end">
-    <div class="box"><h3>Come funziona</h3><ul><li>Solo notizie dell'ultimo mese, al massimo 15 per edizione, ogni primo lunedì del mese.</li><li>Ogni notizia viene da fonti primarie o da due fonti indipendenti.</li><li>I temi che dividono escono in formato 1vs1, con le due tesi a confronto.</li></ul></div>
+    <div class="box"><h3>Come funziona</h3><ul><li>Le pubblicazioni sono sospese: restano consultabili le edizioni già uscite.</li><li>Ogni notizia viene da fonti primarie o da due fonti indipendenti.</li><li>I temi che dividono escono in formato 1vs1, con le due tesi a confronto.</li></ul></div>
     <div class="box"><h3>Il giornale impara da te</h3><ul id="learn"></ul></div>
     <div class="box arch"><h3>Edizioni precedenti</h3><ul id="arch" class="archl"><li>Caricamento…</li></ul></div>
   </div>
-  <section class="done" id="done"><h2>Hai finito. Al mese prossimo.</h2><p>Edizione chiusa, nessuno scroll infinito. La prossima arriva il primo lunedì del mese.</p></section>
+  <section class="done" id="done"><h2>Hai finito.</h2><p>Edizione chiusa, nessuno scroll infinito. Le pubblicazioni sono sospese.</p></section>
   <footer><p style="margin:0 0 6px">Questo non è un giornale: è una rassegna automatica realizzata con l'intelligenza artificiale, senza redazione né direttore responsabile. I riassunti possono contenere errori: verifica sempre sulle fonti.</p>Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>. <a href="/privacy.html">Privacy</a>.</footer>
 </div>
 <script>
@@ -409,7 +409,7 @@ function boot(ed){window.__ED=ed&&ed.date;const __M=["gennaio","febbraio","marzo
   const m=Math.max(1,Math.round(S.reduce((t,s)=>t+(String(s.sum)+String(s.why)).split(/\s+/).length,0)/200));
   document.getElementById("count").textContent=`${N} notizie · circa ${m} minuti di lettura`;
   const today=new Date().toISOString().slice(0,10);
-  if(ed.date&&(Date.parse(today)-Date.parse(ed.date))>35*864e5){const p=document.getElementById("past");p.hidden=false;p.textContent="Questa è l'ultima edizione disponibile: quella di questo mese non è ancora uscita."}
+  if(ed.date&&(Date.parse(today)-Date.parse(ed.date))>35*864e5){const p=document.getElementById("past");p.hidden=false;p.textContent="Questa è l'ultima edizione uscita: le pubblicazioni sono sospese."}
   document.getElementById("secs").innerHTML=`<div class="sech vsh" data-sec="vs"><h2><span class="vsb">1vs1</span> Il confronto del mese</h2><p>Le notizie che dividono, con le due tesi più nette messe una di fronte all'altra.</p></div><div class="cards vsc" id="col-vs"></div>`+SECS.map(([k,n])=>`<div class="sech" data-sec="${k}"><h2>${esc(n)}</h2></div><div class="cards" id="col-${k}"></div>`).join("");
   const L=S.find(s=>s.id===ed.lead&&!s.vs);const lead=document.getElementById("lead");
   if(L){lead.classList.add("c-"+L.sec);lead.dataset.id=L.id;lead.dataset.sec=L.sec;lead.id=L.id;lead.innerHTML=`<div>${parts(L)}<h2 class="vh">${esc(L.title)}</h2><p class="sum">${dl(L)}${esc(L.sum)}</p>${tail(L)}</div><div class="art">${cover(L)}</div>`}else lead.remove();
@@ -513,18 +513,7 @@ async function run(){const w=norm(qi.value.trim()).split(/\s+/).filter(x=>x.leng
   const hits=A.filter(x=>w.every(t=>x.hay.includes(t))).slice(0,40);if(v!==qi.value)return;
   box.innerHTML=hits.length?`<section class="past-ed"><h2><small>Dalle edizioni precedenti</small>${hits.length===40?"Primi 40 risultati":hits.length+(hits.length===1?" risultato":" risultati")}</h2><div class="past-list">${hits.map(({s,date,label,cat})=>{let su=String(s.sum||"");if(su.length>150)su=su.slice(0,147).replace(/\s+\S*$/,"")+"…";return `<a class="pi c-${esc(s.sec)}" href="?d=${date}#${esc(s.id)}"><span class="pk">${esc(cat)}${s.vs?" · 1vs1":""} · ${esc(label)}</span><b>${esc(s.title)}</b><span class="ps">${esc(su)}</span></a>`}).join("")}</div></section>`:(A.length?'<p class="more-st">Nessun risultato nelle edizioni precedenti.</p>':"")}
 qi.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(run,350)});})();</script>
-<script>(()=>{const g=document.querySelector(".glass");if(!g)return;const r=document.createElement("div");r.className="nxr";r.setAttribute("role","timer");
-const C=2*Math.PI*21;r.innerHTML=`<svg viewBox="0 0 52 52" aria-hidden="true"><defs><linearGradient id="nxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b6bff"/><stop offset="1" stop-color="#e0306a"/></linearGradient></defs><circle cx="26" cy="26" r="21" class="nxb"/><circle cx="26" cy="26" r="21" class="nxp" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}" transform="rotate(-90 26 26)"/></svg><span class="nxt"><b></b><i>prossima<br>edizione</i></span>`;g.appendChild(r);
-const P=r.querySelector(".nxp"),B=r.querySelector("b");const D=86400,T=6*3600+45*60,S=6*3600+21*60;
-/* Edizione mensile: primo lunedì del mese. Ora di Roma trattata come orologio a muro. */
-const rome=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const q=t=>+p.find(x=>x.type===t).value;return{y:q("year"),m:q("month")-1,s:Date.UTC(q("year"),q("month")-1,q("day"),q("hour"),q("minute"),q("second"))/1000}};
-const first=(y,m)=>{const t=new Date(Date.UTC(y,m,1));return t.getTime()/1000+((8-t.getUTCDay())%7)*D};
-const tick=()=>{const {y,m:mo,s:now}=rome(),f=first(y,mo);if(now>=f+S&&now<f+T){r.classList.add("prep");B.textContent="in arrivo";P.setAttribute("stroke-dashoffset",(C*.7).toFixed(2));r.title=r.ariaLabel="Nuova edizione in preparazione";return}
-  r.classList.remove("prep");const past=now>=f+T,next=past?first(y,mo+1):f,prev=past?f:first(y,mo-1);const d=next+T-now,W=next-prev;const g=Math.floor(d/D),h=Math.floor(d%D/3600),m=Math.floor(d%3600/60);
-  B.textContent=g?g+"g "+h+"h":(h?h+"h"+String(m).padStart(2,"0"):m+"\u2032");P.setAttribute("stroke-dashoffset",(C*(d/W)).toFixed(2));
-  const quando=new Date(next*1000).toLocaleDateString("it-IT",{day:"numeric",month:"long",timeZone:"UTC"});
-  r.title=r.ariaLabel="Prossima edizione lunedì "+quando+", tra "+(g?g+(g===1?" giorno e ":" giorni e "):"")+(h?h+" ore e ":"")+m+" minuti"};
-tick();setInterval(tick,30000)})();</script>
+
 
 
 <!-- Cloudflare Web Analytics (senza cookie) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3f2a7068a11b4a608d34fbf80d140433"}'></script>

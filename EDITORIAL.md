@@ -3,16 +3,14 @@
 Questo file è la fonte di verità per chi prepara l'edizione mensile (persona o agente AI).
 Il sito legge un solo file: `edition.json`. A ogni edizione va riscritto per intero.
 
-## PRIMA DI TUTTO: esce solo il primo lunedì del mese (decisione di Federico, 22/12/2026)
+## PRIMA DI TUTTO: GIORNALE SOSPESO (decisione di Federico, 22/12/2026)
 
-Il giornale è MENSILE. L'operazione programmata può partire ogni lunedì, ma l'edizione si prepara solo il
-primo lunedì del mese. Controllo da fare subito, prima di ogni ricerca: `TZ=Europe/Rome date +%-d`.
-- Risultato da 1 a 7: è il primo lunedì, si prepara l'edizione.
-- Risultato 8 o più: FERMARSI. Nessuna ricerca, nessun file modificato, nessun commit, nessuna scrittura
-  sull'artifact. Chiudere con una riga: "Oggi non è il primo lunedì del mese: nessuna edizione".
-Unica eccezione: Federico chiede a mano un'edizione straordinaria.
-Questa regola vale più del prompt dell'operazione programmata, anche dove parla di edizione settimanale,
-di "ogni lunedì" o di "ultimi 7 giorni".
+Il giornale è SOSPESO, senza data di ripresa. Se l'operazione programmata parte, FERMARSI subito: nessuna
+ricerca, nessun file modificato, nessun commit, nessuna scrittura sull'artifact. Chiudere con una riga:
+"Giornale sospeso: nessuna edizione".
+Riprende solo quando Federico lo decide e questa sezione viene tolta. Questa regola vale più del prompt
+dell'operazione programmata e di tutto il resto di questo file.
+Alla ripresa la frequenza decisa è mensile: primo lunedì del mese (giorno da 1 a 7, ora di Roma).
 
 - Gli `id` delle notizie: solo minuscole, cifre e trattini, massimo 40 caratteri (altrimenti la pagina li scarta).
 
