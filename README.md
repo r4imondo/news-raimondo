@@ -1,6 +1,6 @@
 # News.Raimondo.it
 
-Rassegna quotidiana di notizie su marketing digitale, intelligenza artificiale e industria per le PMI B2B, selezionate e riassunte con l'intelligenza artificiale.
+Rassegna mensile (primo lunedì del mese) di notizie su marketing digitale, intelligenza artificiale e industria per le PMI B2B, selezionate e riassunte con l'intelligenza artificiale.
 
 Sito: https://news.raimondo.it
 
