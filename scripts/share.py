@@ -150,7 +150,7 @@ def page(s, ed, base, sec_name, img, url, target, noindex):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": cut(s.get("title"), 110),
           "description": desc, "datePublished": f"{date}T07:00:00+01:00", "dateModified": f"{date}T07:00:00+01:00",
           "inLanguage": "it-IT", "image": [img], "mainEntityOfPage": url, "articleSection": sec_name,
-          "author": {"@type": "Person", "name": "Federico Raimondo", "url": "https://raimondo.it/federico-raimondo/"},
+          "author": {"@type": "Person", "name": "Federico Raimondo"},
           "publisher": {"@type": "Organization", "name": "News.Raimondo.it", "url": SITE + "/",
                         "logo": {"@type": "ImageObject", "url": SITE + "/thumb.png"}},
           "isBasedOn": [x[1] for x in s.get("src", []) if isinstance(x, list) and len(x) > 1]}
@@ -213,7 +213,7 @@ def page(s, ed, base, sec_name, img, url, target, noindex):
 <article>
 {chr(10).join(body)}
 </article>
-<footer>Rassegna automatica realizzata con l'intelligenza artificiale a partire dalle fonti citate, senza redazione né direttore responsabile: per i dettagli fa fede la fonte originale. Un'idea di <a href="https://raimondo.it">Federico Raimondo</a>. <a href="/privacy.html">Privacy</a>.</footer>
+<footer>Rassegna automatica realizzata con l'intelligenza artificiale a partire dalle fonti citate, senza redazione né direttore responsabile: per i dettagli fa fede la fonte originale. Un'idea di Federico Raimondo. <a href="/privacy.html">Privacy</a>.</footer>
 </main>
 <!-- Cloudflare Web Analytics (senza cookie) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "3f2a7068a11b4a608d34fbf80d140433"}}'></script>
 </body></html>
